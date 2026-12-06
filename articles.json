@@ -29,7 +29,13 @@
       "relatedGuides": [
         "check-car-for-gps-tracker",
         "airtag-tracker-detection"
-      ]
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1710680960909-216157e67213",
+        "alt": "The rear of a car at night with its lights on",
+        "credit": "Cash Macanaya on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/the-rear-end-of-a-car-with-its-lights-on-igk0B75g1oE"
+      }
     },
     {
       "slug": "glasgow-doctor-airbnb-hidden-cameras-air-fresheners",
@@ -61,7 +67,13 @@
         "check-hotel-room-for-hidden-cameras",
         "hidden-camera-detector",
         "bug-sweep"
-      ]
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1718894070114-6de0e98449a2",
+        "alt": "A small bathroom with a sink, mirror and shower",
+        "credit": "Sanju Pandita on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-bathroom-with-a-sink-mirror-and-shower-gPSTr6qsBWg"
+      }
     },
     {
       "slug": "airtag-found-on-stolen-range-rover-car-thieves-trackers",
@@ -93,7 +105,13 @@
       "relatedGuides": [
         "check-car-for-gps-tracker",
         "airtag-tracker-detection"
-      ]
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1740695600568-a7e54e7d3614",
+        "alt": "A black SUV parked on a dark street at night",
+        "credit": "Samuel Hagger on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-black-range-rover-parked-on-a-dark-street-ON32DTf-jRU"
+      }
     }
   ]
 }
