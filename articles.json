@@ -112,6 +112,46 @@
         "credit": "Samuel Hagger on Unsplash",
         "creditUrl": "https://unsplash.com/photos/a-black-range-rover-parked-on-a-dark-street-ON32DTf-jRU"
       }
+    },
+    {
+      "slug": "listening-device-hidden-in-phone-charger-stalker-jailed",
+      "date": "2026-12-06",
+      "title": "Listening device hidden in a phone charger: Cleethorpes stalker jailed",
+      "description": "A Cleethorpes man gave a woman a phone charger with a hidden listening device inside, then messaged her about what he heard. He was jailed for stalking. How to check gifted gadgets.",
+      "kicker": "Listening devices",
+      "h1": "The phone charger that was listening",
+      "intro": "A man from Cleethorpes gave a woman a phone charger with a secret listening device hidden inside it. He used it to hear what was going on in her home, then sent her messages about what he had heard. He was jailed for two years for stalking.",
+      "paragraphs": [
+        "The Yorkshire Post reported that Jonathan Franklin, 36, of Grimsby Road, Cleethorpes, pleaded guilty to two counts of stalking. The offences ran from August 2021 to February 2022. In June 2022 he was jailed for two years and given a five-year restraining order.",
+        "The device was hidden inside a phone charger that Franklin had given to the woman. It sat in her home looking like any other everyday plug, while he listened in and then taunted her with what he had picked up. She suspected something was wrong and believed surveillance devices had been put in her home, and further investigation found the listening device inside the charger.",
+        "The officer in the case, PC Jak Shephard, said Franklin was a “devious stalker” who went to extreme lengths to invade his victim’s privacy. Local radio reported that he also urged anyone experiencing stalking or harassment to report it to police or Crimestoppers.",
+        "Chargers, plug adapters, USB hubs and clock radios are a favourite hiding place for this kind of device because they are plugged into the mains all day, nobody looks at them twice, and they are easy to hand over as a thoughtful gift. If something feels off, the gadgets that arrived from someone else are a sensible place to start looking."
+      ],
+      "takeaways": [
+        "Be wary of chargers, adapters and other plug-in gadgets given to you by someone you have reason to distrust. If in doubt, swap them for ones you bought yourself.",
+        "Look closely at anything plugged in that you didn’t buy: an unusually heavy or warm charger, a tiny hole, a light that stays on, or a brand you don’t recognise.",
+        "ValeScan can help you check: its Bluetooth scan helps you spot unfamiliar devices nearby, the Wi-Fi camera check (Android only) lists devices on your home network, and the magnetometer close-up check can help flag electronics inside an object. It can’t find devices that only use mobile data, record to a memory card, or are switched off.",
+        "If you find something, photograph it in place, don’t remove it, get somewhere safe and report it to the police on 101. If you’re in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "Yorkshire Post: Devious stalker installed secret listening device on victim’s phone charger",
+          "url": "https://www.yorkshirepost.co.uk/news/crime/devious-stalker-installed-secret-listening-device-on-victims-phone-charger-and-tormented-her-with-messages-about-what-he-heard-3728352"
+        },
+        {
+          "name": "Greatest Hits Radio: Cleethorpes man jailed for 2 years for stalking",
+          "url": "https://www.hellorayo.co.uk/greatest-hits/grimsby/news/cleethorpes-man-jailed-for-2-years-for-stalking"
+        }
+      ],
+      "relatedGuides": [
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1610056494249-5d7f111cf78f",
+        "alt": "A white USB plug in a wall socket",
+        "credit": "Kelly Sikkema on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/white-usb-cable-plugged-in-white-electric-socket-vT9zeLCOpps"
+      }
     }
   ]
 }
