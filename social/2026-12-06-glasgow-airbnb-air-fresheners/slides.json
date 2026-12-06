@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/glasgow-doctor-airbnb-hidden-cameras-air-fresheners/",
+  "photo": "https://images.unsplash.com/photo-1718894070114-6de0e98449a2",
+  "photoCredit": "Sanju Pandita on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "Real case · Glasgow", "headline": "The air fresheners were pointing at the shower."},
+    {"type": "text", "label": "What happened", "body": "A Glasgow doctor let a spare room in his flat on Airbnb.\n\nHidden inside two air fresheners and a smoke alarm were cameras. 30 people were filmed.\n\nIn 2025 he was jailed for 18 months.", "note": "Source: STV News"},
+    {"type": "text", "label": "How it was caught", "body": "No gadget found them.\n\nA guest noticed two air fresheners aimed at the toilet and shower, and looked closer.\n\nMost hidden cameras are found exactly like that: something ordinary, in a strange place."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["Look at what faces the bed, shower and toilet. Ask why it points there.", "Lights off, phone torch held by your eye. Sweep slowly for a tiny glint of glass.", "Scan for nearby Bluetooth devices and, on Android, what's on the Wi-Fi."], "note": "Found something? Photograph it, don't touch it, leave and report it."},
+    {"type": "close", "line": "The full story and a step-by-step room check:", "link": "valescan.app/news", "small": "ValeScan helps you check rooms, rentals and cars. Android and iPhone, 3-day free trial."}
+  ]
+}
