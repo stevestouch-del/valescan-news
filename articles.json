@@ -272,6 +272,47 @@
         "credit": "CS J0ke on Unsplash",
         "creditUrl": "https://unsplash.com/photos/wooden-coat-rack-with-a-green-jacket-in-dim-light-EQh8zMVQFhI"
       }
+    },
+    {
+      "slug": "hidden-camera-usb-stick-plug-pen-northampton-voyeur-jailed",
+      "date": "2026-12-07",
+      "title": "Hidden cameras in USB sticks, plugs and pens: Northampton man jailed",
+      "description": "A woman found a hidden camera in her bedroom. Police found more disguised as a pen, USB sticks, plugs and a shower gel bottle. What happened, and how to check everyday objects.",
+      "kicker": "Hidden cameras",
+      "h1": "The USB stick that wasn't: hidden cameras in everyday objects",
+      "intro": "In May 2024 a woman in Northampton found a hidden camera in her bedroom and the police got involved. The man behind it had been hiding cameras inside ordinary household items for years, and he has now been jailed.",
+      "paragraphs": [
+        "Northamptonshire Police said in April 2026 that Jean-Pierre Francis, 33, had hidden cameras in people's homes and in a workplace. Six women, aged from their 20s to their 60s, were identified as victims.",
+        "The cameras were built into things nobody would look at twice: a pen, USB sticks and plugs. On one occasion a device was hidden in a shower gel bottle. When detectives seized and examined his devices, they found hundreds of videos and images taken between 2015 and 2025.",
+        "Francis pleaded guilty to six counts of voyeurism at Northampton Crown Court in March and was sentenced in April to three years and six months in prison. He was also given a 10-year Sexual Harm Prevention Order that bars him from owning a camera phone or other recording devices, and he will be on the Sex Offenders' Register for life. Police described his offending as “sustained and deeply invasive”.",
+        "The case is a reminder that a hidden camera rarely looks like a camera. It looks like something that belongs in the room. The useful habit is noticing objects that are new, out of place, or pointing at the bed, shower or toilet, especially in a space someone else has had access to."
+      ],
+      "takeaways": [
+        "In bedrooms and bathrooms, look for anything new or slightly odd: a USB stick or plug adapter left in a socket, a pen or bottle that never moves, or anything angled towards the bed, shower or toilet.",
+        "Pick items up and check for a tiny lens or pinhole. Shining a torch across the room can help you spot the glint of a lens.",
+        "ValeScan's magnetometer close-up check and guided room check give you an extra way to check suspicious objects, and on Android its Wi-Fi camera check helps you spot cameras on the network. Be realistic: cameras that only record to a memory card, like many disguised gadgets, won't show up on a Wi-Fi or Bluetooth scan, so the hands-on check matters.",
+        "If you find something, photograph it where it is, don't remove or switch it off, get somewhere safe and report it to the police on 101. If you're in danger, call 999."
+      ],
+      "sources": [
+        {
+          "name": "Northamptonshire Police: Man, 33, sent to prison for voyeurism offences",
+          "url": "https://www.northants.police.uk/news/northants/news/in-court/2026/april/man-33-sent-to-prison-for-voyeurism-offences/"
+        },
+        {
+          "name": "LBC: Northampton man jailed for hiding cameras in homes",
+          "url": "https://www.lbc.co.uk/article/jean-pierre-francis-voyeur-northamptonshire-5HjdY98_2/"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1587145820098-23e484e69816",
+        "alt": "A black USB flash drive on a plain white surface",
+        "credit": "charlesdeluvio on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/black-usb-flash-drive-on-white-surface-JWydjixDw1M"
+      }
     }
   ]
 }
