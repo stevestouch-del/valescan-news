@@ -152,6 +152,48 @@
         "credit": "Kelly Sikkema on Unsplash",
         "creditUrl": "https://unsplash.com/photos/white-usb-cable-plugged-in-white-electric-socket-vT9zeLCOpps"
       }
+    },
+    {
+      "slug": "airtag-tracking-you-android-how-to-check",
+      "date": "2026-12-07",
+      "title": "Is an AirTag tracking you? How to check on Android (UK)",
+      "description": "GPS and Bluetooth trackers turn up more and more in UK stalking cases. How to scan for an AirTag on Android in seconds, what the alerts miss, and what to do if you find one.",
+      "kicker": "Bluetooth trackers",
+      "h1": "Is an AirTag tracking you? How to check on an Android phone",
+      "intro": "Yes, an Android phone can check for an AirTag. Since 2023 Android has had built-in unknown tracker alerts, and you can run a manual scan in about ten seconds from your settings. Here is how it works, what it misses, and what to do if something turns up.",
+      "paragraphs": [
+        "Trackers are turning up more often in UK cases. In 2024 ITV News sent Freedom of Information requests to every UK police force. Of the 14 forces that answered, GPS trackers featured in 217 reported stalking and coercive control cases in 2023, up from 52 in 2018, a rise of 317%. The biggest jump came between 2022 and 2023.",
+        "Android's protection works in the background. According to Google, if someone else's tracker has been separated from its owner and keeps moving with you, your phone sends an alert. It works on Android 6 and later, covers Apple AirTags and trackers on Google's Find Hub network, and the location data is processed on your phone rather than shared.",
+        "To check right now, open Settings, then Safety & emergency, then Unknown tracker alerts, and tap Scan now. The scan takes about ten seconds. If it finds something, you can tap Play sound to make the tracker ring, and Google says this does not notify the owner. For an AirTag, holding it against the back of your phone can show its details, which may include part of a serial number.",
+        "The alerts have limits worth knowing. A tracker has to travel with you for a while before an automatic alert fires, you get at most one alert per tracker per day, and alerts are deleted after 48 hours, so screenshot them. Ringing can fail if the owner's phone is nearby or the tracker has only just been separated. Google also warns that switching a tracker off may reset it and make it harder for police to identify who it belongs to.",
+        "On a car, common hiding places for a tag are the wheel arches, under bumpers, behind the number plate, inside the boot lining or under a seat. Bags and coat pockets are worth a look too. A quick look in those spots, plus a scan, covers the basics."
+      ],
+      "takeaways": [
+        "Turn on Android's unknown tracker alerts (Settings, Safety & emergency, Unknown tracker alerts) and run Scan now after a journey if something feels off.",
+        "Check the car's wheel arches, bumpers, number plate surround and boot, and the pockets and linings of bags you carry every day.",
+        "ValeScan can give you an extra check: its Bluetooth scan helps you spot AirTags, SmartTags and Tiles nearby, and Tracker Watch flags a device that keeps turning up with you in different places. It can't find GPS trackers that only use mobile data, or anything switched off.",
+        "If you find a tracker, screenshot the alert, photograph the tracker in place and don't switch it off or remove it. Get somewhere safe and report it to the police on 101. If you're in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "ITV News: AirTags becoming 'weapon of choice of stalkers and abusers' as GPS tracker cases rocket by 317%",
+          "url": "https://www.itv.com/news/2024-04-02/airtags-become-weapon-of-choice-of-stalkers-and-abusers-as-cases-rocket"
+        },
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1793670031645-049b900328c1",
+        "alt": "A phone screen glowing beside a car's dashboard at night",
+        "credit": "shift on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/ppbNK5DdrIQ"
+      }
     }
   ]
 }
