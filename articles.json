@@ -194,6 +194,43 @@
         "credit": "shift on Unsplash",
         "creditUrl": "https://unsplash.com/photos/ppbNK5DdrIQ"
       }
+    },
+    {
+      "slug": "hidden-camera-hospital-staff-toilet-belfast-colleague-jailed",
+      "date": "2026-12-07",
+      "title": "Hidden camera found in a hospital staff toilet: what to check at work",
+      "description": "A Belfast hospital worker who filmed at least 23 women with a camera in a staff toilet was caught when a colleague spotted an odd black cube. Here’s what to look for at work.",
+      "kicker": "Hidden cameras",
+      "h1": "The odd black cube on the staff toilet shelf",
+      "intro": "A man who worked at the Mater Hospital in north Belfast has been jailed after secretly recording at least 23 women in a unisex staff toilet. He was caught because a colleague noticed a small object that didn’t belong there and took a closer look.",
+      "paragraphs": [
+        "The Irish News reported in November 2026 that David O’Hara, 44, from Limavady, pleaded guilty to voyeurism at Belfast Crown Court. He was given 15 months, five in custody and ten on supervised licence, and placed on the sex offenders register for seven years. A restraining order and a Sexual Offences Prevention Order were also made for five years.",
+        "On 3 October 2024 a female colleague found what she described as a “black cube with a coloured stripe” in the staff toilet. She photographed it, found a memory card inside and took it to her manager. O’Hara admitted it was his, police seized the camera that evening and arrested him at home, where they found a laptop, USB drives and other recording devices.",
+        "The court heard the offending began in 2021, and most of the women recorded were his own colleagues. The judge said he had breached the trust of people who saw him as a friend, and that the harm caused was high.",
+        "The camera recorded to a memory card, so it didn’t need Wi-Fi and wouldn’t have shown up on a network scan. What caught it was a person noticing that a small, unfamiliar object was sitting in a toilet where it had no reason to be. Workplace toilets, changing rooms and shift rest rooms are shared spaces where people rarely look twice at clutter, which is exactly why a quick look is worth it."
+      ],
+      "takeaways": [
+        "In shared toilets, changing rooms and rest rooms at work, notice anything new or out of place: a small box, cube, pen, hook, air freshener or charger, especially one facing the toilet, shower or where people change.",
+        "Look for a tiny hole, a lens glint when you shine your phone torch at it, or a slot for a memory card. Many hidden cameras look like nothing at all.",
+        "ValeScan’s magnetometer close-up check can give an extra clue that an object has electronics inside, and its Wi-Fi check (Android) can help you spot camera-like devices on a network. A Wi-Fi check won’t find a camera that only records to a memory card, and no scan is a guarantee, so trust your eyes too.",
+        "If you find something, photograph it where it is and don’t remove it if you can avoid it. Tell a manager you trust and report it to the police on 101, or 999 if you’re in danger."
+      ],
+      "sources": [
+        {
+          "name": "The Irish News: Man secretly recorded 23 women going to the toilet at a Belfast hospital",
+          "url": "https://www.irishnews.com/news/northern-ireland/man-secretly-recorded-23-women-going-to-the-toilet-at-a-belfast-hospital-SINYTJBD2VCXBMCURRPLVOCBRY/"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1711361234578-1845b58b20c0",
+        "alt": "A row of sinks in a public restroom",
+        "credit": "Kenny Miller on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-row-of-sinks-in-a-public-restroom-XRrLtBwzFyg"
+      }
     }
   ]
 }
