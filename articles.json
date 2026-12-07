@@ -231,6 +231,47 @@
         "credit": "Kenny Miller on Unsplash",
         "creditUrl": "https://unsplash.com/photos/a-row-of-sinks-in-a-public-restroom-XRrLtBwzFyg"
       }
+    },
+    {
+      "slug": "airtag-hidden-in-coat-lining-stalker-sentenced",
+      "date": "2026-12-07",
+      "title": "AirTag hidden in a coat lining: stalker sentenced after it beeped",
+      "description": "A woman's coat beeped on a night out with friends. Inside the lining was an AirTag her ex had planted. Here's what happened in court and how to check your clothes and bags.",
+      "kicker": "Bluetooth trackers",
+      "h1": "The coat that beeped: an AirTag hidden in the lining",
+      "intro": "A woman out with friends in Brighton heard her coat beeping. When they looked, they found an Apple AirTag tucked inside the lining. Her ex-partner admitted putting it there, and he has now been sentenced for stalking.",
+      "paragraphs": [
+        "Brighton and Hove News reported in October 2025 that Haydar Kamal, 30, was sentenced for stalking his ex-girlfriend over a period of about ten months after their relationship ended. He turned up at her home, appeared at places she was in London and Brighton, and kept up a stream of messages and calls.",
+        "She had put his knack for knowing where she was down to coincidence, or to other people passing on information. Then, while she was out with friends, her coat began to beep. They found an AirTag hidden in the lining near the bottom of the coat, and it was traced back to Kamal, who admitted he had put it there.",
+        "He was given a two-year prison sentence, suspended for two years because he had already spent months in custody, along with 200 hours of unpaid work, rehabilitation activity days and a three-year restraining order. The judge said women need to know they will have “the protection and support of the courts”.",
+        "The beep is worth knowing about. Apple says an AirTag that has been away from its owner for a while makes a sound when it is moved, and iPhones and Android phones can warn you about an unknown tag travelling with you. Not everyone recognises those warnings, which is why a coat, bag or car you use every day is worth a look if someone always seems to know where you are."
+      ],
+      "takeaways": [
+        "If someone keeps turning up where you are, don't put it down to coincidence. Check the things that go everywhere with you: coat linings and pockets, bags, purses, gym kit and your car.",
+        "Take any unexpected beep or “unknown tracker” alert seriously. ValeScan's Bluetooth scan and Tracker Watch can help you spot a tag that keeps turning up with you, as an extra check alongside your phone's own alerts.",
+        "Be realistic about the limits: a Bluetooth scan won't pick up a tracker that is switched off, out of range, or a GPS unit that only uses mobile data.",
+        "If you find something, photograph it where it is, don't remove or switch it off yourself, get somewhere safe and report it to the police on 101. The National Stalking Helpline is on 0808 802 0300. If you're in danger, call 999."
+      ],
+      "sources": [
+        {
+          "name": "Brighton and Hove News: Stalker sewed AirTag into victim's coat to track her down",
+          "url": "https://www.brightonandhovenews.org/2025/10/14/stalker-sewed-airtag-into-victims-coat-to-track-her-down"
+        },
+        {
+          "name": "Apple Personal Safety User Guide: Detect unwanted trackers",
+          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1783432784323-8d53cb6e5c76",
+        "alt": "A green jacket hanging on a wooden coat rack in dim light",
+        "credit": "CS J0ke on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/wooden-coat-rack-with-a-green-jacket-in-dim-light-EQh8zMVQFhI"
+      }
     }
   ]
 }
