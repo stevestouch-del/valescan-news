@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/hidden-camera-hospital-staff-toilet-belfast-colleague-jailed/",
+  "photo": "https://images.unsplash.com/photo-1711361234578-1845b58b20c0",
+  "photoCredit": "Kenny Miller on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "Real case · Belfast", "headline": "A small black cube on the staff toilet shelf."},
+    {"type": "text", "label": "What happened", "body": "A hospital worker in Belfast hid a camera in a unisex staff toilet.\n\nAt least 23 women, most of them his colleagues, were recorded.\n\nIn November 2026 he was jailed.", "note": "Source: The Irish News"},
+    {"type": "text", "label": "How it was caught", "body": "A colleague noticed a small black cube that didn't belong there.\n\nShe photographed it, found a memory card inside and told her manager.\n\nIt used no Wi-Fi, so no network scan would have seen it. Her eyes did."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["In shared toilets and changing rooms, notice anything new, especially facing the toilet.", "Phone torch held by your eye: look for a lens glint or a tiny hole.", "Look for a memory-card slot. ValeScan's close-up check gives an extra clue."], "note": "Found something? Photograph it, don't touch it, tell a manager you trust and call 101."},
+    {"type": "close", "line": "The full story and a step-by-step check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}
