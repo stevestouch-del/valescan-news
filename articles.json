@@ -313,6 +313,48 @@
         "credit": "charlesdeluvio on Unsplash",
         "creditUrl": "https://unsplash.com/photos/black-usb-flash-drive-on-white-surface-JWydjixDw1M"
       }
+    },
+    {
+      "slug": "hidden-cameras-bedroom-bathroom-calderdale-ex-councillor-jailed",
+      "date": "2026-12-08",
+      "title": "Hidden cameras in bedrooms and bathrooms: ex-councillor jailed",
+      "description": "A woman found a recording device in a bedroom. It led to a former West Yorkshire councillor being jailed for filming 32 people over 15 years. What happened, and how to check.",
+      "kicker": "Hidden cameras",
+      "h1": "Fifteen years of hidden cameras, uncovered by one find in a bedroom",
+      "intro": "In 2020 a woman found a recording device in a bedroom at a property in West Yorkshire. That one discovery led police to a former local councillor who had been secretly filming people in his homes for around 15 years.",
+      "paragraphs": [
+        "Robert Holden, 51, a former Calderdale councillor who ran a computer repair business, used hidden cameras in his homes to secretly film people in bathrooms and bedrooms. The Crown Prosecution Service said there were 32 victims over 15 years.",
+        "He also misused his repair work. The CPS said he obtained some images from devices that people had left with him to be fixed, which led to computer misuse charges alongside the voyeurism offences.",
+        "Holden failed to turn up at a magistrates' court hearing in April 2022. He was traced to Cape Verde and extradited back to the UK in September 2023. He pleaded guilty to 28 counts of voyeurism, eight of computer misuse and failing to surrender to bail, and in September 2024 he was jailed at Bradford Crown Court for six years and two months. The judge called it “voyeurism on a vast scale”.",
+        "The case shows how long this kind of offending can go unnoticed when the person responsible controls the space and seems trustworthy. It was a single, alert find in a bedroom that brought it to light, which is why a few minutes of checking a room you're staying in is worth it."
+      ],
+      "takeaways": [
+        "When you stay in a room someone else controls, such as a lodging, a shared house or a friend of a friend's spare room, take a few minutes to look round the bedroom and bathroom. Check anything pointing at the bed, shower or toilet, and anything new or that doesn't quite fit.",
+        "Look closely at clocks, chargers, plug adapters, smoke alarms and ornaments for a tiny lens or pinhole, and shine a torch across the room to catch the glint of a lens.",
+        "ValeScan helps you check: its guided room check and magnetometer close-up check give you an extra way to examine suspicious objects, and on Android its Wi-Fi camera check helps you spot cameras on the network. It can't find cameras that only record to a memory card, wired devices or anything switched off, so the hands-on look still matters.",
+        "Before handing a phone or laptop in for repair, back it up, remove anything private you can, and use a repair business you trust.",
+        "If you find something, photograph it where it is, don't remove or switch it off, get somewhere safe and report it to the police on 101. If you're in danger, call 999."
+      ],
+      "sources": [
+        {
+          "name": "Crown Prosecution Service: Calderdale ex councillor jailed for secretly filming 32 victims",
+          "url": "https://cps.gov.uk/node/25052"
+        },
+        {
+          "name": "LocalGov: Ex-councillor jailed for voyeurism 'on vast scale'",
+          "url": "https://www.localgov.co.uk/Ex-councillor-jailed-for-voyeurism-on-vast-scale-/61210"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1532344214108-1b6d425db572",
+        "alt": "A table lamp on a white wooden nightstand beside a bed",
+        "credit": "Holly Stratton on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/table-lamp-on-white-wooden-nightstand-beside-bed-PhwbTwdZ3f4"
+      }
     }
   ]
 }
