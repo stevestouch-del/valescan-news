@@ -355,6 +355,44 @@
         "credit": "Holly Stratton on Unsplash",
         "creditUrl": "https://unsplash.com/photos/table-lamp-on-white-wooden-nightstand-beside-bed-PhwbTwdZ3f4"
       }
+    },
+    {
+      "slug": "tracker-on-car-at-work-county-durham-stalker-jailed",
+      "date": "2026-12-08",
+      "title": "Tracker hidden on a car at work: County Durham stalker jailed",
+      "description": "A man hid a tracker on his ex-partner's car while she was at work, then followed the police car taking it away. He was jailed. What happened, and how to check your car.",
+      "kicker": "GPS trackers",
+      "h1": "The tracker that led police straight to the stalker",
+      "intro": "In May 2024 a woman in County Durham found out a tracker had been put on her car while she was at work. She went to the police, and the man responsible gave himself away in a way nobody expected.",
+      "paragraphs": [
+        "According to Durham Police, the tracker was placed on the car of Jason Howe's former partner while she was at work. She alerted police, and officers recovered it.",
+        "Howe, 54, of Murton, was arrested after he unwittingly followed an unmarked police car that was taking the recovered tracker to Seaham Police Station. The device he had used to follow her ended up leading officers to him.",
+        "He was charged with stalking and engaging in controlling and coercive behaviour. He first denied the offences but changed his pleas to guilty, and in March 2025 he was jailed at Teesside Crown Court for three years and four months. He was also given a restraining order banning him from contacting the woman.",
+        "Police said Howe had already been under a Domestic Violence Protection Order, which he ignored. The officer in the case urged anyone being stalked to speak up, “no matter how small or insignificant you think your stalker's behaviour is”.",
+        "A car left in the same spot every day, such as a workplace car park, is easy for someone to get to. A quick, regular check of your car, especially when someone always seems to know where you are, can help you spot a problem sooner."
+      ],
+      "takeaways": [
+        "If someone seems to know where you've been, or turns up where you park, check your car. Look under the bumpers and wheel arches, behind the number plates, under the seats and in the boot, glovebox and door pockets.",
+        "Look for anything that doesn't belong: a small box, a puck-shaped tag, something held on by a magnet or tape, or loose wiring you don't recognise.",
+        "ValeScan helps you check: its Bluetooth scan and Tracker Watch help you spot tags such as AirTags, SmartTags and Tiles that keep turning up with you, and its guided vehicle check walks you round the car. It can't find GPS trackers that only use mobile data, wired devices or anything switched off, so the hands-on look still matters.",
+        "If you find something, photograph it where it is, don't remove it, drive somewhere safe and report it to the police on 101. If you're in danger, call 999. For stalking advice and support, call the National Stalking Helpline on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "Durham Constabulary: Jail for obsessive stalker who threatened to kill ex-partner",
+          "url": "https://www.durham.police.uk/news/durham/court-results/2025/march/jail-for-obsessive-stalker-who-threatened-to-kill-ex-partner/"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1630165356623-266076eaceb6",
+        "alt": "A row of parked cars, including white, olive and red saloons, in a car park",
+        "credit": "Sara Kurfeß on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/row-of-parked-cars-in-lot-xCm3FGX8lb8"
+      }
     }
   ]
 }
