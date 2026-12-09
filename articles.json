@@ -517,6 +517,45 @@
         "credit": "Kevin Schmid on Unsplash",
         "creditUrl": "https://unsplash.com/photos/white-alarm-clock-on-window-still-rPMdp-z5Tmg"
       }
+    },
+    {
+      "slug": "three-airtags-hidden-in-car-phone-alert-iowa-stalker-guilty",
+      "date": "2026-12-09",
+      "title": "Three AirTags hidden in one car: why one tracker found may not be all",
+      "description": "A phone alert led a woman in Iowa to an AirTag on her car's spare tyre. Two more turned up later. Why one find isn't the end of the check, and what to do.",
+      "kicker": "Bluetooth trackers",
+      "h1": "Her phone warned her about one AirTag. There were three",
+      "intro": "In December 2022 a woman in West Des Moines, Iowa, was alerted by her phone that she was being tracked. She found an AirTag on top of her car's spare tyre. It wasn't the only one: two more were later found in the same car.",
+      "paragraphs": [
+        "Fox News reported that the alert led her to the first tag on 5 December 2022, and West Des Moines police took it into evidence. A second AirTag was found in her car by police, and a third at a mechanic's shop.",
+        "Carl Steven Shawver, 63, was arrested and booked into jail on 10 December 2022. He told officers the woman was his wife, but court records showed the two had never been in any kind of relationship. A day after the first tag was handed in, he turned up at the police station looking for her.",
+        "In April 2023 Shawver pleaded guilty to all charges under a plea agreement. They included three counts of stalking through unauthorised use of GPS, three counts of trespass involving surveillance devices, and one further count of stalking.",
+        "The lesson for anyone who finds a tracker is simple: finding one doesn't mean the check is finished. Someone determined enough to hide one tag may have hidden more, so the rest of the car, and anything you carry regularly, is worth a careful look.",
+        "Phone alerts did their job here, but they can take time to appear and are easy to dismiss. A deliberate check, done calmly when something feels wrong, gives you a fuller picture."
+      ],
+      "takeaways": [
+        "Don't ignore an unknown tracker alert on your phone. Open it, use the option to play a sound if one is offered, and look for the tag.",
+        "If you find one tracker, keep looking. Check the boot and spare wheel well, under the seats, the glovebox, door pockets, wheel arches and bumpers, and your bags and coats. A trusted garage can help look at places that are hard to reach.",
+        "ValeScan helps you check: its Bluetooth scan helps you spot trackers nearby, Tracker Watch flags a tag that keeps turning up with you, and its guided vehicle check walks you through the usual hiding spots. It can't find GPS trackers that use mobile data only, wired devices or anything switched off, so the hands-on search still matters.",
+        "If you find something, photograph it where it is, don't remove it, get somewhere safe and report it to the police on 101. If you're in danger, call 999.",
+        "For confidential advice, call the National Stalking Helpline on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "Fox News: Iowa man pleads guilty to using Apple AirTags to stalk woman he said was his wife",
+          "url": "https://www.foxnews.com/us/iowa-man-pleads-guilty-using-apple-airtags-stalk-woman-he-said-his-wife"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1601739722627-f00a99138ea1",
+        "alt": "A grey five-spoke car wheel with a deflated tyre",
+        "credit": "Lee Ann Jackson on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/gray-5-spoke-wheel-with-tire-byVi7ux5uKc"
+      }
     }
   ]
 }
