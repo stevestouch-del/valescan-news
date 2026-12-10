@@ -594,6 +594,48 @@
         "credit": "Sam Clarke on Unsplash",
         "creditUrl": "https://unsplash.com/photos/cordless-drill-hammer-and-stud-finder-ZEfFgaXVaV4"
       }
+    },
+    {
+      "slug": "tracker-under-car-rear-axle-burglary-gang-bradford-jailed",
+      "date": "2026-12-10",
+      "title": "Tracker found under a car's rear axle: burglary gang jailed",
+      "description": "A Yorkshire burglary gang hid trackers under victims' cars to learn when their homes were empty. How to check under your car, and what to do if you find something.",
+      "kicker": "Tracking devices",
+      "h1": "The burglary gang that hid trackers under their victims' cars",
+      "intro": "Most car tracker stories are about stalking or car theft. This one is different: a gang in West Yorkshire fixed hidden trackers to people's cars so they could tell when their homes were empty, then sent others in to burgle them.",
+      "paragraphs": [
+        "According to ITV News Calendar and the Huddersfield Examiner, the gang targeted owners of Chinese restaurants and takeaways between November 2020 and October 2021, reportedly expecting cash to be kept at their homes. Small black boxes containing tracking devices were attached magnetically to the rear axles of victims' cars, and the gang followed their movements remotely through an app.",
+        "In one burglary, on 22 December 2020, a takeaway owner's home in Tingley, near Wakefield, was ransacked while he was out for about an hour. Every room was searched, including the loft, and cash in several currencies was taken.",
+        "The owner later told police that someone had been seen going under his car outside his takeaway two days earlier. He had looked and found nothing at the time. When an officer checked under the car, the tracker was on the rear axle. Analysing the device and its app led police to further trackers used against other victims, and to three men from Bradford.",
+        "At Leeds Crown Court in June 2022, Nathan Stapleton, 27, was jailed for seven years, Andrew Lister, 26, for six years and seven months, and Kameron Akram, 22, for four years and four months. All three had admitted conspiracy to commit burglary, and more trackers were found at two of their homes. A detective said the gang had \"exploited relatively new technology to track their victims\".",
+        "The detail that stands out is the warning sign: someone seen under a parked car. A quick but thorough second look, especially around the rear axle and wheel arches, is exactly the kind of check that can bring a hidden device to light sooner."
+      ],
+      "takeaways": [
+        "If you see someone crouching by or under your parked car for no clear reason, take it seriously. Note the time and place and check the car as soon as it's safe to do so.",
+        "Use a torch to look underneath: the rear axle, wheel arches, bumpers and towbar area are common spots for small magnetic boxes. Look for anything that doesn't match the rest of the car, such as a clean box on a dirty underside.",
+        "ValeScan's guided vehicle check walks you round the car, its magnetometer close-up check helps you spot hidden electronics, and its Bluetooth scan and Tracker Watch help you spot tags that keep turning up with you. GPS trackers that only use mobile data, or devices that are switched off, won't show up in a scan, so your own eyes under the car still matter.",
+        "If you find something, don't remove it. Photograph it in place, move somewhere safe, and report it to the police on 101, or 999 if you feel in danger."
+      ],
+      "sources": [
+        {
+          "name": "ITV News Calendar: Burglary gang fixed trackers to cars of Chinese takeaway owners",
+          "url": "https://itv.com/news/calendar/2022-06-20/burglary-gang-fixed-trackers-to-cars-of-chinese-takeaway-owners"
+        },
+        {
+          "name": "Huddersfield Examiner: Gang stuck trackers on cars of takeaway owners",
+          "url": "https://examinerlive.co.uk/news/west-yorkshire-news/gang-stuck-trackers-takeaway-owners-24269456"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1489528792647-46ec39027556",
+        "alt": "A red neon Take Away sign glowing in a shop window",
+        "credit": "Clem Onojeghuo on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/red-take-away-neon-signage-P7-_EB3gQuA"
+      }
     }
   ]
 }
