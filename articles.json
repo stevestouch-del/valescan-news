@@ -556,6 +556,44 @@
         "credit": "Lee Ann Jackson on Unsplash",
         "creditUrl": "https://unsplash.com/photos/gray-5-spoke-wheel-with-tire-byVi7ux5uKc"
       }
+    },
+    {
+      "slug": "hidden-camera-air-freshener-bathroom-found-by-electrician-weeting-voyeur-sentenced",
+      "date": "2026-12-10",
+      "title": "Hidden camera in an air freshener: found by an electrician on a job",
+      "description": "An electrician working in a Norfolk home spotted a camera in an air freshener on the toilet cistern. How visitors and tradespeople can do a quick check, and what to do.",
+      "kicker": "Hidden cameras",
+      "h1": "The electrician who spotted a camera in the bathroom air freshener",
+      "intro": "In December 2023 an electrician working at a house in Weeting, Norfolk, found recording equipment inside an air freshener on top of a toilet cistern. It led to a police investigation that uncovered years of secret filming of people who visited the house.",
+      "paragraphs": [
+        "Hits Radio reported that the memory card in the device held footage of a victim, along with clips of the homeowner setting the camera up. Norfolk Police arrested Andrew Wood, 55, on suspicion of voyeurism, and found two more air freshener cameras when they searched his home.",
+        "Digital forensics showed the secret filming in his bathroom and bedroom had started in December 2014. The people filmed included tradespeople who came to work at the house and other visitors.",
+        "On 18 November 2025 at King's Lynn Magistrates' Court, Wood admitted four counts of voyeurism committed between July 2021 and December 2023. The court also took into account 113 further offences dating back to 2014. He was given 18 weeks in prison, suspended for 18 months, a 30-day rehabilitation requirement and seven years on the Sex Offenders Register.",
+        "One of the people filmed said the experience had left him anxious about working in people's homes. A detective from the unit that investigated the case called it a terrible abuse of trust towards people Wood had invited into his home.",
+        "Most hidden camera stories involve holiday lets and hotels, but this one is a reminder that it can happen anywhere you're a guest, including a house you've been asked to work in. Here, it was a tradesperson on a job who found the device and brought it to light."
+      ],
+      "takeaways": [
+        "If you work in other people's homes, or stay over as a guest, take a moment to look at anything pointing at a toilet, shower or bed. Air fresheners, chargers, clocks and smoke alarms in odd places are worth a closer look, especially if you can see a tiny hole or lens.",
+        "Shine a phone torch across anything suspicious and look for a small reflection that could be a lens.",
+        "ValeScan helps you check: its magnetometer close-up check helps you spot electronics inside an everyday object, its Bluetooth scan lists nearby devices, and on Android its Wi-Fi camera check looks for cameras on the network you're connected to. Cameras that only record to a memory card, like the ones in this case, won't show up on a network scan, so the close-up check and your own eyes matter most.",
+        "If you find something, don't touch or remove it. Photograph it where it is, leave the room calmly and report it to the police on 101, or 999 if you feel in danger."
+      ],
+      "sources": [
+        {
+          "name": "Hits Radio: Weeting man who used hidden cameras to film visitors avoids prison",
+          "url": "https://www.hellorayo.co.uk/hits-radio/norfolk/news/man-hidden-cameras-filming-visitors-weeting"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1606676539940-12768ce0e762",
+        "alt": "A cordless drill, a hammer and a yellow stud finder on a carpeted floor",
+        "credit": "Sam Clarke on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/cordless-drill-hammer-and-stud-finder-ZEfFgaXVaV4"
+      }
     }
   ]
 }
