@@ -676,6 +676,44 @@
         "credit": "Clay Elliot on Unsplash",
         "creditUrl": "https://unsplash.com/photos/1by_GbwEMwc"
       }
+    },
+    {
+      "slug": "foreign-office-staff-surveillance-case-how-to-check-trackers-cameras",
+      "date": "2026-12-10",
+      "title": "Alleged surveillance of Foreign Office staff: how ordinary people can check for trackers and cameras",
+      "description": "A man denies spying on former UK embassy staff for Iran. The case is before the courts, but it is a reminder that surveillance is real. Here is what you can check yourself.",
+      "kicker": "Surveillance",
+      "h1": "A spying case at the Old Bailey, and what everyday surveillance looks like",
+      "intro": "A man has pleaded not guilty to carrying out surveillance in London on people who had worked at the British Embassy in Tehran. The case is now before the courts, and nothing here suggests what the outcome will be. What it does show is that watching people is not just something from films.",
+      "paragraphs": [
+        "The BBC reported on 9 December that a 45-year-old man from Hertfordshire is charged under the National Security Act with conduct likely to assist the Iranian intelligence service between May 2025 and March 2026. Prosecutors allege he was directed by someone using an Iranian phone number and used his work as a taxi driver as cover while watching staff who had worked at the embassy in Tehran. He denies the charge and is due at the Old Bailey on 18 December.",
+        "Police said they did not believe there was any direct or imminent threat to the public. The Foreign Office summoned the Iranian ambassador, and Counter Terrorism Policing described it as highly concerning that the alleged targets worked for a UK government department. A 28-year-old woman arrested at the same time was released on bail.",
+        "The allegations in this case are about people being watched in person, not about gadgets, and we are not suggesting any device was involved. But in the wider world of surveillance, from state-backed operations to stalkers and controlling partners, small electronics are often part of the picture: Bluetooth tags slipped into bags or cars, magnetic GPS units under bumpers, and cameras or microphones hidden in chargers, clocks and smoke alarms.",
+        "That is why security teams who protect diplomats, executives and journalists sweep rooms and vehicles as a matter of routine. The same basic checks are open to anyone with a phone and ten minutes, whether you work somewhere sensitive or simply want to know your car, home or hotel room is clear."
+      ],
+      "takeaways": [
+        "If your phone warns that an unknown tracker is travelling with you, take it seriously. iPhone and Android both alert you to some tags, and Android lets you scan manually.",
+        "Check the car's usual hiding spots: bumpers, wheel arches, behind the number plate, under the seats, the boot and the OBD port under the dashboard.",
+        "In a room, look closely at anything that faces the bed, sofa or desk: chargers, clocks, smoke alarms and air fresheners. A phone torch held by your eye can show a lens glint.",
+        "If you think you are being watched or followed, don't confront anyone. Note times, places and vehicles and contact the police on 101, or 999 in an emergency. Government staff should also report it to their security team."
+      ],
+      "sources": [
+        {
+          "name": "BBC News: Iranian man denies spying on UK Foreign Office staff",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo"
+        }
+      ],
+      "relatedGuides": [
+        "bug-sweep",
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1510844248498-7aa443f239e2",
+        "alt": "Traffic light trails on a London street at night",
+        "credit": "Jack Young on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/timelapsed-photo-of-street-during-nighttime-W0PJ0nhhw0o"
+      }
     }
   ]
 }
