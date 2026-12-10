@@ -636,6 +636,46 @@
         "credit": "Clem Onojeghuo on Unsplash",
         "creditUrl": "https://unsplash.com/photos/red-take-away-neon-signage-P7-_EB3gQuA"
       }
+    },
+    {
+      "slug": "hidden-camera-kitchen-cupboard-tracker-car-wheel-ballymena-stalking",
+      "date": "2026-12-10",
+      "title": "Hidden camera on a kitchen cupboard and a tracker on her car: NI case",
+      "description": "A Co Antrim man stalked his ex-wife with a tracker on her car and hidden cameras in her home. What happened, and how to check your own home and car after a break-up.",
+      "kicker": "Hidden cameras",
+      "h1": "A camera on the kitchen cupboards and a tracker behind the wheel",
+      "intro": "Most hidden camera stories are about places we visit, like hotels and holiday lets. This case from Northern Ireland is a reminder that it can also happen at home, set up by someone who once had a key and knows the routine.",
+      "paragraphs": [
+        "Shaun Dougan, 41, from Ballymena, admitted stalking his ex-wife between February and April 2024. At Antrim County Court in September 2025 he was given an enhanced combination order of two years' probation and 100 hours of community service, with a five-year restraining order, according to the Irish Times.",
+        "The report says she found a tracking device on her car in April 2024. It had been cable-tied behind a rear wheel.",
+        "She then searched her home. On top of the kitchen cupboards she found a hidden camera with its LED light taped over, and behind her TV a strange plug linked to an Amazon Blink camera. Only after talking the incidents through with her manager did she realise these were part of a covert surveillance system.",
+        "He had also got into her Instagram account, read her private messages and spread them at her workplace. The judge called his conduct \"deplorable\" and warned that any breach would almost certainly mean prison.",
+        "The lesson is that a quick look in the right places can turn a vague feeling of being watched into evidence. High shelves, the tops of cupboards and the cluster of plugs behind a TV are easy to overlook in a home you know well."
+      ],
+      "takeaways": [
+        "After a break-up, or if someone seems to know things they shouldn't, check the high places in your home: tops of cupboards and wardrobes, shelves, and anything pointing at where you sit or sleep. Look behind the TV for plugs, adaptors or small boxes you don't recognise.",
+        "Check your car too: wheel arches, behind the wheels, the bumpers, under the seats and in the boot. A garage can help you look underneath.",
+        "Change your passwords, turn on two-step verification and check which devices are signed in to your email, social media and router. Smart cameras and plugs on your Wi-Fi should all be ones you set up yourself.",
+        "ValeScan helps you check: on Android its Wi-Fi camera check helps you spot camera-like devices on the network you're connected to, the Bluetooth scan and Tracker Watch help you spot tags such as AirTags, and the guided room and vehicle checks walk you through likely spots. It can't find cameras that only record to a memory card, wired devices, GPS trackers using mobile data only, or anything switched off.",
+        "If you find something, photograph it where it is, don't remove it, get somewhere safe and report it to the police on 101. If you're in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "The Irish Times: Ex-husband who planted surveillance devices on wife avoids prison",
+          "url": "https://www.irishtimes.com/crime-law/courts/2025/09/02/ex-husband-who-planted-surveillance-devices-on-wife-avoids-prison"
+        }
+      ],
+      "relatedGuides": [
+        "bug-sweep",
+        "hidden-camera-detector",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1601760561441-16420502c7e0",
+        "alt": "A small apartment kitchen with white wall cupboards, steel appliances and a white pendant lamp",
+        "credit": "Clay Elliot on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/1by_GbwEMwc"
+      }
     }
   ]
 }
