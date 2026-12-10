@@ -3,10 +3,37 @@
   "photo": "https://images.unsplash.com/photo-1489528792647-46ec39027556",
   "photoCredit": "Unsplash",
   "slides": [
-    {"type": "hook", "kicker": "Real case · West Yorkshire", "headline": "Someone was seen under his car. Two days later, he was burgled."},
-    {"type": "text", "label": "What happened", "body": "A Bradford gang stuck magnetic trackers to the rear axles of takeaway owners' cars.\n\nAn app showed them where each owner lived and when the house was empty.\n\nOne owner in Tingley was burgled on 22 December 2020.", "note": "Source: ITV News Calendar"},
-    {"type": "text", "label": "How it was caught", "body": "He told police a man had been seen going under his car two days earlier.\n\nAn officer checked underneath and found the tracker on the axle.\n\nIt led to more trackers, and three men were jailed for a total of 18 years."},
-    {"type": "steps", "label": "Your 2-minute check", "steps": ["Torch on the rear axle, wheel arches and behind the bumpers.", "Feel along metal edges for a small magnetic box.", "Run a ValeScan Bluetooth scan to spot trackers moving with you."], "note": "Found one? Photograph it, leave it in place and call 101 (999 if you're in danger)."},
-    {"type": "close", "line": "The full story and a step-by-step check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+    {
+      "type": "hook",
+      "kicker": "Real case · West Yorkshire",
+      "headline": "Someone was seen under his car. Two days later, he was burgled."
+    },
+    {
+      "type": "text",
+      "label": "What happened",
+      "body": "A Bradford gang stuck magnetic trackers to the rear axles of takeaway owners' cars.\n\nAn app showed them where each owner lived and when the house was empty.\n\nOne owner in Tingley was burgled on 22 December 2020.",
+      "note": "Source: ITV News Calendar"
+    },
+    {
+      "type": "text",
+      "label": "How it was caught",
+      "body": "He told police a man had been seen going under his car two days earlier.\n\nAn officer checked underneath and found the tracker on the axle.\n\nIt led to more trackers, and three men were jailed for nearly 18 years between them."
+    },
+    {
+      "type": "steps",
+      "label": "Your 2-minute check",
+      "steps": [
+        "Torch on the rear axle, wheel arches and behind the bumpers.",
+        "Feel along metal edges for a small magnetic box.",
+        "Run a ValeScan scan for Bluetooth tags like AirTags. Plug-in GPS boxes need the hands-on check."
+      ],
+      "note": "Found one? Photograph it, leave it in place and call 101 (999 if you're in danger)."
+    },
+    {
+      "type": "close",
+      "line": "The full story and a step-by-step check:",
+      "link": "valescan.app/news",
+      "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."
+    }
   ]
 }
