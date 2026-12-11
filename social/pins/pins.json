@@ -543,6 +543,100 @@
    "board": "Travel Safety & Privacy",
    "title": "30 people filmed by cameras hidden in Airbnb air fresheners",
    "desc": "A Glasgow doctor hid cameras in air fresheners and smoke alarms, filming 30 people including Airbnb guests. What to check."
+  },
+  {
+   "id": "c21",
+   "type": "case",
+   "slug": "hidden-camera-hospital-staff-toilet-belfast-colleague-jailed",
+   "link": "https://valescan.app/news/hidden-camera-hospital-staff-toilet-belfast-colleague-jailed/",
+   "photo": "https://images.unsplash.com/photo-1711361234578-1845b58b20c0",
+   "kicker": "Real case · Belfast",
+   "headline": "A colleague spotted an odd black cube in the staff toilet",
+   "sub": "It was a hidden camera. What to look for at work.",
+   "board": "Hidden Camera Detection Tips",
+   "title": "Hidden camera in a hospital staff toilet: spotted by a colleague",
+   "desc": "A Belfast hospital worker filmed at least 23 women with a camera in a staff toilet. A colleague noticed an odd black cube. What to look for at work."
+  },
+  {
+   "id": "c22",
+   "type": "case",
+   "slug": "tracker-under-car-found-by-friend-aberdeenshire-stalker-sentenced",
+   "link": "https://valescan.app/news/tracker-under-car-found-by-friend-aberdeenshire-stalker-sentenced/",
+   "photo": "https://images.unsplash.com/photo-1681622688343-3fe5622a9dd1",
+   "kicker": "Real case · Aberdeenshire",
+   "headline": "A friend checked her car at work and found a tracker underneath",
+   "sub": "How to check your own car.",
+   "board": "Car Security & Anti-Theft",
+   "title": "Friend finds a tracker under a woman's car at work",
+   "desc": "A friend checking a woman's car found a tracker underneath, and her ex admitted stalking. How to check your car and accounts."
+  },
+  {
+   "id": "c23",
+   "type": "case",
+   "slug": "airtag-on-work-van-grille-husband-tracked-hampshire-stalking",
+   "link": "https://valescan.app/news/airtag-on-work-van-grille-husband-tracked-hampshire-stalking/",
+   "photo": "https://images.unsplash.com/photo-1671281367997-29a7e3df7d99",
+   "kicker": "Real case · Hampshire",
+   "headline": "Fitting a spotlight to his van, he found an AirTag on the grille",
+   "sub": "How to check your own van or car.",
+   "board": "Car Security & Anti-Theft",
+   "title": "Tradesman finds an AirTag wired to his van's front grille",
+   "desc": "A tradesman fitting a spotlight found an AirTag on his van's grille. How to check your van or car."
+  },
+  {
+   "id": "l16",
+   "type": "list",
+   "slug": "airtag-hidden-in-coat-lining-stalker-sentenced",
+   "link": "https://valescan.app/news/airtag-hidden-in-coat-lining-stalker-sentenced/",
+   "photo": "https://images.unsplash.com/photo-1783432784323-8d53cb6e5c76",
+   "kicker": "New Year's Eve",
+   "headline": "Going out for New Year? 4 quick safety checks",
+   "items": [
+    "Check coat and bag linings before you go",
+    "Share your location only with someone you trust",
+    "Run a Bluetooth scan when you get home",
+    "Found something? Photograph it and call 101"
+   ],
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "Going out for New Year's Eve? 4 quick tracker safety checks",
+   "desc": "Quick checks for coats, bags and phones before and after a night out, based on a real AirTag-in-a-coat case."
+  },
+  {
+   "id": "l17",
+   "type": "list",
+   "slug": "airtag-on-work-van-grille-husband-tracked-hampshire-stalking",
+   "link": "https://valescan.app/news/airtag-on-work-van-grille-husband-tracked-hampshire-stalking/",
+   "photo": "https://images.unsplash.com/photo-1671281367997-29a7e3df7d99",
+   "kicker": "Van owners",
+   "headline": "Where trackers get hidden on a van",
+   "items": [
+    "Behind the front grille",
+    "Under the bumpers",
+    "Inside the wheel arches",
+    "Under the rear axle",
+    "In the cab: under seats and in door pockets"
+   ],
+   "board": "Car Security & Anti-Theft",
+   "title": "Where trackers get hidden on a work van (and how to check)",
+   "desc": "Real cases found trackers behind a van grille and under a car's rear axle. A quick check for tradespeople and van owners."
+  },
+  {
+   "id": "l18",
+   "type": "list",
+   "slug": "hidden-camera-hospital-staff-toilet-belfast-colleague-jailed",
+   "link": "https://valescan.app/news/hidden-camera-hospital-staff-toilet-belfast-colleague-jailed/",
+   "photo": "https://images.unsplash.com/photo-1711361234578-1845b58b20c0",
+   "kicker": "At work",
+   "headline": "Hidden camera check for work toilets and changing rooms",
+   "items": [
+    "Look for odd boxes or cubes that don't belong",
+    "Check anything pointing at cubicles or benches",
+    "Look at clocks, chargers and air fresheners",
+    "Don't touch it: tell a manager and call police"
+   ],
+   "board": "Hidden Camera Detection Tips",
+   "title": "How to check work toilets and changing rooms for hidden cameras",
+   "desc": "A colleague spotted an odd black cube in a hospital staff toilet. What to look for at work, and what to do."
   }
  ]
 }
