@@ -1,0 +1,30 @@
+name: Render Pinterest pins
+on:
+  push:
+    branches: [claude/project-thread-q3bpyt]
+    paths: ["social/pins/pins.json", "social/pins/render_pins.py", ".github/workflows/render-pins.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: render-pins
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "pillow>=11,<12"
+      - run: python social/pins/render_pins.py social/pins/pins.json
+      - name: Commit pins
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add social/pins/out/*.jpg || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Render Pinterest pins"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
