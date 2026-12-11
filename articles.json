@@ -2020,6 +2020,380 @@
         "credit": "Maria Ziegler on Unsplash",
         "creditUrl": "https://unsplash.com/photos/keys-on-hand-jJnZg7vBfMs"
       }
+    },
+    {
+      "slug": "how-to-check-your-home-for-listening-devices-bugs",
+      "date": "2026-12-11",
+      "title": "How to check your home for listening devices: a bug sweeper's guide",
+      "description": "A listening device hidden in a phone charger. Another in a plug socket. Where home bugs hide, the warning signs, and how to check your house with your phone.",
+      "kicker": "Listening devices",
+      "h1": "Is my house bugged? How to check for listening devices",
+      "intro": "The clearest sign of a bug is someone repeating things they could only know if they'd heard you. That's how two recent UK victims realised something was wrong. Here's where home listening devices are usually hidden and how to check.",
+      "paragraphs": [
+        "In Cleethorpes, a man gave a woman a phone charger with a listening device hidden inside. He used it to listen to her home and sent her messages about what he'd heard. He was jailed for two years for stalking. In Suffolk, a woman noticed a man kept mentioning where she'd been and things she'd said in private. He had hidden tracking and listening devices on cars and at her workplace, including in a plug socket.",
+        "Consumer bugs are cheap and small, and most need power, which tells you where to look. Chargers, plug adapters, extension leads and anything permanently plugged in are favourites, because they never run flat. Others use a SIM card so the owner can dial in and listen, and some use Wi-Fi or Bluetooth.",
+        "Start with gifts and gadgets. List anything electrical that arrived from someone else, especially a person you're worried about: chargers, speakers, clocks, plug-in air fresheners, phone stands, teddy bears with electronics. Then look at sockets and switches for scratches, loose screws or a face plate that doesn't match the others.",
+        "Your phone can narrow it down. ValeScan's Bluetooth scan shows devices announcing themselves nearby, and on Android the Wi-Fi check lists everything on your home network and flags devices you don't recognise. The magnetic search helps you find electronics hidden inside objects; compare a suspect charger with one you know is genuine. The guided room check takes you through each room in the order a professional sweep would.",
+        "ValeScan was built by a founder who spent 18 years in the military specialising in counter-surveillance and bug sweeping, followed by 5 years of covert law-enforcement technical surveillance work. The honest advice from that experience: a phone check finds a lot of cheap consumer devices, but not a switched-off recorder or a SIM bug that's idle. If the stakes are high, get a professional sweep."
+      ],
+      "takeaways": [
+        "The biggest warning sign is someone knowing what you said in private.",
+        "Check anything electrical that came from someone else: chargers, plug adapters, extension leads, speakers and clocks.",
+        "Look at sockets and switches for scratches, loose screws and mismatched face plates.",
+        "Use ValeScan's Bluetooth scan, Wi-Fi check on Android, magnetic search and the guided room check to narrow down what to examine.",
+        "If you find something, photograph it, don't talk about it in that room, and report it to the police. National Stalking Helpline: 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Yorkshire Post: Devious stalker installed secret listening device on victim's phone charger",
+          "url": "https://www.yorkshirepost.co.uk/news/crime/devious-stalker-installed-secret-listening-device-on-victims-phone-charger-and-tormented-her-with-messages-about-what-he-heard-3728352"
+        },
+        {
+          "name": "Hits Radio: Man from Beck Row sentenced for stalking woman with tracking devices",
+          "url": "https://www.hellorayo.co.uk/hits-radio/suffolk/news/beck-row-man-sentenced-stalking-tracking-devices"
+        }
+      ],
+      "relatedGuides": [
+        "bug-sweep",
+        "hidden-camera-detector"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1610056494071-9373f12bf769",
+        "alt": "A hand holding a white electric plug",
+        "credit": "Kelly Sikkema on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/person-holding-white-electric-plug-fZirmwarM0E"
+      }
+    },
+    {
+      "slug": "is-my-partner-tracking-me-phone-car-how-to-check",
+      "date": "2026-12-11",
+      "title": "Is my partner or ex tracking me? How to check your phone, car and bags",
+      "description": "Location sharing left on, a tag in your bag, a tracker under the car. The common ways partners and exes track each other, and a step-by-step check you can do today.",
+      "kicker": "Tracking devices",
+      "h1": "Is someone I know tracking me? A step-by-step check",
+      "intro": "Most covert tracking in the UK isn't done by strangers or spies. It's done by partners and exes, using tools that are cheap and easy: shared location settings, Bluetooth tags and GPS trackers. If someone always seems to know where you are, here's how to check all three.",
+      "paragraphs": [
+        "Start with your phone's sharing settings, because it's the simplest way to be tracked and often set up while you were together. On iPhone, Safety Check, under Settings then Privacy & Security, lets you review who can see your location and what apps can access, and Emergency Reset stops sharing with everyone at once. It needs iOS 16 or later. On Android, check location sharing in Google Maps and any family or safety apps you didn't install yourself.",
+        "Next, Bluetooth tags. iPhones warn about unknown AirTags and, from iOS 17.5, compatible tags from other makers. Android 6.0 and later has unknown tracker alerts and a manual Scan now under Safety & emergency. Alerts can take time, so also check bags, coat linings, the car and your children's things for a coin-sized tag. ValeScan's Bluetooth scan shows tags nearby so you can find the hiding place, and Tracker Watch flags a device that keeps turning up wherever you go.",
+        "Then the car. In the case behind the 'Once Is Enough' campaign, reported by ITV, a garage found a tracker under a woman's bumper that police linked to her ex-partner's phone. Check under the bumpers, wheel arches, behind the number plate, under the seats, the boot and the OBD port. GPS trackers that use mobile data don't show on Bluetooth, so ValeScan's magnetic search and guided vehicle check help you go over the car by hand.",
+        "Think about safety before you act. Switching off sharing or removing a tracker tells the other person you know. If you're worried about how they'll react, speak to a domestic abuse service or the police first and make a plan."
+      ],
+      "takeaways": [
+        "Phone first: iPhone Safety Check (Settings, Privacy & Security). On Android, check Google Maps location sharing and unfamiliar apps.",
+        "Bluetooth tags: keep unknown tracker alerts on, run a manual scan, and use ValeScan Tracker Watch to spot a tag that follows you.",
+        "Car: bumpers, wheel arches, number plate, seats, boot and OBD port. Use a magnetic, hands-on search for GPS units.",
+        "Plan before you act. 999 in danger. National Domestic Abuse Helpline: 0808 2000 247. National Stalking Helpline: 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Apple Personal Safety User Guide: How Safety Check on iPhone works",
+          "url": "https://support.apple.com/en-gb/guide/personal-safety/ips2aad835e1"
+        },
+        {
+          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
+          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+        },
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        },
+        {
+          "name": "ITV News: Domestic abuse survivor demands law change after ex tracks her car",
+          "url": "https://www.itv.com/news/2026-10-12/domestic-abuse-survivor-demands-law-change-after-ex-tracks-her-car"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1567925034354-b1d753b4ba24",
+        "alt": "A woman leaning against a wall using her smartphone",
+        "credit": "Chris Yang on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/woman-leaning-back-on-white-wall-and-using-smartphone-EcWOVYEe87s"
+      }
+    },
+    {
+      "slug": "hidden-camera-disguises-smoke-alarm-clock-charger-air-freshener",
+      "date": "2026-12-11",
+      "title": "Hidden camera disguises: how to tell a fake clock, charger, air freshener or smoke alarm",
+      "description": "Alarm clocks in Whitby and Peterborough. Air fresheners in Glasgow. A phone behind the toiletries in Norfolk. The objects UK voyeurs actually used, and how to spot one.",
+      "kicker": "Hidden cameras",
+      "h1": "The everyday objects that hide cameras, and how to spot a fake",
+      "intro": "Spy cameras are sold already built into everyday objects, so the device in a voyeurism case is usually something you'd never look at twice. Real UK cases show the same handful of disguises again and again. Here they are, with the tell-tale signs.",
+      "paragraphs": [
+        "Alarm clocks. A holiday cottage owner in Whitby hid a motion-triggered camera in an alarm clock beside the main bed; a guest found the memory card. A landlord in Peterborough hid a camera in a clock in a 17-year-old lodger's bedroom. Tell-tale signs: a clock facing the bed rather than the pillow, a tiny dark dot in the face, a cable to a USB charger when it doesn't need one.",
+        "Air fresheners. A doctor in Glasgow was jailed in 2025 after a guest noticed two air fresheners in his Airbnb bathroom pointing at the toilet and shower. Tell-tale signs: two in a small room, aimed at the toilet, shower or bed, and a model that's never been refilled.",
+        "Phones and toiletries. In Drayton, Norfolk, a man hid a phone camera behind toiletries on a bathroom shelf; one of the girls he filmed found it. Look behind bottles, in shelving and inside cupboards that face the shower.",
+        "USB chargers and plug adapters. Hidden camera chargers have a pinhole lens in the face. Be wary of a charger or adapter you didn't bring, with nothing plugged into it, pointing at the bed. Smoke alarms are another common shell: look for one on a wall rather than a ceiling, two in one room, or a dark dot that isn't a test light.",
+        "Your phone helps you decide which objects to examine. On Android, ValeScan's Wi-Fi check flags camera-like devices on the network and nearby camera hotspots. On Android and iPhone, the magnetic search helps you tell an empty plastic shell from one packed with electronics. Then use a torch in the dark to look for a lens reflection."
+      ],
+      "takeaways": [
+        "Most common disguises: alarm clocks, air fresheners, USB chargers, plug adapters and smoke alarms.",
+        "Warning signs: aimed at the bed, shower or toilet; duplicates; cables or chargers that don't need to be there; a tiny dark dot.",
+        "Use ValeScan's Wi-Fi check on Android and the magnetic search to narrow it down, then a torch sweep.",
+        "Found one? Photograph it, don't touch it, leave if you feel unsafe and report it to the police.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Yorkshire Post: Landlord of Whitby holiday cottage used spy camera to watch couples",
+          "url": "https://www.yorkshirepost.co.uk/news/pervert-landlord-whitby-holiday-cottage-used-spy-camera-watch-couples-bed-1899320"
+        },
+        {
+          "name": "STV News: Doctor spied on people with secret cameras hidden in Airbnb",
+          "url": "https://news.stv.tv/west-central/doctor-spied-on-people-with-secret-cameras-hidden-in-airbnb"
+        },
+        {
+          "name": "ITV News Anglia: Norfolk man jailed for using hidden cameras to film young girls in bathroom",
+          "url": "https://www.itv.com/news/anglia/2026-10-30/man-jailed-for-using-hidden-cameras-to-film-young-girls-in-bathroom"
+        },
+        {
+          "name": "Landlord Today: Voyeur landlord put on sex offenders register for 10 years",
+          "url": "https://landlordtoday.co.uk/breaking-news/2021/2/voyeur-landlord-put-on-sex-offenders-register-for-10-years"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "check-hotel-room-for-hidden-cameras"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1415604934674-561df9abf539",
+        "alt": "A digital alarm clock",
+        "credit": "Ales Krivec on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/turned-on-gray-alarm-clock-displaying-1011-ZMZHcvIVgbg"
+      }
+    },
+    {
+      "slug": "holiday-cottage-caravan-hidden-camera-check",
+      "date": "2026-12-11",
+      "title": "Holiday cottages and static caravans: how to check for hidden cameras",
+      "description": "A Whitby cottage owner filmed couples for 13 months with a clock camera. How to check a holiday let, lodge or static caravan when you arrive, in about ten minutes.",
+      "kicker": "Hidden cameras",
+      "h1": "Checking a holiday cottage or caravan for hidden cameras",
+      "intro": "Holiday cottages, lodges and static caravans are often owned by one person who has keys and time alone in the property between guests. The vast majority are fine. But one well-known Yorkshire case shows why a quick check at the start of your stay is worth it.",
+      "paragraphs": [
+        "The owner of a 19th-century holiday cottage in Whitby hid a camera inside an alarm clock beside the main bed. It was triggered by motion and could record in the dark. He admitted recording couples for 13 months. He was caught when a guest, who had gone to bed feeling ill, noticed something odd about the clock, found a memory card inside it and called the police. The owner was jailed for 12 months.",
+        "That camera recorded to a memory card, which matters. It didn't need Wi-Fi, so it wouldn't have appeared on any network scan. The only way to find it was to look closely at the clock. Many newer cameras do stream over Wi-Fi so the owner can watch live, and those can be spotted electronically.",
+        "Here's the routine. On Android, join the cottage or park Wi-Fi and run ValeScan's Wi-Fi check, which lists the devices on the network and flags camera-like ones, and checks nearby hotspots for cameras broadcasting their own network. On both Android and iPhone, use the magnetic search on clocks, smoke alarms and chargers to find the ones with electronics inside, and follow the guided room check round the bedrooms and bathroom.",
+        "Then the physical check. In caravans and lodges, look at ceiling vents, wall-mounted heaters and the smoke alarm, because the rooms are small and everything is close to the bed. Lights off, torch on, look for a lens reflection. Pay particular attention to clocks and anything plugged in beside the bed."
+      ],
+      "takeaways": [
+        "Memory-card cameras don't show up on Wi-Fi, so always finish with a physical check.",
+        "On Android, run ValeScan's Wi-Fi check on the property or park Wi-Fi first.",
+        "Check clocks, smoke alarms, vents, heaters and chargers near the bed and in the bathroom.",
+        "If you find something, photograph it, leave, and report it to the booking site or park and the police.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Yorkshire Post: Landlord of Whitby holiday cottage used spy camera to watch couples",
+          "url": "https://www.yorkshirepost.co.uk/news/pervert-landlord-whitby-holiday-cottage-used-spy-camera-watch-couples-bed-1899320"
+        },
+        {
+          "name": "Airbnb Newsroom: An update on our policy on security cameras",
+          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "check-hotel-room-for-hidden-cameras"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e",
+        "alt": "A stone cottage with a slate roof in a garden",
+        "credit": "Abby Rurenko on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/stone-cottage-in-edinburgh-garden-uOYak90r4L0"
+      }
+    },
+    {
+      "slug": "check-office-meeting-room-for-bugs-before-sensitive-meeting",
+      "date": "2026-12-11",
+      "title": "Checking a meeting room for bugs before a sensitive meeting: a practical guide",
+      "description": "Deal talks, a disciplinary, a legal dispute. What a quick pre-meeting check can and can't find, from a specialist with 18 years in military counter-surveillance.",
+      "kicker": "Surveillance",
+      "h1": "How to check an office or meeting room for bugs",
+      "intro": "Business surveillance usually isn't James Bond. It's a cheap recorder left in a meeting room, a phone in a bag, a smart speaker nobody switched off, or a Wi-Fi camera put in 'for security'. A pre-meeting check takes ten minutes and catches a lot of it.",
+      "paragraphs": [
+        "ValeScan was built by a founder who spent 18 years in the military specialising in counter-surveillance and bug sweeping, followed by 5 years of covert law-enforcement technical surveillance work. In practice, most corporate leaks come from people and devices already in the room rather than exotic kit, so a pre-meeting check starts with the obvious.",
+        "Clear the room. Ask who has had access since it was last used. Remove or switch off anything you didn't put there: smart speakers, conference phones you're not using, chargers, plug adapters and gifts left on the table. Look under the table, behind screens and in ceiling tiles and vents.",
+        "Then the electronic checks. ValeScan's Bluetooth scan lists devices announcing themselves nearby, which will pick up some recorders, trackers and phones. On Android, the Wi-Fi check lists the devices on the network you're joined to and flags cameras and unknown devices, and it checks nearby hotspots for devices broadcasting their own network. The magnetic search helps you check a table edge, lamp or charger for hidden electronics. Each check is logged, so you have a record of what was done.",
+        "Be clear about the limits. A phone can't detect a switched-off recorder, a device that only records to memory, or a professional bug designed to stay quiet. A proper technical surveillance countermeasures (TSCM) sweep uses specialist equipment and takes hours. UK quotes vary enormously: one mystery-shopping exercise found £600 to £3,400 for the same job, so ask exactly what kit and time you're paying for.",
+        "For routine meetings, a guided phone check plus good habits (phones out of the room, no gifts on the table, a room booked at short notice) goes a long way. For mergers, litigation or anything that would hurt if it leaked, bring in a professional."
+      ],
+      "takeaways": [
+        "Most business leaks come from people, phones and devices already in the room. Clear it first.",
+        "Check under tables, behind screens, in ceiling tiles and vents, and remove chargers, speakers and gifts.",
+        "Use ValeScan's Bluetooth scan, Wi-Fi check on Android and magnetic search, and keep the log.",
+        "For high-stakes meetings, book a professional TSCM sweep and ask what equipment and time you're getting.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Verrimus: Mystery shopping for TSCM service providers in the UK",
+          "url": "https://www.verrimus.com/tscm-service-providers-in-the-uk/"
+        },
+        {
+          "name": "BBC News: Iranian man denies spying on UK Foreign Office staff",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo"
+        }
+      ],
+      "relatedGuides": [
+        "bug-sweep",
+        "hidden-camera-detector"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1771147372627-7fffe86cf00b",
+        "alt": "Orange chairs around a conference room table",
+        "credit": "Jakub Żerdzicki on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/orange-chairs-around-a-conference-room-table-Jrq1Bmb2Mmk"
+      }
+    },
+    {
+      "slug": "found-a-tracker-on-my-car-what-to-do-uk",
+      "date": "2026-12-11",
+      "title": "Found a tracker on your car? What to do next in the UK, step by step",
+      "description": "Don't rip it off and bin it. How to record it, find out who owns an AirTag, report it to police, and check the rest of the car for a second device.",
+      "kicker": "GPS trackers",
+      "h1": "I've found a tracker on my car. What now?",
+      "intro": "Finding a tracker is frightening, and the instinct is to pull it off and throw it away. Don't, at least not yet. What you do in the next ten minutes can make the difference between a police report that goes nowhere and one that leads somewhere.",
+      "paragraphs": [
+        "First, make sure you're safe. If you think the person who fitted it is nearby or you're in danger, leave and call 999. Otherwise, photograph the tracker exactly where it is, with something to show the location on the car, and note the date, time and place.",
+        "If it's an AirTag or other Find My tag, hold an iPhone or an NFC-capable Android phone against it. Apple says this shows the serial number and part of the owner's phone number or email address. Screenshot it. Police can ask Apple for the account details behind a serial number. If it's a GPS unit with a SIM card, note any markings and don't open it.",
+        "Report it. Call 101, or 999 in an emergency. Tell them where it was, show them your photos and any phone alerts, and explain anything else that has happened, such as messages or someone turning up where you are. Stalking and harassment depend on a course of conduct, so other incidents matter, as ITV's 'Once Is Enough' case showed. The National Stalking Helpline (0808 802 0300) can help you through it.",
+        "Check for a second device. People who fit one tracker often fit another, sometimes a Bluetooth tag and a GPS unit together. Go round the bumpers, wheel arches, number plate, seats, boot and OBD port. ValeScan's Bluetooth scan helps you find more tags, the magnetic search helps you find magnetic GPS units, and the guided vehicle check makes sure you don't miss a spot.",
+        "Then keep watching. Turn on ValeScan's Tracker Watch so you'll know if a new device starts following you, and keep its PDF report for the police. Disabling or removing a tracker tells its owner you've found it, so get advice on timing if you're worried about how they'll react."
+      ],
+      "takeaways": [
+        "Stay safe, then photograph the tracker in place with the date, time and location.",
+        "Tap an AirTag with your phone to see its serial number and part of the owner's contact details. Screenshot it.",
+        "Report it on 101 or 999, with any other incidents. National Stalking Helpline: 0808 802 0300.",
+        "Check for a second device with a Bluetooth scan, magnetic search and the guided vehicle check, then run Tracker Watch.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
+          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+        },
+        {
+          "name": "ITV News: Domestic abuse survivor demands law change after ex tracks her car",
+          "url": "https://www.itv.com/news/2026-10-12/domestic-abuse-survivor-demands-law-change-after-ex-tracks-her-car"
+        },
+        {
+          "name": "Crown Prosecution Service: Stalking or Harassment legal guidance",
+          "url": "https://www.cps.gov.uk/legal-guidance/stalking-and-harassment"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1696276938988-174b1bbc764c",
+        "alt": "A car parked in a dark parking garage",
+        "credit": "Priscilla Du Preez on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-car-parked-in-a-dark-parking-garage-WiIcFrGn-Qc"
+      }
+    },
+    {
+      "slug": "found-a-hidden-camera-what-to-do-uk",
+      "date": "2026-12-11",
+      "title": "Found a hidden camera in a rental, hotel or changing room? What to do next",
+      "description": "Photograph it, don't wipe it, report it. How to preserve evidence, who to tell, and how to check the rest of the room for a second camera.",
+      "kicker": "Hidden cameras",
+      "h1": "I think I've found a hidden camera. What should I do?",
+      "intro": "In most UK voyeurism cases, the person who finds the camera is the one who gets it to court. A woman photographed a phone behind a gym ceiling tile. A guest in Whitby found a memory card in a clock. A Glasgow Airbnb guest noticed air fresheners aimed at the shower. Here's what to do if it's you.",
+      "paragraphs": [
+        "Get safe first. If you're in a rental or someone's home and you feel unsafe, leave. Cover yourself or leave the room before you investigate.",
+        "Record it. Photograph the device where it is, from a few angles, with the room visible. Note the date, time and address. Avoid wiping, unplugging or opening it if you can, because the police may want fingerprints and the memory card or cloud account is the evidence. If it's somewhere public and it might be removed, tell staff and ask them to secure it until police arrive.",
+        "Report it. Call the police on 101, or 999 if the person is there or you're in danger. Voyeurism is a criminal offence. Then tell the platform or venue: Airbnb has banned indoor cameras in all listings since April 2024, and hotels, gyms and employers will want to know. Ask for the reference numbers.",
+        "Check for others. People who hide one camera often hide several; police in a Teesside case seized up to 35 devices. On Android, ValeScan's Wi-Fi check lists devices on the network and flags camera-like ones, and checks nearby hotspots. On both phones, the magnetic search and guided room check help you go over the rest of the room methodically.",
+        "Look after yourself. Finding out you may have been filmed is distressing. Victim Support (08 08 16 89 111) offers free help whether or not you report it."
+      ],
+      "takeaways": [
+        "Leave if you feel unsafe. Then photograph the camera in place and note the time and address.",
+        "Don't wipe, open or unplug it if you can avoid it. Ask staff to secure it.",
+        "Report it to police (101, or 999 in an emergency) and to the platform or venue.",
+        "Check for a second camera with ValeScan's Wi-Fi check on Android, the magnetic search and the guided room check.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Airbnb Newsroom: An update on our policy on security cameras",
+          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
+        },
+        {
+          "name": "Hits Radio Kent: Tonbridge gym cleaner hid phone to spy on women's showers",
+          "url": "https://www.hellorayo.co.uk/hits-radio/kent/news/tonbridge-gym-cleaner-hid-phone-to-spy-on-women-showers"
+        },
+        {
+          "name": "Cleveland Police: Jail for man who secretly filmed members of the public at venue",
+          "url": "https://www.cleveland.police.uk/news/cleveland/news/2025/december/jail-for-man-who-secretly-filmed-members-of-the-public-at-venue/"
+        },
+        {
+          "name": "Yorkshire Post: Landlord of Whitby holiday cottage used spy camera to watch couples",
+          "url": "https://www.yorkshirepost.co.uk/news/pervert-landlord-whitby-holiday-cottage-used-spy-camera-watch-couples-bed-1899320"
+        },
+        {
+          "name": "STV News: Doctor spied on people with secret cameras hidden in Airbnb",
+          "url": "https://news.stv.tv/west-central/doctor-spied-on-people-with-secret-cameras-hidden-in-airbnb"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "check-hotel-room-for-hidden-cameras"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1723729544758-dd3142bc7df5",
+        "alt": "A hotel room with two beds and a nightstand",
+        "credit": "Tristan Ruark on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-hotel-room-with-two-beds-and-a-night-stand-U8836oZpXAI"
+      }
+    },
+    {
+      "slug": "motorbike-tracker-check-thieves-gps",
+      "date": "2026-12-11",
+      "title": "Motorbike owners: how thieves tag bikes to find where you live, and how to check",
+      "description": "Thieves fit small magnetic GPS units to bikes parked in the same spot every day, then come back for them at night. Where they hide them and how to check your bike.",
+      "kicker": "GPS trackers",
+      "h1": "Is there a tracker on my motorbike? How to check",
+      "intro": "Bikers have been warned for several years about a simple theft method: tag a high-value bike parked in the same place every day, find out where it sleeps, then steal it from there. Here's how it works and how to check.",
+      "paragraphs": [
+        "A warning shared among Ducati owners, citing the Metropolitan Police, described thieves fitting small magnetic GPS trackers to bikes parked regularly in central London. Small loggers record where the bike goes and are collected a few days later, revealing where it's kept overnight. The RAC has reported the same tactic with cheap Bluetooth tags on cars.",
+        "Where they go on a bike: under the seat, the rear subframe, the undertray, exposed frame rails further forward, around the headstock, and inside panniers and saddlebags. Anywhere a magnet will grab and a hand can reach in a few seconds.",
+        "How to check: when you take your disc lock off, run your hand under the seat and round the rear frame. Every so often, do a proper check with the seat off. ValeScan's Bluetooth scan picks up AirTags, SmartTags and Tiles near the bike, and Tracker Watch flags a tag that keeps turning up wherever you ride. Magnetic GPS loggers don't use Bluetooth, so use ValeScan's magnetic search to sweep the frame and panniers for magnets in odd places. If you have your own tracker fitted, note where it is so it doesn't confuse you.",
+        "Reduce the risk: vary where you park in town, use a rear disc lock and a ground anchor at home, and don't post photos that show where the bike is kept."
+      ],
+      "takeaways": [
+        "Thieves tag bikes parked in the same place every day to find where they live.",
+        "Check under the seat, rear subframe, undertray, frame rails, headstock and panniers.",
+        "Use ValeScan's Bluetooth scan and Tracker Watch for tags, and the magnetic search for magnetic GPS loggers.",
+        "Found one? Photograph it, leave it in place and call the police.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Biker and Bike: Thieves are bugging bikes and following them home",
+          "url": "https://www.bikerandbike.co.uk/thieves-are-bugging-bikes-and-following-them-home/"
+        },
+        {
+          "name": "RAC: Car criminals using cheap tracking devices to target drivers",
+          "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1776164020959-7a284d72db31",
+        "alt": "A black motorcycle parked outside a cafe",
+        "credit": "Roman on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/black-motorcycle-parked-outside-a-cafe-with-vines-N-tQW31-b_A"
+      }
     }
   ]
 }
