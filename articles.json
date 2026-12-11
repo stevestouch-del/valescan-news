@@ -790,6 +790,361 @@
         "credit": "Ollie Walls on Unsplash",
         "creditUrl": "https://unsplash.com/photos/jDo2IZm-uFc"
       }
+    },
+    {
+      "slug": "best-airtag-detector-app-uk-android-iphone",
+      "date": "2026-12-11",
+      "title": "Best AirTag detector apps in the UK (2026): what each one actually does",
+      "description": "Built-in phone alerts, AirGuard, Tracker Detect and ValeScan compared honestly: which trackers each finds, Android vs iPhone, what they cost and what none of them can do.",
+      "kicker": "Bluetooth trackers",
+      "h1": "The best AirTag detector apps for UK phones, compared honestly",
+      "intro": "If you think an AirTag or another tag might be following you, your phone can already help, and a handful of apps can help more. Here is what the built-in alerts, AirGuard, Apple's Tracker Detect and ValeScan each do, where they differ, and the limits they all share.",
+      "paragraphs": [
+        "Start with what's already on your phone. Since May 2024 Apple and Google have shared an industry standard for unwanted tracking alerts. An iPhone on iOS 17.5 or later and an Android phone on Android 6 or later will warn you when an unknown tracker that has been separated from its owner keeps moving with you. That covers AirTags and a growing list of compatible tags, and it costs nothing.",
+        "The built-in alerts have gaps. A tracker has to travel with you for a while before an alert fires. On Android you can also open Settings, then Safety & emergency, then Unknown tracker alerts, and tap Scan now. Apple's guide describes automatic alerts on iPhone rather than a manual scan, so iPhone users mostly wait to be told.",
+        "AirGuard is a free, open-source Android app from researchers at the Technical University of Darmstadt. It scans in the background for AirTags, Samsung SmartTags and Google Find My Device trackers, and by default warns you once a tracker has been seen in at least three different places. It has no ads or paid features. It is a strong free choice if all you want is a background tracker alarm on Android.",
+        "Apple's own Tracker Detect app for Android lets you run a manual scan for AirTags and Find My accessories that are away from their owner. It is basic: it does not run in the background, and it only covers Apple's network.",
+        "ValeScan works differently because it was built by a UK counter-surveillance (TSCM) specialist for checking places and vehicles, not just for alarms. Its Bluetooth scan helps you spot AirTags, SmartTags and Tiles near you. Tracker Watch takes short Bluetooth snapshots every few minutes while you're out and flags a device that keeps turning up in different places, with a map of where your phone saw it and a PDF report. The magnetic search uses your phone's sensor to help you find magnets and metal, such as a tracker stuck under a car, and guided room and vehicle checks walk you through where to look, step by step.",
+        "There are differences between phones. ValeScan's Wi-Fi camera check is Android only, because Apple doesn't let iPhone apps scan the Wi-Fi network for other devices. Bluetooth, Tracker Watch, magnetic search and the guided checks are on both. Full access is £4.99 a month, £49.99 a year or £129.99 lifetime, and a £2.99 week pass covers a single trip.",
+        "Whichever app you use, none of them can find everything. A GPS tracker that only uses mobile data doesn't show up in a Bluetooth scan, and nothing finds a device that is switched off. That's why the hands-on check of your car, bags and coat still matters."
+      ],
+      "takeaways": [
+        "Free and built in: make sure unknown tracker alerts are switched on, and on Android use Scan now after a journey if something feels off.",
+        "Free background alarm on Android: AirGuard. Basic manual AirTag scan on Android: Tracker Detect.",
+        "For guided checks of a car, van or room, a tracker log over time (Tracker Watch), magnetic search for hidden metal units, and on Android a Wi-Fi camera check, use ValeScan.",
+        "No app finds GPS trackers that only use mobile data, or anything switched off. Check the usual hiding spots by hand too.",
+        "If you find something, photograph it where it is and don't remove it yourself. Get somewhere safe and report it to the police on 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Apple Newsroom: Apple and Google deliver support for unwanted tracking alerts in iOS and Android",
+          "url": "https://www.apple.com/uk/newsroom/2024/05/apple-and-google-deliver-support-for-unwanted-tracking-alerts-in-ios-and-android/"
+        },
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        },
+        {
+          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
+          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+        },
+        {
+          "name": "F-Droid: AirGuard - AirTag protection (TU Darmstadt)",
+          "url": "https://f-droid.org/en/packages/de.seemoo.at_tracking_detection/"
+        },
+        {
+          "name": "Engadget: How to know if an AirTag is tracking you",
+          "url": "https://www.engadget.com/computing/accessories/how-to-know-if-an-airtag-is-tracking-you-130000764.html"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1545936288-8ff229caf7ec",
+        "alt": "A person holding an Android smartphone",
+        "credit": "Chris Coe on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/person-holding-android-smartphone-CoKsykDxKO4"
+      }
+    },
+    {
+      "slug": "how-to-find-a-tracker-on-your-car-step-by-step",
+      "date": "2026-12-11",
+      "title": "How to find a tracker on your car: a step-by-step check (UK)",
+      "description": "Where trackers get hidden on cars and vans, how to check with a torch and your phone, how to tell an AirTag from a GPS unit, and what to do if you find one.",
+      "kicker": "GPS trackers",
+      "h1": "How to find a tracker on your car, step by step",
+      "intro": "Trackers on cars are no longer rare. When ITV News asked UK police forces in 2024, the 14 that answered recorded GPS trackers in 217 stalking and coercive control cases in 2023, up from 52 in 2018. Here is how a counter-surveillance specialist would check a car, and what your phone can and can't do to help.",
+      "paragraphs": [
+        "First, know what you're looking for. There are two main types. Bluetooth tags such as AirTags, SmartTags and Tiles are small, cheap and run for months on a coin battery, and they report through other people's phones. GPS trackers are usually bigger, often in a black magnetic box, and send their location over the mobile network. Your phone can pick up the first type. The second type usually has to be found by looking.",
+        "Do the check somewhere safe and well lit, parked, with the engine off. Take a torch and your phone.",
+        "Outside, work your way around the car. Look and feel under the front and rear bumpers, inside all four wheel arches behind the liners, behind the number plates, around the front grille and under the sills. Magnetic GPS units are usually stuck to flat metal underneath. Look for anything that doesn't belong: a small box, black tape, cable ties or a wire that goes nowhere.",
+        "Inside, check under and between the seats, the seat pockets, the door pockets, the glovebox, under the boot floor and in the spare wheel well. Look at the OBD port under the dashboard, usually near the driver's knees. Plug-in trackers that sit there get power from the car and never need charging.",
+        "Then use your phone. On Android, open Settings, then Safety & emergency, then Unknown tracker alerts, and tap Scan now. iPhones warn you automatically if an unknown AirTag or compatible tag has been moving with you. A dedicated app can add more: ValeScan's guided vehicle check walks you through each area of the car in order, takes a Bluetooth reading with the ignition off and another with it on to compare, and uses your phone's magnetic sensor to help you find metal hidden where you can't see. Tracker Watch can then keep an eye out over the next few journeys for a tag that keeps turning up with you.",
+        "Be realistic about the result. A magnetometer reading tells you where to look, not what you've found, because ordinary metal and electronics cause readings too. And a GPS unit running on mobile data won't appear in a Bluetooth scan. If you're still worried after a careful check, a professional sweep is the next step."
+      ],
+      "takeaways": [
+        "Outside: bumpers, wheel arches, number plates, front grille and sills. Inside: seats, pockets, glovebox, boot floor, spare wheel well and the OBD port.",
+        "Bluetooth tags (AirTag, SmartTag, Tile) can be picked up by your phone. GPS trackers on mobile data usually need a hands-on search.",
+        "ValeScan's guided vehicle check, magnetic search and Tracker Watch help you work through a car methodically and spot a tag that keeps following you.",
+        "If you find something, photograph it where it is and don't remove it yourself. Get somewhere safe and report it to the police on 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "ITV News: AirTags becoming 'weapon of choice of stalkers and abusers' as GPS tracker cases rocket by 317%",
+          "url": "https://www.itv.com/news/2024-04-02/airtags-become-weapon-of-choice-of-stalkers-and-abusers-as-cases-rocket"
+        },
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        },
+        {
+          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
+          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+        },
+        {
+          "name": "SlashGear: How to find a GPS tracker or AirTag on your car",
+          "url": "https://www.slashgear.com/1772250/how-find-hidden-gps-tracker-airtag-car/"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1753183700294-a2dbeb81e168",
+        "alt": "Close-up of a car's wheel, tyre and brake",
+        "credit": "Samuel Field on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/close-up-shows-a-cars-rim-tire-and-brake-system-xUwCP7dPpgQ"
+      }
+    },
+    {
+      "slug": "hidden-camera-detector-app-airbnb-holiday-rental",
+      "date": "2026-12-11",
+      "title": "Hidden camera detector apps for Airbnb: what works and what doesn't",
+      "description": "Airbnb banned indoor cameras in 2024, but cases keep coming. How a phone app can help you check a rental, what it can't find, and a 10-minute routine for check-in.",
+      "kicker": "Hidden cameras",
+      "h1": "Can a phone app find hidden cameras in an Airbnb?",
+      "intro": "Airbnb banned all indoor security cameras in its listings worldwide from 30 April 2024. Hosts who break the rule can lose their listing, but a ban doesn't stop someone determined, as recent UK cases have shown. Here's how a hidden camera detector app can help when you arrive, and where it can't.",
+      "paragraphs": [
+        "Airbnb's rules now allow doorbell and outdoor cameras only if they are disclosed before you book, and they must not look into the home or anywhere you'd expect privacy, such as an outdoor shower. Noise monitors are allowed in common areas if disclosed, and they can only measure volume. A camera inside the rental is against the rules, full stop.",
+        "Most cheap hidden cameras sold online are Wi-Fi cameras. They need to connect to a network to stream, which is the main way an app can spot them. On Android, ValeScan lists the devices on the Wi-Fi network you're connected to and flags the ones that look like cameras, with a plain-English reason. It also checks nearby Wi-Fi hotspots, because some cameras broadcast their own network. Fing is another network scanner with a hidden camera tool. On iPhone, Apple doesn't let apps scan the Wi-Fi network for other devices, so no iPhone app can do this part properly.",
+        "Apps can also help in other ways. A Bluetooth scan picks up some devices that announce themselves nearby. A magnetometer check can draw your attention to electronics inside an object. And ValeScan's guided room check takes you through the places that matter one step at a time, finishing with a physical check, on both Android and iPhone.",
+        "What no app can do: find a camera that only records to a memory card and never connects to anything, or one that's switched off. NPR's travel writer found that reflection-spotting apps flag every bit of glass, so you end up checking by hand anyway. That's why the physical check matters.",
+        "The physical check is quick. Turn the lights off and sweep the bedroom and bathroom with a torch, looking for a tiny lens reflection. Look closely at anything that faces the bed or shower: smoke alarms, clocks, USB chargers, air fresheners, picture frames and plants. Be wary of a USB plug or charger you didn't bring and that doesn't seem to have a purpose."
+      ],
+      "takeaways": [
+        "Indoor cameras are banned on Airbnb. Outdoor and doorbell cameras must be disclosed before you book and must not look inside.",
+        "On Android, a Wi-Fi scan is the quickest way to spot connected cameras. On iPhone, rely on the guided room check, Bluetooth and the physical check.",
+        "Torch sweep with the lights off, then look closely at anything pointing at the bed or shower: smoke alarms, clocks, chargers, air fresheners.",
+        "If you find a camera, photograph it, don't touch it, leave if you feel unsafe, and report it to Airbnb and the police.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Airbnb Newsroom: An update on our policy on security cameras",
+          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
+        },
+        {
+          "name": "NPR: How to detect hidden cameras in vacation rentals and hotel rooms",
+          "url": "https://www.npr.org/2022/06/19/1106125421/how-to-detect-hidden-cameras-in-vacation-rentals-and-hotel-rooms"
+        },
+        {
+          "name": "Fing Help Center: Find hidden cameras",
+          "url": "https://help.fing.com/hc/en-us/articles/26196752284316"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "check-hotel-room-for-hidden-cameras"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1779216032276-250b67929698",
+        "alt": "A modern holiday rental living and dining area with a sofa, armchair and table",
+        "credit": "Rads Vacation on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/modern-living-and-dining-area-with-sofa-armchair-and-table-4TLjuwu4lAE"
+      }
+    },
+    {
+      "slug": "is-an-airtag-tracking-me-iphone-how-to-check",
+      "date": "2026-12-11",
+      "title": "Is an AirTag tracking you? How to check on iPhone (UK guide)",
+      "description": "What the 'AirTag Found Moving With You' alert means, how to make it play a sound and see its serial number, what iPhone can't do on its own, and what to do next.",
+      "kicker": "Bluetooth trackers",
+      "h1": "Is an AirTag tracking you? How to check on an iPhone",
+      "intro": "iPhones have a built-in defence against AirTag stalking, but it only works if the right settings are on, and it waits for a tracker to travel with you before it says anything. Here's how the alerts work, what to do when you get one, and how to go further.",
+      "paragraphs": [
+        "Your iPhone can warn you about an AirTag or other Find My accessory that's been separated from its owner and is moving with you. Since iOS 17.5 it also warns about compatible trackers from other brands. The alert usually reads \"AirTag Found Moving With You\" or \"Unknown Accessory Detected\".",
+        "For the alerts to work, Apple says you need Location Services on, Find My iPhone switched on under System Services, Bluetooth on, Tracking Notifications allowed, and airplane mode off. It's worth checking those settings now rather than after something feels wrong.",
+        "If you get an alert, tap it, tap Continue, then tap Play Sound to make the tracker ring. If you have a newer iPhone, Precision Finding can point you towards it. If you find an item, holding the top of your iPhone near it shows its serial number. Take a screenshot of the alert and the details before you do anything else, because they may matter to the police.",
+        "Apple's guide describes automatic alerts on iPhone rather than a manual scan. That leaves a gap if you want to check a car or bag right now, or if a tracker hasn't been with you long enough to trigger an alert. This is where an app helps.",
+        "ValeScan's Bluetooth scan on iPhone helps you spot AirTags, SmartTags and Tiles near you, so you can check a car, bag or room on demand. Tracker Watch takes short snapshots every few minutes while you're out and flags a device that keeps turning up in different places. The guided vehicle and room checks walk you through where to look, and the magnetic search helps you find hidden metal, such as a GPS box under a car. One honest limit: the Wi-Fi camera check is Android only, because Apple doesn't let iPhone apps scan the network.",
+        "No phone can find a GPS tracker that only uses mobile data, or anything switched off, by Bluetooth alone. If you're worried about a car, a hands-on check of the bumpers, wheel arches and number plates is still the most important step."
+      ],
+      "takeaways": [
+        "Check now: Location Services on, Find My iPhone on, Bluetooth on, Tracking Notifications allowed, airplane mode off.",
+        "Got an alert? Screenshot it, tap Play Sound, and note the serial number. Don't disable or throw the tracker away before you've spoken to the police.",
+        "To check a car, bag or room on demand, or to log a device that keeps following you, use an app such as ValeScan.",
+        "If you find something, photograph it where it is and don't remove it yourself. Get somewhere safe and report it to the police on 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
+          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+        },
+        {
+          "name": "Apple Newsroom: Apple and Google deliver support for unwanted tracking alerts in iOS and Android",
+          "url": "https://www.apple.com/uk/newsroom/2024/05/apple-and-google-deliver-support-for-unwanted-tracking-alerts-in-ios-and-android/"
+        },
+        {
+          "name": "Engadget: How to know if an AirTag is tracking you",
+          "url": "https://www.engadget.com/computing/accessories/how-to-know-if-an-airtag-is-tracking-you-130000764.html"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+        "alt": "A hand holding a smartphone showing its home screen",
+        "credit": "Bagus Hernawan on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/hand-holding-smartphone-with-app-icons-A6JxK37IlPo"
+      }
+    },
+    {
+      "slug": "do-bug-detector-apps-work-honest-answer",
+      "date": "2026-12-11",
+      "title": "Do bug detector apps actually work? An honest answer from a TSCM specialist",
+      "description": "What a phone can really detect (Wi-Fi cameras, Bluetooth trackers, hidden metal) and what it can't, how to spot a fake detector app, and when to get a professional sweep.",
+      "kicker": "Surveillance",
+      "h1": "Do bug detector apps work? What your phone can and can't find",
+      "intro": "Search the app stores for \"bug detector\" and you'll find hundreds of apps promising to find every hidden camera and microphone. Some do useful things. Many just show a needle moving. Here's the honest picture of what a phone's sensors can detect, written from a counter-surveillance point of view.",
+      "paragraphs": [
+        "A phone has three useful sensors for this job: its Wi-Fi radio, its Bluetooth radio and its magnetometer (the compass). It does not have a radio-frequency bug detector inside it. Any app that claims to pick up all hidden transmitters with a phone alone is overselling.",
+        "Wi-Fi is the most useful for cameras. Most cheap hidden cameras stream over Wi-Fi, so an app that lists the devices on the network you're connected to, and the hotspots nearby, can spot many of them. On Android this works well. On iPhone, Apple doesn't let apps scan the Wi-Fi network for other devices, so this part is Android only, whatever an app's listing says.",
+        "Bluetooth is the most useful for trackers. AirTags, SmartTags and Tiles all broadcast over Bluetooth, so a scan can show them, and repeated scans over time can show one that keeps following you. Android and iPhone both also have built-in unknown tracker alerts now.",
+        "The magnetometer can help you find magnets and metal, such as a magnetic GPS box stuck under a car or electronics inside an object. But ordinary metal and electronics cause readings too, so it tells you where to look, not what you've found. An app that turns a magnetometer reading into \"bug found\" is misleading you.",
+        "What no phone can find: cameras that only record to a memory card, wired devices that don't transmit, GPS trackers that only use mobile data, and anything switched off. NPR's travel writer found that reflection-based camera finders flag every bit of glass, so a careful look with a torch is still part of any good check.",
+        "ValeScan was built around those limits by a UK TSCM specialist. It uses Wi-Fi (Android), Bluetooth and the magnetometer as clues, explains each reading in plain English, and walks you through guided room and vehicle checks so the physical search gets done properly. It never tells you a room is \"safe\" or \"clear\", because no phone can honestly say that. If the clues keep pointing somewhere, the right next step is a professional sweep."
+      ],
+      "takeaways": [
+        "A good bug detector app uses real signals: Wi-Fi devices (Android only), Bluetooth devices and magnetic readings, and explains what each one means.",
+        "Be wary of apps that promise to find every bug, show only a moving needle, or call a room \"safe\".",
+        "No phone finds memory-card cameras, wired devices, mobile-data-only GPS trackers or anything switched off. Always do a physical check too.",
+        "If you keep finding things you can't explain, or the stakes are high, get a professional TSCM sweep.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "NPR: How to detect hidden cameras in vacation rentals and hotel rooms",
+          "url": "https://www.npr.org/2022/06/19/1106125421/how-to-detect-hidden-cameras-in-vacation-rentals-and-hotel-rooms"
+        },
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        },
+        {
+          "name": "Apple Newsroom: Apple and Google deliver support for unwanted tracking alerts in iOS and Android",
+          "url": "https://www.apple.com/uk/newsroom/2024/05/apple-and-google-deliver-support-for-unwanted-tracking-alerts-in-ios-and-android/"
+        },
+        {
+          "name": "Fing Help Center: Find hidden cameras",
+          "url": "https://help.fing.com/hc/en-us/articles/26196752284316"
+        }
+      ],
+      "relatedGuides": [
+        "bug-sweep",
+        "hidden-camera-detector"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1552858725-2758b5fb1286",
+        "alt": "A table lamp switched on beside a bed in a dim room",
+        "credit": "Jp Valery on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/DE9MM2voqKc"
+      }
+    },
+    {
+      "slug": "gps-tracker-vs-airtag-which-can-your-phone-find",
+      "date": "2026-12-11",
+      "title": "GPS tracker or AirTag? Which ones your phone can find, and which it can't",
+      "description": "AirTags and GPS trackers work very differently, so you find them differently. What each one is, where they get hidden on cars, and how to check for both.",
+      "kicker": "Tracking devices",
+      "h1": "GPS tracker or AirTag: why the difference matters when you check",
+      "intro": "People talk about \"trackers\" as if they're all the same thing, but an AirTag and a GPS tracker work in completely different ways. That changes whether your phone can spot one, and how you should search for it.",
+      "paragraphs": [
+        "A Bluetooth tag, such as an Apple AirTag, a Samsung SmartTag or a Tile, has no GPS and no SIM. It sends out a short Bluetooth signal, and any nearby phone on the maker's network quietly reports its location. They're cheap, coin-sized and last months on one battery, which is why they've become so common in stalking and car theft cases.",
+        "Because tags broadcast over Bluetooth, your phone can hear them. Since 2024 iPhones on iOS 17.5 or later and Android phones on Android 6 or later warn you about an unknown tag that's moving with you, and Android adds a manual Scan now option. Apps can add more, such as a Bluetooth scan on demand or a log of devices that keep turning up with you.",
+        "A GPS tracker works out its own position by satellite and sends it over the mobile network using a SIM card. They're bigger, often in a black magnetic case, or plug into the car's OBD port under the dashboard. Many use little or no Bluetooth, so a phone's tracker alerts and Bluetooth scans usually won't find them.",
+        "To find a GPS tracker you mostly have to search by hand: under the bumpers, inside the wheel arches, behind the number plates, along the sills and at the OBD port. A phone's magnetometer can help you narrow down where a magnetic box might be, but metal parts of the car cause readings too, so treat it as a pointer, not proof.",
+        "ValeScan's guided vehicle check is built around both types. It starts with a Bluetooth reading with the ignition off and compares it with one taken with the accessories on, uses the magnetic search outside the car, then walks you through the inside and outside areas where trackers are usually fitted. Tracker Watch can then keep an eye on the next few journeys. It's honest about the gap: it can't detect a GPS tracker that only uses mobile data."
+      ],
+      "takeaways": [
+        "Bluetooth tags (AirTag, SmartTag, Tile): your phone's alerts and a Bluetooth scan can pick them up.",
+        "GPS trackers with a SIM: usually need a hands-on search, helped by a magnetometer. Check the OBD port under the dashboard too.",
+        "Do both: a scan for tags and a physical check for GPS units. A guided check makes sure nothing gets skipped.",
+        "If you find something, photograph it where it is and don't remove it yourself. Get somewhere safe and report it to the police on 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Apple Newsroom: Apple and Google deliver support for unwanted tracking alerts in iOS and Android",
+          "url": "https://www.apple.com/uk/newsroom/2024/05/apple-and-google-deliver-support-for-unwanted-tracking-alerts-in-ios-and-android/"
+        },
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        },
+        {
+          "name": "ITV News: AirTags becoming 'weapon of choice of stalkers and abusers' as GPS tracker cases rocket by 317%",
+          "url": "https://www.itv.com/news/2024-04-02/airtags-become-weapon-of-choice-of-stalkers-and-abusers-as-cases-rocket"
+        },
+        {
+          "name": "SlashGear: How to find a GPS tracker or AirTag on your car",
+          "url": "https://www.slashgear.com/1772250/how-find-hidden-gps-tracker-airtag-car/"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1613713568305-8da2fc04f168",
+        "alt": "A black car on a road at night",
+        "credit": "Mohammad Alizade on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/black-car-on-road-during-night-time-wGs6Ffd44lc"
+      }
+    },
+    {
+      "slug": "check-hotel-room-for-hidden-cameras-with-your-phone-10-minutes",
+      "date": "2026-12-11",
+      "title": "How to check a hotel room for hidden cameras with your phone in 10 minutes",
+      "description": "A quick routine for check-in: where cameras get hidden, the torch trick, what your phone's Wi-Fi and Bluetooth can show, and what to do if something looks wrong.",
+      "kicker": "Hidden cameras",
+      "h1": "A 10-minute hidden camera check for your hotel room",
+      "intro": "Most hotel rooms are exactly what they look like, and a quick check means you can relax. Hotels may have cameras in lobbies, corridors and restaurants, but not in your room. Here's a ten-minute routine you can run with your phone when you check in.",
+      "paragraphs": [
+        "Minute one to three: look. Stand in the doorway and notice what faces the bed, the shower and the toilet. Hidden cameras are usually built into ordinary things that have a reason to be there and a clear view: smoke alarms, alarm clocks, USB chargers and plug adaptors, air fresheners, picture frames, TV boxes and plants. Anything that seems oddly placed or doesn't have an obvious purpose is worth a closer look.",
+        "Minute three to five: the torch sweep. Turn the lights off, close the curtains and slowly sweep the room with a torch, including your phone's. A camera lens often shows as a small, sharp reflection. NPR's travel writer also suggests looking for a faint red glow in the dark, which can come from infrared night-vision LEDs.",
+        "Minute five to eight: let your phone help. On Android, an app such as ValeScan can list the devices on the hotel Wi-Fi you're connected to and the hotspots nearby, and flag ones that look like cameras with a plain-English reason. On a busy hotel network you'll see lots of devices, so focus on anything flagged as a camera. iPhone apps can't scan Wi-Fi because Apple doesn't allow it, but a Bluetooth scan and a magnetometer check of a suspect object still work on both.",
+        "Minute eight to ten: close up. Pick up anything that caught your eye and look for a pinhole, a lens behind dark plastic, or a cable that doesn't go where it should. ValeScan's guided room check runs these steps in order, from the visual check through Wi-Fi, Bluetooth, magnetic and optical checks to a final physical check, and saves your notes and photos.",
+        "Be clear about the limits. No phone can find a camera that only records to a memory card, or one that's switched off, so the look-and-torch part is the one never to skip. If something looks wrong, don't touch it. Photograph it, ask to move rooms, and report it to the hotel and the police."
+      ],
+      "takeaways": [
+        "Check what faces the bed and bathroom: smoke alarms, clocks, chargers, air fresheners, frames, TV boxes.",
+        "Lights off, torch on: look for a tiny lens reflection or a faint red glow.",
+        "On Android, a Wi-Fi scan can flag connected cameras. On any phone, Bluetooth and magnetic checks help with a suspect object.",
+        "Found something? Photograph it, don't touch it, ask to move rooms and report it to the hotel and the police.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "NPR: How to detect hidden cameras in vacation rentals and hotel rooms",
+          "url": "https://www.npr.org/2022/06/19/1106125421/how-to-detect-hidden-cameras-in-vacation-rentals-and-hotel-rooms"
+        },
+        {
+          "name": "Airbnb Newsroom: An update on our policy on security cameras",
+          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
+        },
+        {
+          "name": "Fing Help Center: Find hidden cameras",
+          "url": "https://help.fing.com/hc/en-us/articles/26196752284316"
+        }
+      ],
+      "relatedGuides": [
+        "check-hotel-room-for-hidden-cameras",
+        "hidden-camera-detector"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39",
+        "alt": "A hotel bed with white linen and throw pillows",
+        "credit": "Vojtech Bruzek on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/Yrxr3bsPdS0"
+      }
     }
   ]
 }
