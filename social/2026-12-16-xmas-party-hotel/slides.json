@@ -1,0 +1,9 @@
+{
+  "photo": "local: drawn bokeh background (no stock photo)",
+  "slides": [
+    {"type": "hook", "kicker": "Christmas party season", "headline": "Staying over after the Christmas party? Give the room 60 seconds."},
+    {"type": "text", "label": "Why it matters", "body": "Hidden cameras have been found in hotel rooms and holiday lets, disguised as chargers, clocks, air fresheners and smoke alarms.\n\nIn Glasgow, a doctor hid cameras in air fresheners and a smoke alarm in his Airbnb flat. 30 people were filmed.", "note": "Source: STV News. More cases: valescan.app/news"},
+    {"type": "steps", "label": "Your 60-second room check", "steps": ["Look at anything facing the bed or shower. Ask why it points there.", "Lights off, phone torch by your eye. Sweep slowly for a glint of glass.", "Scan for camera-like devices on the Wi-Fi (Android) and nearby Bluetooth."], "note": "Found something? Don't touch it. Photograph it, leave, and report it."},
+    {"type": "close", "line": "Christmas offer: your first month free with code XMAS (until 24 Dec).", "link": "valescan.app/r/xmas", "small": "ValeScan helps you check gifts, rooms and cars. iPhone and Android. Guided checks have limits."}
+  ]
+}

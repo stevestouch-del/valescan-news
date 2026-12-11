@@ -1,0 +1,9 @@
+{
+  "photo": "local: drawn bokeh background (no stock photo)",
+  "slides": [
+    {"type": "hook", "kicker": "Christmas shopping", "headline": "Packed car park. Hours away from your car. Check it before you drive home."},
+    {"type": "text", "label": "Why it matters", "body": "Car thieves hide trackers on cars they want, then follow them home.\n\nPolice and NFU Mutual stopped a stolen Range Rover before it was shipped abroad. An AirTag was hidden on it.\n\nA magnetic tracker takes seconds to fit.", "note": "Real cases: valescan.app/news"},
+    {"type": "steps", "label": "Your 2-minute car check", "steps": ["Look under the rear bumper and inside the wheel arches.", "Check behind the number plate and in the spare tyre well.", "Sweep with a magnetic check and run a Bluetooth scan."], "note": "Found one? Don't remove it. Photograph it where it is and call the police."},
+    {"type": "close", "line": "Christmas offer: your first month free with code XMAS (until 24 Dec).", "link": "valescan.app/r/xmas", "small": "ValeScan helps you check gifts, rooms and cars. iPhone and Android. Guided checks have limits."}
+  ]
+}

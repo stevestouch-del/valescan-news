@@ -1,0 +1,9 @@
+{
+  "photo": "local: drawn bokeh background (no stock photo)",
+  "slides": [
+    {"type": "hook", "kicker": "Christmas safety", "headline": "A gift from someone you cut off? Check it before it comes home."},
+    {"type": "text", "label": "Why it matters", "body": "An AirTag is the size of a coin.\n\nTrackers have been hidden in coat linings, bags and cars by exes. In Brighton, a woman's coat beeped on a night out: an AirTag was hidden in the lining.\n\nA gift is an easy way in.", "note": "Real cases: valescan.app/news"},
+    {"type": "steps", "label": "Your 2-minute gift check", "steps": ["Feel along seams, linings and toy stuffing for a hard, coin-sized lump.", "Check pockets, card slots and phone cases.", "Run a Bluetooth scan for unknown tags, like Find My ones."], "note": "Found one? Don't remove it. Photograph it where it is. Get somewhere safe and call the police."},
+    {"type": "close", "line": "Christmas offer: your first month free with code XMAS (until 24 Dec).", "link": "valescan.app/r/xmas", "small": "ValeScan helps you check gifts, rooms and cars. iPhone and Android. Guided checks have limits."}
+  ]
+}

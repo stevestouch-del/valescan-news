@@ -1,0 +1,9 @@
+{
+  "photo": "local: drawn bokeh background (no stock photo)",
+  "slides": [
+    {"type": "hook", "kicker": "New Year's Eve", "headline": "Booked an Airbnb for New Year? One of you should check the room first."},
+    {"type": "text", "label": "Why it matters", "body": "Hidden cameras have turned up in holiday lets and rented rooms, disguised as everyday things.\n\nIn Glasgow, cameras were found inside two air fresheners and a smoke alarm in an Airbnb flat.", "note": "Source: STV News. More cases: valescan.app/news"},
+    {"type": "steps", "label": "Your 60-second check", "steps": ["Bags down. Look at smoke alarms, air fresheners, clocks and chargers.", "Anything facing the bed or shower? Look closer with your phone torch.", "Scan the Wi-Fi for camera-like devices (Android) and nearby Bluetooth."], "note": "Found something? Don't touch it. Photograph it, leave, and contact the platform and police."},
+    {"type": "close", "line": "Last day for a free month with code XMAS is 24 Dec. Only away for a week? Week pass £2.99.", "link": "valescan.app/r/xmas", "small": "ValeScan helps you check rooms, rentals and cars. iPhone and Android. Guided checks have limits."}
+  ]
+}
