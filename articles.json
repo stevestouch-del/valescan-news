@@ -3521,6 +3521,48 @@
         "credit": "Shubham Sharan on Unsplash",
         "creditUrl": "https://unsplash.com/photos/man-in-black-shirt-holding-white-smartphone-1rJdewJPCWE"
       }
+    },
+    {
+      "slug": "hidden-camera-digital-clock-hotel-room-airbnb-detective-jailed",
+      "date": "2026-12-11",
+      "title": "Hidden cameras in clocks and chargers: hotel and Airbnb voyeur jailed",
+      "description": "A woman grew suspicious of a digital clock in a hotel room. It was a hidden camera, and a Met detective was jailed. What to look for in a room you're staying or working in.",
+      "kicker": "Hidden cameras",
+      "h1": "The digital clock that gave away a hidden camera in a hotel room",
+      "intro": "A woman booked for a photoshoot in a rented room didn't like the look of a digital clock. A quick internet search of its brand showed it was a recording device that could be controlled from a phone. That suspicion led to a Metropolitan Police detective being jailed for three years.",
+      "paragraphs": [
+        "Brighton and Hove News and LBC reported that Detective Inspector Neil Corbel, 40, from Hertfordshire, hid cameras in hotel rooms, flats and Airbnbs in Brighton, London and Manchester between January 2017 and February 2020. He contacted women online, posing as an airline pilot, and booked them for photoshoots.",
+        "The cameras were hidden in ordinary things you'd expect to see in a room: tissue boxes, phone chargers, air fresheners, glasses, keys, headphones and digital clocks. The reports say he sometimes used up to nine covert cameras at once.",
+        "After his arrest, police found images of 51 women on his hard drive, and 19 women gave statements. He resigned from the force after being suspended, pleaded guilty to 19 counts of voyeurism, and was sentenced to three years at Isleworth Crown Court on 21 January 2022.",
+        "The judge said the women had set clear boundaries, and that Corbel had taken satisfaction from breaching them. One woman told the court the crimes had affected every aspect of her life.",
+        "What broke the case open was simple: someone noticed an object that didn't feel right and looked it up. That instinct, plus a few minutes of checking, is something anyone can use in a hotel room, a holiday let or a room booked for work."
+      ],
+      "takeaways": [
+        "When you arrive somewhere new, look at anything that points towards the bed, the shower or where you'll be changing. Clocks, chargers, air fresheners and tissue boxes in odd spots deserve a closer look.",
+        "If something seems out of place, search its make or model online. Shine your phone torch across it and look for a tiny reflection that could be a lens.",
+        "ValeScan helps you check: its Bluetooth scan lists nearby devices, its magnetometer close-up check helps you spot electronics inside an everyday object, and on Android the Wi-Fi camera check looks for cameras on the network you're connected to. A camera controlled from a phone may show up on a scan, but one that only records to a memory card, or is switched off, won't, so use your eyes too.",
+        "If you find something, don't touch or remove it. Photograph it where it is, leave calmly and report it to the police on 101, or call 999 if you're in danger."
+      ],
+      "sources": [
+        {
+          "name": "Brighton and Hove News: Judge jails Met detective over spy cameras (21 January 2022)",
+          "url": "https://www.brightonandhovenews.org/2022/01/21/judge-jails-met-detective-for-using-spy-cameras-to-film-naked-women-in-brighton"
+        },
+        {
+          "name": "LBC: Anti-terror officer jailed over hidden spy cameras in hotels",
+          "url": "https://www.lbc.co.uk/article/anti-terror-cop-jailed-hiding-spy-cameras-hotel-film-women-naked-DWz7mW_2/"
+        }
+      ],
+      "relatedGuides": [
+        "check-hotel-room-for-hidden-cameras",
+        "hidden-camera-detector"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1754606581512-222f5ea9d8c9",
+        "alt": "A nightstand with a lamp, a clock and phone chargers",
+        "credit": "Allen Y on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/nightstand-with-a-lamp-clock-and-chargers-2kKThodpTvw"
+      }
     }
   ]
 }
