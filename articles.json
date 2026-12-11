@@ -3427,6 +3427,100 @@
         "credit": "Marcus Loke on Unsplash",
         "creditUrl": "https://unsplash.com/photos/black-metal-bunk-bed-WQJvWU_HZFo"
       }
+    },
+    {
+      "slug": "airport-parking-christmas-check-car-for-tracker",
+      "date": "2026-12-15",
+      "title": "Flying over Christmas? Check your car for a tracker when you collect it from airport parking",
+      "description": "Your car sits for days in a place you don't control, and some 'meet and greet' firms have been caught misusing cars. A five-minute check when you get it back.",
+      "kicker": "GPS trackers",
+      "h1": "Airport parking: a five-minute check when you get your car back",
+      "intro": "Millions of people leave their cars at airports over Christmas. Almost always the car comes back exactly as it left. But a car left for days in a place you don't control is a car someone else could tag, and it's worth a quick look before you drive home.",
+      "paragraphs": [
+        "Trading Standards has warned about rogue 'meet and greet' airport parking firms that promised secure compounds but left customers' cars in fields, on residential streets or in pub car parks. Even with a reputable firm, your car and its keys are out of your hands while you're away.",
+        "Thieves interested in high-value cars use cheap trackers to find out where cars are kept. The RAC has reported gangs hiding small tags in wheel arches, behind fuel caps, in roof linings and storage areas. A car that's been away from you for a week and then driven straight home could lead someone to your driveway.",
+        "The five-minute check: walk round the car with ValeScan's Bluetooth scan open and see if a tag appears or gets stronger near one spot. Look in the wheel arches, under the bumpers, behind the number plate and in the boot. Check the OBD port under the dashboard for anything plugged in. ValeScan's guided vehicle check walks you through it, and the magnetic search helps you find a magnetic GPS box that wouldn't show on Bluetooth.",
+        "On the drive home, let Tracker Watch run. It takes short Bluetooth snapshots and flags a device that keeps turning up in different places as you move. Your phone's own unknown tracker alerts may also warn you, though they can take a while.",
+        "Trackers can work for you too. A London couple whose Jaguar was stolen from outside their home in 2025 found it on a nearby street using an AirTag they'd hidden inside it. If you leave a tag in your own car, you'll know where it is, and you can tell it apart from any you didn't put there."
+      ],
+      "takeaways": [
+        "Book airport parking through the airport's own site or an accredited firm. Pay by credit card.",
+        "When you collect the car, walk round it with a Bluetooth scan and check arches, bumpers, number plate, boot and OBD port.",
+        "Run ValeScan Tracker Watch on the drive home.",
+        "Found something? Photograph it, leave it in place and call the police before you drive it home.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Trading Standards: Warwickshire Trading Standards advises holidaymakers to check where their cars are stored",
+          "url": "https://www.tradingstandards.uk/news-policy-campaigns/news-room/2019/warwickshire-trading-standards-advises-holidaymakers-to-check-where-their-cars-are-stored/"
+        },
+        {
+          "name": "RAC: Car criminals using cheap tracking devices to target drivers",
+          "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
+        },
+        {
+          "name": "9to5Mac: AirTag helps London couple recover stolen car",
+          "url": "https://9to5mac.com/2025/06/13/airtag-helps-london-couple-recover-stolen-car/"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1760163288073-74799d2275c4",
+        "alt": "Two white cars parked at night",
+        "credit": "Aditya Sethia on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/two-white-cars-parked-at-night-j_Z3nascnZQ"
+      }
+    },
+    {
+      "slug": "unknown-tracker-alert-innocent-reasons-how-to-tell",
+      "date": "2026-12-16",
+      "title": "Got an unknown tracker alert? The innocent explanations, and how to tell if it's not",
+      "description": "A family member's AirTag, a borrowed car, someone on the same bus. Common harmless reasons for tracker alerts, and the signs that mean you should take it seriously.",
+      "kicker": "Bluetooth trackers",
+      "h1": "Unknown tracker alert: harmless or not?",
+      "intro": "An 'unknown tracker found moving with you' alert is frightening. Sometimes there's a simple explanation. Sometimes there isn't. Here's how to work out which, calmly and quickly.",
+      "paragraphs": [
+        "Common innocent reasons. A family member's or partner's tag on shared keys or in a shared bag, if it isn't set up in Family Sharing. A borrowed or hired car with the owner's tag in it. A bag, coat or item you bought second-hand with the previous owner's tag still inside. A long journey beside the same person, on a train, coach or plane, whose tag keeps pace with you.",
+        "Signs to take it seriously. The alert keeps coming back after you've left the person or vehicle it could belong to. You can't find the tag when you play a sound, or it's somewhere odd: taped under the car, sewn into a lining, hidden in a child's toy. Someone you're worried about seems to know where you've been. Or the alert came after time with an ex or someone you've had trouble with.",
+        "Find it. On iPhone, tap the alert, then Play Sound or Find Nearby. On Android, tap the alert or run Scan now under Settings, then Safety & emergency, then Unknown tracker alerts. ValeScan's Bluetooth scan shows the tags around you with signal strength, so you can walk towards the strongest and find where it's hidden, on Android or iPhone.",
+        "Identify it. Hold an iPhone or NFC Android phone against an AirTag to see its serial number and part of the owner's phone number or email. If you recognise it, that's your answer. If you don't, screenshot it.",
+        "Watch for a pattern. ValeScan's Tracker Watch logs Bluetooth devices over time and flags one that keeps turning up in different places, with a map and PDF report. A tag that follows you across several days and places is not a coincidence. Report it to the police on 101, or 999 if you're in danger."
+      ],
+      "takeaways": [
+        "Innocent causes: shared family tags, borrowed or hired cars, second-hand items, long journeys beside the same person.",
+        "Warning signs: alerts that keep returning, a hidden tag you can't find easily, or someone knowing where you've been.",
+        "Find it with Play Sound, Find Nearby or ValeScan's Bluetooth scan. Tap an AirTag to see its serial number.",
+        "Use Tracker Watch to see whether it follows you over days. Report it: 101, or 999 in danger.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
+          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+        },
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        },
+        {
+          "name": "Apple Newsroom: Apple and Google deliver support for unwanted tracking alerts in iOS and Android",
+          "url": "https://www.apple.com/uk/newsroom/2024/05/apple-and-google-deliver-support-for-unwanted-tracking-alerts-in-ios-and-android/"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1630993094890-f7d47e9dcf56",
+        "alt": "A man holding a white smartphone",
+        "credit": "Shubham Sharan on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/man-in-black-shirt-holding-white-smartphone-1rJdewJPCWE"
+      }
     }
   ]
 }
