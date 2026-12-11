@@ -1145,6 +1145,109 @@
         "credit": "Vojtech Bruzek on Unsplash",
         "creditUrl": "https://unsplash.com/photos/Yrxr3bsPdS0"
       }
+    },
+    {
+      "slug": "bought-a-used-car-check-it-for-a-tracker",
+      "date": "2026-12-11",
+      "title": "Bought a used car? Why it's worth checking it for a tracker",
+      "description": "A second-hand car can come with a forgotten AirTag, a finance or insurance tracker, or something worse. What to ask the seller, where to look and how your phone can help.",
+      "kicker": "Tracking devices",
+      "h1": "Just bought a used car? Give it a tracker check",
+      "intro": "When you buy a second-hand car you inherit everything the last owner left in it. Usually that's a parking ticket and some loose change. Sometimes it's a tracker. Most of the time there's an innocent reason, but it's worth knowing, and a check takes about twenty minutes.",
+      "paragraphs": [
+        "There are three common reasons a used car has a tracker. The first is a previous owner's own tag: lots of people drop an AirTag or Tile in the glovebox or boot as cheap theft protection and forget about it when they sell. The second is a fitted telematics or stolen-vehicle tracker from a finance company, insurer, fleet or dealer, which may still be active. The third is the one to take seriously: a tracker fitted by someone who wants to follow the car, which in theft cases has included tagging a car so it can be found again later.",
+        "Start by asking. Ask the seller or dealer whether the car has, or has ever had, a tracker or black box, and whether any subscription has been cancelled. A fitted tracker usually comes with paperwork. If it's still reporting to someone else, you want it removed or transferred properly.",
+        "Then check the car yourself, parked and with the engine off. Inside: the glovebox, door pockets, under and between the seats, under the boot floor and in the spare wheel well, and the OBD port under the dashboard, where plug-in trackers sit. Outside: under the bumpers, inside the wheel arches, behind the number plates and around the grille. Look for small boxes, black tape and wires that don't belong.",
+        "Use your phone too. Android's Scan now (Settings, Safety & emergency, Unknown tracker alerts) and the iPhone's automatic alerts can pick up an unknown AirTag or compatible tag that's travelling with you, but they may take a few journeys to warn you. ValeScan's guided vehicle check lets you check straight away: it walks you through each area of the car, compares Bluetooth readings with the ignition off and on, and uses your phone's magnetic sensor to help you find metal hidden out of sight. Tracker Watch can then watch the next few drives for a tag that keeps turning up.",
+        "Be clear about the limits. A GPS tracker that only reports over the mobile network won't show up in a Bluetooth scan, and anything switched off can't be detected. That's why the physical check matters most."
+      ],
+      "takeaways": [
+        "Ask the seller whether the car has, or had, a tracker or black box, and get any subscription cancelled or transferred.",
+        "Check the glovebox, seats, boot floor, spare wheel well, OBD port, bumpers, wheel arches and number plates.",
+        "Run a Bluetooth check and keep an eye on the next few journeys for a tag that keeps following you.",
+        "A forgotten AirTag from the last owner is common and harmless. Anything hidden, taped or wired in deserves a closer look.",
+        "If you find something, photograph it where it is and don't remove it yourself. Get somewhere safe and report it to the police on 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        },
+        {
+          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
+          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+        },
+        {
+          "name": "SlashGear: How to find a GPS tracker or AirTag on your car",
+          "url": "https://www.slashgear.com/1772250/how-find-hidden-gps-tracker-airtag-car/"
+        },
+        {
+          "name": "ITV News: AirTags becoming 'weapon of choice of stalkers and abusers' as GPS tracker cases rocket by 317%",
+          "url": "https://www.itv.com/news/2024-04-02/airtags-become-weapon-of-choice-of-stalkers-and-abusers-as-cases-rocket"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1565043666747-69f6646db940",
+        "alt": "A row of parked cars",
+        "credit": "Obi on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/parked-vehicles-aZKJEvydrNM"
+      }
+    },
+    {
+      "slug": "check-campervan-motorhome-van-for-trackers",
+      "date": "2026-12-11",
+      "title": "How to check a campervan, motorhome or work van for a hidden tracker",
+      "description": "Vans and motorhomes have more hiding places than a car. Where trackers get fitted, a step-by-step check for the cab, habitation area and chassis, and how your phone helps.",
+      "kicker": "GPS trackers",
+      "h1": "Checking a campervan, motorhome or van for a hidden tracker",
+      "intro": "Vans and motorhomes are valuable, often parked in the same places, and full of spots a tracker can hide. Whether you're a tradesperson worried about your tools or about to set off in a motorhome, here's how to check yours properly.",
+      "paragraphs": [
+        "Bigger vehicles mean more hiding places. As well as the usual car spots, a van or motorhome has a long chassis, under-floor lockers, a habitation area with its own wiring, roof boxes and racks, and on vans a load area full of boxes and toolkits. A Bluetooth tag the size of a coin, or a magnetic GPS box, can disappear into any of them.",
+        "Start with the cab, like a car: under and between the seats, the door bins, the glovebox, behind the dashboard trim you can see into, and the OBD port under the dashboard. Then the outside: under the front and rear bumpers, inside the wheel arches, behind the number plates, around the front grille and along the chassis rails. A recent UK stalking case involved an AirTag wound into a van's front grille, so look closely there.",
+        "Then the back. In a van, check the load area, racking, the bulkhead and any toolboxes. In a motorhome or campervan, look in lockers, under seats and beds, behind the leisure battery and fuse box, inside the gas locker and around the bike rack and roof storage. Look for anything that doesn't belong: a small box, black tape, cable ties or a wire that goes nowhere.",
+        "Your phone can help. Android's Scan now and the iPhone's automatic alerts pick up unknown AirTags and compatible tags that travel with you. ValeScan's guided vehicle check walks you through the inside and outside of the vehicle in order, compares Bluetooth readings with the ignition off and on, and uses your phone's magnetic sensor to help you find metal hidden out of sight. On a road trip, Tracker Watch takes short Bluetooth snapshots every few minutes and flags a device that keeps turning up with you in different places.",
+        "No phone can detect a GPS tracker that only reports over the mobile network, or anything switched off, so the hands-on search is the part never to skip."
+      ],
+      "takeaways": [
+        "Cab: seats, door bins, glovebox, OBD port. Outside: bumpers, wheel arches, number plates, grille and chassis rails.",
+        "Back: load area, racking and toolboxes in a van; lockers, under beds, battery and fuse box, gas locker and bike rack in a motorhome.",
+        "Run a Bluetooth check, and on a trip let Tracker Watch watch for a tag that keeps following you.",
+        "If you find something, photograph it where it is and don't remove it yourself. Get somewhere safe and report it to the police on 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        },
+        {
+          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
+          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+        },
+        {
+          "name": "SlashGear: How to find a GPS tracker or AirTag on your car",
+          "url": "https://www.slashgear.com/1772250/how-find-hidden-gps-tracker-airtag-car/"
+        },
+        {
+          "name": "The Telegraph via Yahoo News: Wife secretly tracked husband with AirTag during child support row",
+          "url": "https://www.yahoo.com/news/wife-secretly-tracked-husband-airtag-133000989.html"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1789043550893-ac2142339a23",
+        "alt": "A person stepping into a motorhome parked on a narrow coastal road",
+        "credit": "Peyman Shojaei on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/motorhome-parked-on-coastal-road-9teiSjD2gR8"
+      }
     }
   ]
 }
