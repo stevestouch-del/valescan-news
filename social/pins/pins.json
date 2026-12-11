@@ -637,6 +637,114 @@
    "board": "Hidden Camera Detection Tips",
    "title": "How to check work toilets and changing rooms for hidden cameras",
    "desc": "A colleague spotted an odd black cube in a hospital staff toilet. What to look for at work, and what to do."
+  },
+  {
+   "id": "c24",
+   "type": "case",
+   "slug": "hidden-camera-digital-clock-hotel-room-airbnb-detective-jailed",
+   "photo": "https://images.unsplash.com/photo-1754606581512-222f5ea9d8c9",
+   "kicker": "Real case · UK",
+   "headline": "She didn't trust the digital clock in the room. It was a hidden camera",
+   "sub": "What to look for in a room you're staying in.",
+   "board": "Hidden Camera Detection Tips",
+   "title": "The digital clock that turned out to be a hidden camera",
+   "desc": "A woman thought a digital clock in a rented room looked wrong. It was a hidden camera, and the man behind it was jailed. Clocks, chargers and air fresheners to check.",
+   "link": "https://valescan.app/news/hidden-camera-digital-clock-hotel-room-airbnb-detective-jailed/"
+  },
+  {
+   "id": "l19",
+   "type": "list",
+   "slug": "how-to-find-a-tracker-on-your-car-step-by-step",
+   "photo": "https://images.unsplash.com/photo-1753183700294-a2dbeb81e168",
+   "kicker": "Car check",
+   "headline": "How to find a tracker on your car",
+   "items": [
+    "Outside: bumpers, wheel arches, number plates and grille",
+    "Inside: seats, door pockets, glovebox and boot floor",
+    "Check the spare wheel well and the OBD port",
+    "Run a Bluetooth scan for AirTags and SmartTags",
+    "Found one? Photograph it, leave it, call 101"
+   ],
+   "board": "Car Security & Anti-Theft",
+   "title": "How to find a tracker on your car: a step-by-step check",
+   "desc": "Where trackers get hidden on cars and vans, how to check with a torch and your phone, and what to do if you find one.",
+   "link": "https://valescan.app/news/how-to-find-a-tracker-on-your-car-step-by-step/"
+  },
+  {
+   "id": "l20",
+   "type": "list",
+   "slug": "is-an-airtag-tracking-me-iphone-how-to-check",
+   "photo": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+   "kicker": "iPhone check",
+   "headline": "Is an AirTag tracking you? Check your iPhone",
+   "items": [
+    "Turn on Location Services and Find My",
+    "Keep Bluetooth on and airplane mode off",
+    "Allow Tracking Notifications in settings",
+    "Got an alert? Screenshot it and tap Play Sound",
+    "Note the serial number before you do anything else"
+   ],
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "Is an AirTag tracking you? How to check on iPhone",
+   "desc": "What the 'AirTag Found Moving With You' alert means, how to make it play a sound, and what to do next.",
+   "link": "https://valescan.app/news/is-an-airtag-tracking-me-iphone-how-to-check/"
+  },
+  {
+   "id": "l21",
+   "type": "list",
+   "slug": "hidden-camera-disguises-smoke-alarm-clock-charger-air-freshener",
+   "photo": "https://images.unsplash.com/photo-1415604934674-561df9abf539",
+   "kicker": "Hidden cameras",
+   "headline": "5 objects UK voyeurs hid cameras in",
+   "items": [
+    "Alarm clocks",
+    "Air fresheners",
+    "USB chargers and plug adapters",
+    "Smoke alarms",
+    "Red flags: aimed at the bed or shower, or a duplicate"
+   ],
+   "board": "Hidden Camera Detection Tips",
+   "title": "Hidden camera disguises: clocks, chargers, air fresheners, smoke alarms",
+   "desc": "The objects used to hide cameras in real UK cases, and the warning signs that one isn't what it seems.",
+   "link": "https://valescan.app/news/hidden-camera-disguises-smoke-alarm-clock-charger-air-freshener/"
+  },
+  {
+   "id": "l22",
+   "type": "list",
+   "slug": "found-a-tracker-on-my-car-what-to-do-uk",
+   "photo": "https://images.unsplash.com/photo-1696276938988-174b1bbc764c",
+   "kicker": "Found a tracker?",
+   "headline": "Found a tracker on your car? Do this",
+   "items": [
+    "Get somewhere safe first",
+    "Photograph it in place with the time and location",
+    "Don't rip it off or bin it",
+    "Report it on 101, or 999 if you're in danger",
+    "Check the rest of the car for a second device"
+   ],
+   "board": "Car Security & Anti-Theft",
+   "title": "Found a tracker on your car? What to do next (UK)",
+   "desc": "Don't rip it off and bin it. How to record it, report it to police, and check the rest of the car for a second device.",
+   "link": "https://valescan.app/news/found-a-tracker-on-my-car-what-to-do-uk/"
+  },
+  {
+   "id": "l23",
+   "type": "list",
+   "slug": "uk-city-break-airbnb-hidden-camera-check-christmas-new-year",
+   "photo": "https://images.unsplash.com/photo-1506377585622-bedcbb027afc",
+   "kicker": "City break",
+   "headline": "Airbnb for New Year? A 10-minute camera check",
+   "items": [
+    "Indoor cameras are banned on Airbnb",
+    "Sweep the room with your phone torch",
+    "Check anything aimed at the bed, shower or toilet",
+    "Look at clocks, smoke alarms, chargers and vents",
+    "Found one? Photograph it and report it"
+   ],
+   "board": "Travel Safety & Privacy",
+   "title": "Booked an Airbnb for New Year? A 10-minute hidden camera check",
+   "desc": "Short lets fill up over the holidays. Airbnb's camera rules and a quick check when you arrive, based on real UK cases.",
+   "link": "https://valescan.app/news/uk-city-break-airbnb-hidden-camera-check-christmas-new-year/"
   }
  ]
 }
