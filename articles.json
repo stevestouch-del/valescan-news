@@ -714,6 +714,44 @@
         "credit": "Jack Young on Unsplash",
         "creditUrl": "https://unsplash.com/photos/timelapsed-photo-of-street-during-nighttime-W0PJ0nhhw0o"
       }
+    },
+    {
+      "slug": "tracker-under-car-found-by-friend-aberdeenshire-stalker-sentenced",
+      "date": "2026-12-11",
+      "title": "Tracker found under car at work: Aberdeenshire stalker sentenced",
+      "description": "A friend checking a woman's car at her workplace found a tracker underneath. Her ex admitted stalking. Here is how to check your own car and your accounts.",
+      "kicker": "GPS trackers",
+      "h1": "A friend checked her car and found a tracker underneath",
+      "intro": "A woman in Aberdeenshire grew suspicious when her former partner kept phoning every time she got into her car, asking where she was going. A friend took a look underneath the car at her workplace and found a small black box: a tracking device. Her ex later admitted stalking her.",
+      "paragraphs": [
+        "The Press and Journal reported in February 2023 that David Groves, 40, from Inverurie, pleaded guilty to stalking at Aberdeen Sheriff Court. The court heard he had fitted a tracker to the underside of the woman's car, where it stayed for about a week.",
+        "The device was found when a friend checked the car at her workplace and spotted a black metal box underneath. The woman took it to a police station and reported it. Groves had also logged into her Facebook account in October 2022 and blocked one of her contacts. She noticed because the contact had disappeared, checked her account settings and saw a login from his phone.",
+        "He also sent threatening and abusive messages. The sheriff gave him 60 hours of unpaid work, two years of supervision, a rehabilitation programme and a two-year non-harassment order, telling him he had come \"very, very close to a custodial sentence\".",
+        "The warning signs here are common ones: someone who always seems to know where you are, or calls the moment you set off. A quick look under the car and a check of where your accounts are logged in were what brought it into the open. Some car trackers are Bluetooth tags your phone can pick up, but many are GPS units that send their position over mobile data, and no phone app can reliably detect those, so a physical look matters."
+      ],
+      "takeaways": [
+        "If someone seems to know where you've been, or calls as soon as you drive off, check the car. Look under the bumpers, inside the wheel arches, under the sills and behind the number plate with a torch, and check under the seats, the boot and the OBD port below the dashboard.",
+        "Check where your email and social media accounts are logged in, sign out of any device you don't recognise, change your passwords and turn on two-step verification.",
+        "ValeScan's Bluetooth scan and Tracker Watch can help you spot an AirTag, SmartTag or Tile that keeps turning up with you, and the magnetometer close-up check can help when you sweep a suspect spot. They can't find GPS trackers that only use mobile data or anything switched off, so do the hands-on check too.",
+        "If you find something, photograph it in place and don't remove it yourself. Get somewhere safe and report it to the police on 101. If you're in danger, call 999.",
+        "For advice and support, call the National Stalking Helpline on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "Press and Journal: Stalker David Groves hacked ex's Facebook and fitted tracker on her car",
+          "url": "https://www.pressandjournal.co.uk/fp/news/crime-courts/5411239/stalker-david-groves-hacked-exs-facebook-and-fitted-tracker-on-her-car/"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1681622688343-3fe5622a9dd1",
+        "alt": "A red car parked in front of a building",
+        "credit": "Mahdi Samadzad on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-red-car-parked-in-front-of-a-building-RveD-Ak7BgU"
+      }
     }
   ]
 }
