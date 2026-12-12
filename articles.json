@@ -3777,6 +3777,44 @@
         "credit": "KC Shum on Unsplash",
         "creditUrl": "https://unsplash.com/photos/a-car-that-is-sitting-on-top-of-a-lift-Hv_gKPOXmwE"
       }
+    },
+    {
+      "slug": "airtag-hidden-in-car-northampton-stalker-jailed",
+      "date": "2026-12-12",
+      "title": "AirTag hidden in ex-partner's car: Northampton stalker jailed",
+      "description": "A Northampton man hid an Apple AirTag in his ex-partner's car to follow her movements and was jailed for stalking. Here is how to check your own car for a tag.",
+      "kicker": "Bluetooth trackers",
+      "h1": "The AirTag hidden in a car after a break-up",
+      "intro": "After a relationship ended, a Northampton man began harassing his ex-partner and placed an Apple AirTag in her car to keep track of where she went. When she went to the police, investigators found the device. He was jailed for stalking.",
+      "paragraphs": [
+        "NationalWorld reported in June 2025 that Wayne Stead, 48, of Stimpson Avenue, Northampton, was sentenced at Northampton Crown Court to 30 months in prison. He had pleaded guilty, ahead of his trial, to stalking involving serious alarm or distress, and was also given an indefinite restraining order.",
+        "Northamptonshire Police said his behaviour began after the relationship ended in late 2023 and built up over time: repeated calls and messages, turning up at her home uninvited and threats to harm her. The AirTag in her car let him monitor her movements.",
+        "By the time she went to the police in August 2024, she had left her home and was staying in a hotel because she feared for her safety. Investigators then found the tracking device. The investigating officer called what she went through \"nothing short of horrific\".",
+        "An AirTag is small, cheap and easy to tuck into a car. The good news is that it talks over Bluetooth, so phones can pick it up. iPhones and recent Android phones can warn you about an unknown tag travelling with you, though those alerts can take time. A deliberate check of the car, plus a scan, gives you an extra way to spot one sooner."
+      ],
+      "takeaways": [
+        "If an iPhone or Android phone warns you about an unknown AirTag or tracker moving with you, take it seriously. Use the alert to play a sound on the tag and help you find it.",
+        "Check the car with a torch: under the seats, seat pockets, glovebox, door pockets, boot and spare wheel well, under the bumpers and inside the wheel arches.",
+        "ValeScan's Bluetooth scan and Tracker Watch help you spot an AirTag, SmartTag or Tile that keeps turning up with you, and its guided vehicle check walks you through the usual hiding spots. It can't find GPS trackers that only use mobile data, or anything switched off, so the hands-on look still matters.",
+        "If you find something, photograph it in place and don't remove it yourself. Get somewhere safe and report it to the police on 101. If you're in danger, call 999.",
+        "For advice and support, call the National Stalking Helpline on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "NationalWorld: Man jailed for stalking ex with Apple AirTag hidden in her car after breakup",
+          "url": "https://www.nationalworld.com/news/uk/wayne-stead-man-jailed-for-stalking-ex-with-apple-airtag-hidden-in-her-car-after-breakup-5159416"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1580730354353-4681ca033847",
+        "alt": "Close-up of a car's side mirror",
+        "credit": "Theodor Vasile on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/green-and-black-car-side-mirror-75FaBQVN65s"
+      }
     }
   ]
 }
