@@ -3739,6 +3739,44 @@
         "credit": "Robert Penaloza on Unsplash",
         "creditUrl": "https://unsplash.com/photos/hand-holding-smartphone-displaying-compass-and-coordinates-2nxMpqtxQ64"
       }
+    },
+    {
+      "slug": "tracker-on-car-found-by-mechanic-at-mot-sunderland-stalker-sentenced",
+      "date": "2026-12-12",
+      "title": "Tracker found on car by mechanic at MOT: Sunderland stalker sentenced",
+      "description": "A mechanic found a hidden tracker on a hunt monitor's car during a garage visit. The man who fitted it admitted stalking. Here is how to check your own car.",
+      "kicker": "GPS trackers",
+      "h1": "The mechanic who found a tracker on a campaigner's car",
+      "intro": "A woman who volunteered with a group monitoring illegal fox hunting took her car to a garage around its MOT. A mechanic found a tracking device fitted to it. Police traced the device's SIM card to a man from Sunderland, who later admitted stalking her.",
+      "paragraphs": [
+        "The Shields Gazette reported in April 2024 that Ross Smith, 24, of Town End Farm, Sunderland, had admitted stalking and was sentenced at Newcastle Crown Court. The victim volunteered for Northumberland Hunt Watch, and prosecutors said Smith fitted and monitored the device to prevent harassment of hunt members.",
+        "The tracker was a shop-bought unit with a SIM card in it. It came to light around the car's MOT in October 2022, when a mechanic spotted it during the garage visit. Police then traced the SIM card back to Smith.",
+        "The judge described the secret surveillance as extremely sinister. Smith was given 16 months, suspended for two years, a two-year ban on hunting activities, 12 months of trail monitoring and a five-year restraining order. The court accepted he was not responsible for separate threats and damage the woman had suffered in a wider campaign against her.",
+        "This case is a useful reminder that trackers aren't only a domestic issue. People can be targeted for their work, their campaigning or their car. It also shows why a hands-on look matters: a tracker that sends its position over mobile data doesn't show up on a phone's Bluetooth scan, but it is still a physical box that someone has to fix to the car."
+      ],
+      "takeaways": [
+        "If you think you might be followed, check the car with a torch: under the front and rear bumpers, inside the wheel arches, along the sills, behind the number plates, under the seats, in the boot and around the OBD port below the dashboard.",
+        "Ask your garage to look for anything that doesn't belong when the car is on the lift for a service or MOT. They see the underside far better than you can on a driveway.",
+        "ValeScan's guided vehicle check walks you through those spots, and its magnetometer close-up check can help when you sweep a suspect area, as many trackers are held on with magnets. Its Bluetooth scan and Tracker Watch help you spot an AirTag, SmartTag or Tile that keeps turning up with you. It can't find GPS trackers that only use mobile data, or anything switched off, so the hands-on look still counts.",
+        "If you find something, photograph it in place and don't remove it yourself. Get somewhere safe and report it to the police on 101. If you're in danger, call 999.",
+        "For advice and support, call the National Stalking Helpline on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "Shields Gazette: Stalker put tracker on victim's car because she campaigned to stop fox hunting",
+          "url": "https://shieldsgazette.com/news/stalker-put-tracker-on-victims-car-because-she-campaigned-to-stop-fox-hunting-4597807"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1723099971299-3789db53604c",
+        "alt": "A car raised on a lift in a garage workshop",
+        "credit": "KC Shum on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-car-that-is-sitting-on-top-of-a-lift-Hv_gKPOXmwE"
+      }
     }
   ]
 }
