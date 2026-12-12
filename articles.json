@@ -3563,6 +3563,182 @@
         "credit": "Allen Y on Unsplash",
         "creditUrl": "https://unsplash.com/photos/nightstand-with-a-lamp-clock-and-chargers-2kKThodpTvw"
       }
+    },
+    {
+      "slug": "moved-into-new-home-check-for-previous-owners-cameras-smart-devices",
+      "date": "2026-12-17",
+      "title": "Just moved house? Check the previous owner can't still see your doorbell, cameras or smart devices",
+      "description": "Doorbells, cameras and smart hubs often stay registered to the last owner's account. How to take control of them, and how to check for devices you didn't know were there.",
+      "kicker": "Hidden cameras",
+      "h1": "New home, old cameras: who can still see inside?",
+      "intro": "Lots of homes are sold or let with a video doorbell, outdoor cameras, a smart thermostat or a hub still fixed to the wall. Unless they're handed over properly, they may still be linked to someone else's account, and that person may still see your front door, or more.",
+      "paragraphs": [
+        "Smart doorbells, speakers, hubs, thermostats, smart plugs and CCTV cameras all appear on the list of devices most often reported by women experiencing domestic abuse, according to research by Refuge and Avast. Most previous owners have no bad intent. But a device you don't control is one you can't trust.",
+        "Start with anything you can see. For each doorbell, camera, hub or thermostat, open the maker's app and try to add it to your own account. Ring, for example, lets the previous owner transfer a device, and if they can't be reached you can request ownership; Ring says the device is removed from the previous account if they don't respond within 15 days. If you can't take control of a device, unplug it or ask an electrician to remove it.",
+        "Then reset your router and Wi-Fi password. Many smart devices connect through the home's Wi-Fi. A new router or a reset with a new password disconnects anything that was set up before you arrived.",
+        "Then look for what you can't see. On Android, ValeScan's Wi-Fi check lists every device on your network and flags cameras and devices you don't recognise, so you can match each one to something in the house. On any phone, ValeScan's guided room check, Bluetooth scan and magnetic search help you check smoke alarms, sockets, light fittings and anything left behind in lofts and cupboards.",
+        "If you find a camera inside the home that you didn't know about, especially in a bedroom or bathroom, photograph it, don't use the room, and report it to the police."
+      ],
+      "takeaways": [
+        "Doorbells, cameras, hubs and thermostats often stay on the previous owner's account. Take ownership in each app or remove the device.",
+        "Reset the router and change the Wi-Fi password to disconnect devices you didn't set up.",
+        "Use ValeScan's Wi-Fi check on Android to find devices you don't recognise, and the guided room check on any phone.",
+        "Found a camera inside? Photograph it and report it to the police.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Ring Help: Transfer ownership of a Ring device",
+          "url": "https://ring.com/support/articles/k8jn9/transfer"
+        },
+        {
+          "name": "Avast and Refuge: Top 10 connected devices reported by women experiencing domestic abuse",
+          "url": "https://blog.avast.com/top-iot-devices-reported-by-abuse-victims-avast"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1758523670991-ee93bc48d81d",
+        "alt": "A couple carrying moving boxes into a new home",
+        "credit": "Vitaly Gariev on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/couple-carrying-moving-boxes-into-a-new-home-vV5iOAidkQE"
+      }
+    },
+    {
+      "slug": "how-to-find-a-tracker-using-bluetooth-signal-strength",
+      "date": "2026-12-18",
+      "title": "How to find a hidden tracker using Bluetooth signal strength: a sweeper's technique",
+      "description": "Your phone can tell you when you're getting closer to an AirTag or tag. How to use signal strength to find a tracker hidden in a car or bag, step by step.",
+      "kicker": "Bluetooth trackers",
+      "h1": "Hot and cold: finding a tracker by signal strength",
+      "intro": "Knowing a tracker is near you is one thing. Finding it in a car full of nooks, or a bag full of pockets, is another. Professionals use signal strength, a game of hot and cold, to narrow it down. Your phone can do the same.",
+      "paragraphs": [
+        "Bluetooth tags such as AirTags, SmartTags and Tiles send out short radio signals several times a second. Your phone can measure how strong each signal is when it arrives. The closer you are, the stronger it usually gets. It isn't precise, because metal, bodies and car panels block and reflect signals, but it's very good at telling you 'warmer' or 'colder'.",
+        "Step one: get away from other tags. Move the bag or car away from busy streets and other cars if you can, and switch off or move away any tags you own, so you aren't chasing the wrong one.",
+        "Step two: walk slowly and watch. Open ValeScan's Bluetooth scan and walk slowly round the car or bag, holding the phone at the same height. Note where the signal for an unknown tag is strongest. Pause for a few seconds at each spot, because readings jump around.",
+        "Step three: go closer. Once you've found the warmest corner, such as the rear passenger wheel arch, bring the phone right up to each likely hiding place: arch liner, bumper edge, under the seat, inside the spare wheel well. The strongest reading points you to the right spot. For AirTags, iPhone's Find Nearby can then help, and playing a sound often finishes the job.",
+        "Bluetooth only finds Bluetooth. A GPS tracker that reports over mobile data won't appear at all. For those, use ValeScan's magnetic search and the guided vehicle check, because most are held on by strong magnets. Then use Tracker Watch over the next few days to make sure nothing else follows you."
+      ],
+      "takeaways": [
+        "Move away from other tags first, and set aside any tags you own.",
+        "Walk slowly round the car or bag with ValeScan's Bluetooth scan open, pausing at each spot.",
+        "Once you find the warmest area, bring the phone right up to each hiding place. Play a sound to finish.",
+        "GPS trackers don't show on Bluetooth: use the magnetic search and guided vehicle check too.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
+          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+        },
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        },
+        {
+          "name": "RAC: Car criminals using cheap tracking devices to target drivers",
+          "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1694065464506-daad98ebcd2f",
+        "alt": "A person holding a phone in their hand",
+        "credit": "Diego Parodi on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-person-holding-a-cell-phone-in-their-hand-RE1L5CULyCg"
+      }
+    },
+    {
+      "slug": "can-someone-listen-to-me-in-my-car-trackers-with-microphones",
+      "date": "2026-12-19",
+      "title": "Can someone listen to me in my car? GPS trackers with microphones, car apps and dashcams",
+      "description": "Some cheap GPS trackers can record or stream sound, and connected-car apps can share more than location. How people spy through cars, and how to check yours.",
+      "kicker": "Listening devices",
+      "h1": "Is my car bugged? Trackers with microphones and other ways in",
+      "intro": "If someone seems to know what you've said in the car, as well as where you've been, there are several possible explanations. Some are high-tech, but most are cheap and easy to buy. Here's what to look for.",
+      "paragraphs": [
+        "GPS trackers with audio. Many cheap GPS trackers sold online include a microphone and a SIM card, so the owner can call the device and listen, or have it record. They are often small black boxes held on with a magnet, or plugged into the car's power, such as the OBD port under the dashboard or a USB socket, so they never run flat. Domestic abuse charities have warned that trackers recording sound are being hidden in victims' cars.",
+        "Car apps and dealer access. Connected cars can share their location with whoever has the car's app or account. Someone involved in buying, servicing or paying for the car may have access. Some newer cars also have cameras that can be viewed remotely. Check who's linked to the car's app and ask the dealer who has access.",
+        "Dashcams and phones. Some dashcams record inside the cabin, with sound, and upload to the cloud. A phone left in the car, or a second phone tucked under a seat, can be used to listen too.",
+        "How to check: look in the places with power first: the OBD port, USB and 12V sockets, behind the dashboard trim and under the seats. Then the usual tracker spots: wheel arches, bumpers, number plate, boot and spare wheel well. ValeScan's magnetic search helps you find magnet-mounted boxes and the guided vehicle check takes you through each spot. Its Bluetooth scan picks up tags and some devices announcing themselves, and Tracker Watch flags anything that keeps following you. A SIM-based tracker doesn't use Bluetooth, so the hands-on search matters most.",
+        "If you find a device, photograph it in place and don't remove it yet. Get advice and report it to the police. Keep a log of what the other person has known and when."
+      ],
+      "takeaways": [
+        "Some cheap GPS trackers have microphones and SIM cards so the owner can listen in.",
+        "Check powered spots first: OBD port, USB and 12V sockets, behind trim and under seats.",
+        "Check who's linked to your car's app and ask your dealer who has access.",
+        "Use ValeScan's magnetic search and guided vehicle check, plus the Bluetooth scan and Tracker Watch.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "DomesticShelters.org: Abusers are monitoring and spying on victims through their cars",
+          "url": "https://www.domesticshelters.org/articles/identifying-abuse/abusers-are-monitoring-and-spying-on-victims-through-their-cars"
+        },
+        {
+          "name": "RAC: Car criminals using cheap tracking devices to target drivers",
+          "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1584310881889-93bc9c4577ff",
+        "alt": "A person driving a car at night",
+        "credit": "Gabe Pierce on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/person-driving-car-during-night-time--UAmLjpbFis"
+      }
+    },
+    {
+      "slug": "phone-magnetic-sensor-find-hidden-devices-how-it-works",
+      "date": "2026-12-20",
+      "title": "How your phone's magnetic sensor helps find hidden trackers and cameras",
+      "description": "Every smartphone has a magnetometer for its compass. Used the right way it can point you to magnets and electronics hidden in a car or room. How to use it without false alarms.",
+      "kicker": "Surveillance",
+      "h1": "Using your phone's magnetometer like a sweeper",
+      "intro": "Your phone has a magnetic sensor, the magnetometer, that powers its compass. Plenty of 'bug detector' apps simply show its reading on a dial. On its own that's a recipe for false alarms. Used with a method, it's genuinely useful.",
+      "paragraphs": [
+        "What it detects. The sensor measures magnetic fields around the phone. Magnets, steel and some electronics change that field. Many GPS trackers are fixed to cars with strong magnets, which the sensor picks up clearly at close range. Speakers, motors and some circuit boards also show up. Bike thieves, for example, use small magnetic GPS loggers on frames and subframes.",
+        "What causes false alarms. Anything metal: car body panels, radiators, steel furniture, light switches, the phone's own case magnets. A high reading next to a car's steel wheel arch means nothing on its own.",
+        "The method: compare like with like. Take a baseline reading on a similar spot you trust, such as the front left wheel arch, then compare the other three. Compare one smoke alarm with another, one plug socket with the next. A spot that reads very differently from its twin is worth a closer look. Move slowly and keep the phone at the same angle, because orientation changes the reading.",
+        "ValeScan's magnetic search is built around this approach: it shows you normal versus elevated readings as you sweep, and the guided vehicle and room checks tell you which pairs of places to compare. It works on Android and iPhone. Combine it with a Bluetooth scan for tags, and on Android the Wi-Fi check for cameras.",
+        "Then use your hands and eyes. The sensor tells you where to look; a torch and a careful search tell you what's there."
+      ],
+      "takeaways": [
+        "Your phone's magnetometer detects magnets, steel and some electronics, including magnet-mounted GPS trackers.",
+        "Metal causes false alarms, so compare similar spots rather than trusting one reading.",
+        "Move slowly and keep the phone at the same angle.",
+        "ValeScan's magnetic search and guided checks are built around comparing pairs of places, on Android and iPhone.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). On Android you can run a free 60-second Quick Sweep; on iPhone you start with a 3-day free trial. Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Biker and Bike: Thieves are bugging bikes and following them home",
+          "url": "https://www.bikerandbike.co.uk/thieves-are-bugging-bikes-and-following-them-home/"
+        },
+        {
+          "name": "RAC: Car criminals using cheap tracking devices to target drivers",
+          "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1761084785896-dd93f20dae5c",
+        "alt": "A hand holding a smartphone showing a compass",
+        "credit": "Robert Penaloza on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/hand-holding-smartphone-displaying-compass-and-coordinates-2nxMpqtxQ64"
+      }
     }
   ]
 }
