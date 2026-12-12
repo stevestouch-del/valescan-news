@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/hidden-camera-digital-clock-hotel-room-airbnb-detective-jailed/",
+  "photo": "https://images.unsplash.com/photo-1754606581512-222f5ea9d8c9",
+  "photoCredit": "Allen Y on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "Real case · Brighton, London, Manchester", "headline": "She didn't like the look of the clock."},
+    {"type": "text", "label": "What happened", "body": "A Met detective hid cameras in hotel rooms, flats and Airbnbs he booked for photoshoots.\n\nThey were inside clocks, chargers, tissue boxes and air fresheners.\n\nImages of 51 women were found.", "note": "Source: Brighton and Hove News"},
+    {"type": "text", "label": "How it was caught", "body": "One woman thought the digital clock looked wrong.\n\nShe searched its brand online. It was a camera controlled from a phone.\n\nHe admitted 19 counts of voyeurism and was jailed for three years in 2022."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["Look at anything facing the bed or shower: clocks, chargers, air fresheners.", "Odd-looking gadget? Search its make online. Then torch on, look for a lens glint.", "Run ValeScan's scans and close-up check for electronics hiding in everyday objects."], "note": "Found one? Don't touch it. Photograph it, leave calmly and call 101 (999 in danger)."},
+    {"type": "close", "line": "The full story and a step-by-step check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}
