@@ -745,6 +745,102 @@
    "title": "Booked an Airbnb for New Year? A 10-minute hidden camera check",
    "desc": "Short lets fill up over the holidays. Airbnb's camera rules and a quick check when you arrive, based on real UK cases.",
    "link": "https://valescan.app/news/uk-city-break-airbnb-hidden-camera-check-christmas-new-year/"
+  },
+  {
+   "id": "c25",
+   "type": "case",
+   "slug": "tracker-on-car-found-by-mechanic-at-mot-sunderland-stalker-sentenced",
+   "photo": "https://images.unsplash.com/photo-1723099971299-3789db53604c",
+   "kicker": "Real case · Sunderland",
+   "headline": "Her car went in for its MOT. The mechanic found a hidden tracker",
+   "sub": "Ask your garage to look when it's on the lift.",
+   "board": "Car Security & Anti-Theft",
+   "title": "A mechanic found a hidden tracker on her car at its MOT",
+   "desc": "A mechanic spotted a hidden tracker on a woman's car around its MOT, and the man who fitted it admitted stalking. Where to check your own car.",
+   "link": "https://valescan.app/news/tracker-on-car-found-by-mechanic-at-mot-sunderland-stalker-sentenced/"
+  },
+  {
+   "id": "c26",
+   "type": "case",
+   "slug": "airtag-hidden-in-car-northampton-stalker-jailed",
+   "photo": "https://images.unsplash.com/photo-1580730354353-4681ca033847",
+   "kicker": "Real case · Northampton",
+   "headline": "After the break-up, he hid an AirTag in her car",
+   "sub": "He was jailed for stalking. How to check your car.",
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "An AirTag hidden in a car after a break-up: he was jailed",
+   "desc": "A Northampton man hid an AirTag in his ex-partner's car to follow her and was jailed for stalking. How to check your own car for a tag.",
+   "link": "https://valescan.app/news/airtag-hidden-in-car-northampton-stalker-jailed/"
+  },
+  {
+   "id": "c27",
+   "type": "case",
+   "slug": "listening-devices-hidden-in-wall-sockets-motherwell-abuser-jailed",
+   "photo": "https://images.unsplash.com/photo-1761213949443-17464417dc8c",
+   "kicker": "Real case · Lanarkshire",
+   "headline": "A small red light on a wall socket. Behind it was a listening device",
+   "sub": "What to look for at home.",
+   "board": "Hidden Camera Detection Tips",
+   "title": "Listening devices hidden behind wall sockets at home",
+   "desc": "A woman noticed a steady red light on a wall socket. Behind it, and others, were listening devices fitted by her ex, who was jailed. What to look for at home.",
+   "link": "https://valescan.app/news/listening-devices-hidden-in-wall-sockets-motherwell-abuser-jailed/"
+  },
+  {
+   "id": "l24",
+   "type": "list",
+   "slug": "hidden-camera-gym-changing-room-how-to-check",
+   "photo": "https://images.unsplash.com/photo-1766755418405-11af5786d328",
+   "kicker": "Gym check",
+   "headline": "Check the changing room before you change",
+   "items": [
+    "Look up: ceiling tiles out of line, vents, air-con units",
+    "Check smoke alarms near the showers",
+    "Look low: bags, bins and phones angled at benches",
+    "Run a Wi-Fi or Bluetooth scan with your phone",
+    "Found something? Photograph it and tell the manager"
+   ],
+   "board": "Hidden Camera Detection Tips",
+   "title": "Hidden cameras in gym changing rooms: how to check",
+   "desc": "Real UK cases found a phone behind a ceiling tile and a camera in an air-con unit. Where they hide, and a quick check before you change.",
+   "link": "https://valescan.app/news/hidden-camera-gym-changing-room-how-to-check/"
+  },
+  {
+   "id": "l25",
+   "type": "list",
+   "slug": "signs-your-car-is-being-tracked",
+   "photo": "https://images.unsplash.com/photo-1651933701093-00325458fbd4",
+   "kicker": "Car tracking",
+   "headline": "Signs your car is being tracked",
+   "items": [
+    "Someone always knows where you've been",
+    "Your phone shows an unknown tracker alert",
+    "New scuffs or marks under the bumpers",
+    "Something plugged into the OBD port",
+    "Photograph it, don't remove it, report it"
+   ],
+   "board": "Car Security & Anti-Theft",
+   "title": "Is my car being tracked? The signs, and how to check",
+   "desc": "The warning signs someone is tracking your car, and a step-by-step check with a torch and your phone.",
+   "link": "https://valescan.app/news/signs-your-car-is-being-tracked/"
+  },
+  {
+   "id": "l26",
+   "type": "list",
+   "slug": "check-hotel-room-for-hidden-cameras-with-your-phone-10-minutes",
+   "photo": "https://images.unsplash.com/photo-1618773928121-c32242e63f39",
+   "kicker": "Hotel check",
+   "headline": "A 10-minute hidden camera check at check-in",
+   "items": [
+    "Check what faces the bed and the bathroom",
+    "Smoke alarms, clocks, chargers, frames, TV boxes",
+    "Lights off, torch on: look for a lens glint",
+    "Scan Bluetooth (and Wi-Fi on Android)",
+    "Found something? Photograph it and ask to move"
+   ],
+   "board": "Travel Safety & Privacy",
+   "title": "A 10-minute hidden camera check for your hotel room",
+   "desc": "A quick check-in routine: where cameras get hidden, the torch trick, what your phone can show, and what to do if something looks wrong.",
+   "link": "https://valescan.app/news/check-hotel-room-for-hidden-cameras-with-your-phone-10-minutes/"
   }
  ]
 }
