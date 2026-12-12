@@ -3815,6 +3815,46 @@
         "credit": "Theodor Vasile on Unsplash",
         "creditUrl": "https://unsplash.com/photos/green-and-black-car-side-mirror-75FaBQVN65s"
       }
+    },
+    {
+      "slug": "listening-devices-hidden-in-wall-sockets-motherwell-abuser-jailed",
+      "date": "2026-12-12",
+      "title": "Listening devices hidden in wall sockets: Scottish abuser jailed",
+      "description": "A Glasgow man hid four SIM-card listening devices behind wall sockets in his ex-partner's home. A red light on a socket gave it away. He was jailed for 27 months. What to look for at home.",
+      "kicker": "Listening devices",
+      "h1": "The wall sockets that were listening",
+      "intro": "A woman in Lanarkshire noticed a small red light on a wall socket that shouldn't have been there. Behind that socket, and others in her home, were hidden listening devices put there by her former partner. In September 2024 he was jailed for 27 months.",
+      "paragraphs": [
+        "The Crown Office and Procurator Fiscal Service (COPFS) said Darren Querns, 35, from Glasgow, pleaded guilty at the High Court in Glasgow to two charges covering a long campaign of abuse against his former partner between 2016 and 2023. On 5 September 2024, at the High Court in Edinburgh, he was jailed for 27 months, with 12 months of supervision after release and a non-harassment order banning contact with her.",
+        "Police found four devices at her home in Motherwell. COPFS said they were hidden in wall sockets, connected to the mains and each held a SIM card, so they could pass on what they picked up over the mobile network. STV News reported two were in the living room, with others in the bedroom and the kitchen. DNA matching Querns was found on two of them.",
+        "The first clue was small. In July 2023 she noticed an unusual, steady red light on a socket while plugging in a charger. The following month Querns made a remark that showed he had heard a private conversation. Putting the two together, she looked behind the living room socket, found a device, and then found two more before going to the police.",
+        "Two warning signs stand out from this case: a fitting that looks or behaves slightly differently from the identical ones around it, and someone who seems to know things they could only have heard inside your home. Either one on its own can have an innocent explanation. Together, they are worth taking seriously."
+      ],
+      "takeaways": [
+        "If someone keeps repeating things said in private at home, write down what they knew and when. A pattern like that is worth reporting.",
+        "Walk round your sockets, switches and plug-in gadgets in a darkened room and compare them with each other. Look for lights, tiny holes, loose or newer-looking faceplates, or screws that look disturbed. Don't open mains sockets yourself; ask the police or a qualified electrician.",
+        "ValeScan can give you an extra check: the magnetometer close-up check can help flag a socket or gadget that reads differently from the matching ones next to it, and the Bluetooth scan and Wi-Fi camera check (Android only) help you spot unfamiliar devices nearby. Bugs that use only a SIM card and the mobile network won't show up in a Bluetooth or Wi-Fi scan, and nothing finds a device that's switched off.",
+        "If you find something, photograph it in place, don't remove it, get somewhere safe and report it to the police on 101. If you're in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "COPFS: Domestic abuser jailed after hiding listening devices in ex-partner's home",
+          "url": "https://www.copfs.gov.uk/about-copfs/news/domestic-abuser-jailed-after-hiding-listening-devices-in-ex-partner-s-home"
+        },
+        {
+          "name": "STV News: Man who hid listening devices in wall sockets amid campaign of domestic abuse jailed",
+          "url": "https://news.stv.tv/west-central/man-who-hid-listening-devices-in-wall-sockets-amid-campaign-of-domestic-abuse-jailed"
+        }
+      ],
+      "relatedGuides": [
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1761213949443-17464417dc8c",
+        "alt": "A double electrical socket on a textured wall",
+        "credit": "Noir Bakh on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/double-electrical-socket-on-a-textured-wall-jVEIvNhk0cs"
+      }
     }
   ]
 }
