@@ -841,6 +841,102 @@
    "title": "A 10-minute hidden camera check for your hotel room",
    "desc": "A quick check-in routine: where cameras get hidden, the torch trick, what your phone can show, and what to do if something looks wrong.",
    "link": "https://valescan.app/news/check-hotel-room-for-hidden-cameras-with-your-phone-10-minutes/"
+  },
+  {
+   "id": "c28",
+   "type": "case",
+   "slug": "hidden-camera-pen-staff-toilet-york-workplace-voyeur-jailed",
+   "photo": "https://images.unsplash.com/photo-1679119790850-161688b0417e",
+   "kicker": "Real case · York",
+   "headline": "Staff found a pen in the work toilet. It was a hidden camera",
+   "sub": "How to check shared spaces at work.",
+   "board": "Hidden Camera Detection Tips",
+   "title": "A pen in the staff toilet turned out to be a hidden camera",
+   "desc": "Staff near York found a pen with a hidden camera in their work toilet. 18 women were identified, and the colleague who planted it was jailed. How to check shared spaces at work.",
+   "link": "https://valescan.app/news/hidden-camera-pen-staff-toilet-york-workplace-voyeur-jailed/"
+  },
+  {
+   "id": "c29",
+   "type": "case",
+   "slug": "tracker-found-under-car-shopping-centre-car-park-kent-christmas-check",
+   "photo": "https://images.unsplash.com/photo-1758115011143-69c011ef9912",
+   "kicker": "Real case · Kent",
+   "headline": "After a shopping trip, she found a tracker stuck under her car",
+   "sub": "A quick check after a busy car park.",
+   "board": "Car Security & Anti-Theft",
+   "title": "A magnetic tracker found under a car after a shopping trip",
+   "desc": "A Kent driver found a magnetic tracker under her car after shopping trips. A quick torch check to do after a long stay in a busy car park.",
+   "link": "https://valescan.app/news/tracker-found-under-car-shopping-centre-car-park-kent-christmas-check/"
+  },
+  {
+   "id": "c30",
+   "type": "case",
+   "slug": "airtag-glued-under-rear-bumper-ignored-alert-swansea-stalker-jailed",
+   "photo": "https://images.unsplash.com/photo-1760688964699-756df18ed485",
+   "kicker": "Real case · Swansea",
+   "headline": "Her iPhone warned her about an AirTag. She didn't know what it meant",
+   "sub": "It was glued under her rear bumper.",
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "The AirTag alert she ignored: it was glued under her bumper",
+   "desc": "A Swansea woman's iPhone warned her about an AirTag, but she didn't know what it meant. It was glued under her rear bumper by her ex, who was jailed. Don't swipe these alerts away.",
+   "link": "https://valescan.app/news/airtag-glued-under-rear-bumper-ignored-alert-swansea-stalker-jailed/"
+  },
+  {
+   "id": "l27",
+   "type": "list",
+   "slug": "ski-chalet-winter-holiday-let-hidden-camera-check",
+   "photo": "https://images.unsplash.com/photo-1781458378182-0d946f4988cb",
+   "kicker": "Winter holiday let",
+   "headline": "Chalet or cabin booked? A quick arrival check",
+   "items": [
+    "Indoor cameras are banned on Airbnb",
+    "Check bedrooms, bathrooms and the hot tub area",
+    "Smoke alarms, clocks, chargers, TV boxes, sockets",
+    "Scan the chalet Wi-Fi (Android) and Bluetooth",
+    "Finish with a torch sweep in the dark"
+   ],
+   "board": "Travel Safety & Privacy",
+   "title": "Ski chalet or winter cabin? A quick hidden camera check on arrival",
+   "desc": "Chalets and cabins often come with the owner's own Wi-Fi and gadgets. A ten-minute arrival check for hidden cameras.",
+   "link": "https://valescan.app/news/ski-chalet-winter-holiday-let-hidden-camera-check/"
+  },
+  {
+   "id": "l28",
+   "type": "list",
+   "slug": "free-airtag-tracker-detector-options-uk",
+   "photo": "https://images.unsplash.com/photo-1619948219791-009eba40ae45",
+   "kicker": "Free checks",
+   "headline": "Free ways to check for an AirTag",
+   "items": [
+    "iPhone: Find My, Items Detected With You",
+    "Android: Unknown tracker alerts, then Scan now",
+    "AirGuard: free Android app",
+    "Tile: Life360's free Scan and Secure",
+    "Check bags, coat linings and the car by hand"
+   ],
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "Free ways to check for an AirTag or tracker (iPhone and Android)",
+   "desc": "Built-in alerts, Android's Scan now, AirGuard and more: the free ways to check for AirTags and other trackers, and what they miss.",
+   "link": "https://valescan.app/news/free-airtag-tracker-detector-options-uk/"
+  },
+  {
+   "id": "l29",
+   "type": "list",
+   "slug": "free-hidden-camera-detector-what-you-can-do-for-free",
+   "photo": "https://images.unsplash.com/photo-1571058367867-4e11fbe4b5a7",
+   "kicker": "Free checks",
+   "headline": "Check for hidden cameras without spending a penny",
+   "items": [
+    "Lights off, torch at eye level, sweep for a glint",
+    "Look at anything facing the bed, shower or toilet",
+    "Be wary of duplicates and chargers with no use",
+    "Check the router's list of connected devices",
+    "On Android, try ValeScan's free 60-second sweep"
+   ],
+   "board": "Hidden Camera Detection Tips",
+   "title": "How to check for hidden cameras for free",
+   "desc": "Your torch, the router list and a couple of free tools go a long way. What you can check for free, and when an app saves time.",
+   "link": "https://valescan.app/news/free-hidden-camera-detector-what-you-can-do-for-free/"
   }
  ]
 }
