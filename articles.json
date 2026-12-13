@@ -3939,6 +3939,53 @@
         "credit": "Haberdoedas on Unsplash",
         "creditUrl": "https://unsplash.com/photos/XNw1SyfHw9o"
       }
+    },
+    {
+      "slug": "airtag-glued-under-rear-bumper-ignored-alert-swansea-stalker-jailed",
+      "date": "2026-12-13",
+      "title": "AirTag glued under car bumper: the phone alert she didn't recognise",
+      "description": "A Swansea woman's iPhone warned her about an AirTag, but she didn't know what it meant. It was glued under her car's rear bumper. What tracker alerts mean and how to check.",
+      "kicker": "Bluetooth trackers",
+      "h1": "The tracker alert that was easy to dismiss",
+      "intro": "A woman in Swansea got a message on her new iPhone about an AirTag and, not knowing what it meant, ignored it. Her former partner had glued the tracker under the back of her car. Her case is a good reminder that those alerts are worth taking seriously.",
+      "paragraphs": [
+        "WalesOnline reported that Christopher Paul Trotman, 41, of Townhill in Swansea, admitted stalking his former partner after their relationship of more than ten years ended in August 2020. He had bought an Apple AirTag the month before and glued it into a cavity under the rear bumper of her car.",
+        "In March, a notification about an AirTag appeared on her new iPhone. As 9to5Mac reported, she ignored it because she didn't know what it meant. Things only came to light after a family member also started getting AirTag notifications. The tag was found in her car and police took it.",
+        "Trotman pleaded guilty to one count of stalking at Swansea Crown Court. Recorder David Harris said buying, fitting and using the device needed \"a high degree of planning\". He was jailed for nine weeks, reduced from 12 for his guilty plea, and because of time already spent on remand he was expected to be released soon. He was also given a restraining order banning contact with her.",
+        "Apple and Google have since made iPhones and Android phones warn people about unknown trackers that work with the system, not just AirTags. Those warnings only help if you recognise them and act on them.",
+        "A tracker is a small object someone has to put on the car or in your things. If you get an alert, or a tag keeps turning up near you, a few minutes' check can tell you a lot."
+      ],
+      "takeaways": [
+        "Don't swipe away a message about an unknown AirTag or other tracker \"found moving with you\". Open it, play a sound if offered, and look for the tag.",
+        "Check the car with a torch: under the front and rear bumpers, inside the wheel arches, around the number plates and tow bar, and under the seats and in the boot. Anything glued, taped or stuck on that you don't recognise deserves a closer look.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, helps you check: its Bluetooth scan and Tracker Watch help you spot an AirTag, SmartTag or Tile that keeps turning up with you. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't find a GPS tracker that only uses mobile data, or anything switched off.",
+        "If you find something, photograph it in place and don't remove it yourself, as it may be evidence. Get somewhere safe and report it to the police on 101. If you're in danger, call 999.",
+        "For confidential advice on stalking, call the National Stalking Helpline on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "WalesOnline (via inkl): Jealous man used Apple AirTag to track ex-partner's car",
+          "url": "https://www.inkl.com/news/jealous-man-used-apple-airtag-to-track-ex-partner-s-car"
+        },
+        {
+          "name": "9to5Mac: UK man jailed for stalking ex-partner with an AirTag (August 2022)",
+          "url": "https://9to5mac.com/2022/08/11/airtag-stalker/"
+        },
+        {
+          "name": "Apple Newsroom: Apple and Google deliver support for unwanted tracking alerts in iOS and Android",
+          "url": "https://www.apple.com/uk/newsroom/2024/05/apple-and-google-deliver-support-for-unwanted-tracking-alerts-in-ios-and-android/"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1760688964699-756df18ed485",
+        "alt": "A dark hatchback car parked in a garage",
+        "credit": "Luke Miller on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/dark-hatchback-car-parked-in-a-garage-Pw2NiCIkG_I"
+      }
     }
   ]
 }
