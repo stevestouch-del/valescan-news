@@ -3896,6 +3896,49 @@
         "credit": "Ryunosuke Kikuno on Unsplash",
         "creditUrl": "https://unsplash.com/photos/a-pen-sitting-on-top-of-a-notebook-on-a-desk-viEzuL1ouDs"
       }
+    },
+    {
+      "slug": "tracker-found-under-car-shopping-centre-car-park-kent-christmas-check",
+      "date": "2026-12-13",
+      "title": "Tracker found under car after shopping centre trip: how to check yours",
+      "description": "A Kent driver found a magnetic tracker stuck under her Audi after shopping trips at Bluewater and Dartford. With Christmas shopping in full swing, here is a quick check for your car.",
+      "kicker": "GPS trackers",
+      "h1": "The tracker stuck under a car after a shopping trip",
+      "intro": "A driver from the Medway Towns spotted something odd on the underside of her Audi after shopping trips in north Kent. It turned out to be a tracking device, held on by magnets. With car parks busy for Christmas shopping, her story is a good prompt to give your own car a quick look.",
+      "paragraphs": [
+        "KentOnline reported in May 2022 that the woman, 29, first noticed something on the underside of her car after a Saturday visit to a Dartford shopping centre, and found it in the underground car park by John Lewis at Bluewater. She thought a part had come loose, but when she tried to pull it off it was \"rock solid\".",
+        "She drove to a garage in Bexley, where a salesman removed it. Once it was opened, the device was flashing and beeping, and appeared to run on a battery and Bluetooth. She believed it could be used to target the car for theft, and warned other drivers to check their vehicles. She says she still can't be sure where it was attached.",
+        "A police spokesman said officers had contacted her and inquiries were under way. Bluewater said it had no other reports of anything similar. No arrest was reported, so we don't know who fitted the device or why.",
+        "Her suspicion matches warnings elsewhere. RAC Drive reported in 2021 on police in Ontario, Canada, who linked small Bluetooth trackers, made for finding lost keys, to car thefts. Thieves tagged cars in public places and car parks, followed them home, then stole the keys from the house. The places they used included near the fuel cap, behind tow bars and under bumpers.",
+        "A tracker is a physical object someone has to fix to the car, which means a few minutes' look can catch one, especially after you've left the car somewhere busy for hours."
+      ],
+      "takeaways": [
+        "After a long stay in a busy car park, walk round the car with a torch and look under the front and rear bumpers, inside the wheel arches, behind the tow bar, around the fuel cap and along the sills. Anything stuck on with a magnet that you don't recognise deserves a closer look.",
+        "Ask your garage to check the underside for anything that doesn't belong next time the car is on a lift.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, helps you check: its Bluetooth scan and Tracker Watch help you spot an AirTag, SmartTag or Tile that keeps turning up with you, and the guided vehicle check walks you round the usual spots. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't find a GPS tracker that only uses mobile data, or anything switched off, so the hands-on look still counts.",
+        "Park in a garage rather than on the drive where you can and use a steering wheel lock.",
+        "If you find something, photograph it in place and don't remove it yourself. Report it to the police on 101, or call 999 if you're in danger."
+      ],
+      "sources": [
+        {
+          "name": "KentOnline: Woman finds tracker device placed on prized Audi",
+          "url": "https://www.kentonline.co.uk/medway/news/woman-finds-tracker-device-placed-on-prized-audi-268002/"
+        },
+        {
+          "name": "RAC Drive: Warning as household tracking devices are revealed as latest car theft aid",
+          "url": "https://www.rac.co.uk/drive/news/driving-law/warning-as-household-tracking-devices-are-revealed-as-latest-car-theft-aid"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1758115011143-69c011ef9912",
+        "alt": "Cars parked in a dimly lit underground car park",
+        "credit": "Haberdoedas on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/XNw1SyfHw9o"
+      }
     }
   ]
 }
