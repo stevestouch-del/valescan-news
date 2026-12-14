@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/obd-port-gps-tracker-what-it-looks-like-how-to-check/",
+  "photo": "https://images.unsplash.com/photo-1727893380169-4dda123e19f7?w=1080&h=1350&fit=crop&crop=focalpoint&fp-x=0.35&fp-y=0.3&fp-z=1.6&fm=jpg",
+  "photoCredit": "Mehmet Talha Onuk on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "Car trackers · 2-minute check", "headline": "Have you ever looked under your dashboard?"},
+    {"type": "text", "label": "The hiding place", "body": "Every modern car has an OBD port: the socket a garage plugs into to read fault codes.\n\nIt's usually under the dash, near the steering column.\n\nSome GPS trackers are made to plug straight into it.", "note": "Sources: CarScoops, Navixy"},
+    {"type": "text", "label": "Why it gets missed", "body": "It's about the size of a matchbox and powered by the car, so it never needs charging.\n\nSome have a second socket on the back, so a garage can still plug in.\n\nMost report over mobile data, so your phone won't send a tracker alert."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["Torch on. Look under the dash near the steering column for the port.", "Anything plugged in you didn't fit? Follow any cable to see where it goes.", "Check finance, insurance or company-car paperwork for a fitted tracker."], "note": "Found one you don't recognise? Photograph it, don't unplug it, call 101 (999 in danger)."},
+    {"type": "close", "line": "The full guide and a step-by-step car check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}
