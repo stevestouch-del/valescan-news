@@ -4066,6 +4066,47 @@
         "credit": "Warren Griffiths on Unsplash",
         "creditUrl": "https://unsplash.com/photos/close-up-of-a-vintage-cars-rear-fender-and-wheel-HijHPcEgSqE"
       }
+    },
+    {
+      "slug": "hidden-cameras-hotel-rooms-china-livestreamed-bbc-investigation",
+      "date": "2026-12-14",
+      "title": "Hidden cameras in hotel rooms livestreamed: what a BBC probe found",
+      "description": "A BBC investigation found hidden cameras in Chinese hotel rooms streaming guests online, one inside an air vent aimed at the bed. What it means for travellers and how to check a room.",
+      "kicker": "Hidden cameras",
+      "h1": "The hotel camera hidden in the air vent",
+      "intro": "In February 2026 a BBC investigation reported that hidden cameras in hotel rooms in China were streaming guests live to paying viewers online. The BBC traced one camera to a hotel room in Zhengzhou, where it was tucked inside the wall ventilation unit, wired into the building's power and pointed at the bed.",
+      "paragraphs": [
+        "Over 18 months, the BBC found six websites and apps, promoted on the messaging app Telegram, that claimed access to more than 180 hotel-room cameras. Monitoring one site for seven months, it saw footage from 54 cameras, with roughly half active at any one time. Viewers paid a monthly fee to watch, and edited clips were sold on afterwards.",
+        "Once researchers reached the Zhengzhou room, they found the camera in the vent and disabled it. China brought in rules in April 2025 requiring hotel owners to check regularly for hidden cameras, but the BBC's findings suggest the problem has not gone away. As the report put it, most guests are \"unlikely to know they have been captured on camera\".",
+        "One detail matters for anyone who travels: in a case the BBC examined, a detector widely sold online as a must-have for hotel guests gave no warning at all. No single gadget or app catches everything, and a camera wired into the building, like the one in the vent, needs no battery and can sit unnoticed for a long time.",
+        "Most hotel rooms, at home and abroad, are exactly what they look like. But this investigation shows why a few minutes of looking, especially at anything that faces the bed or the shower, is worth building into your check-in routine wherever you stay."
+      ],
+      "takeaways": [
+        "When you check in, stand by the bed and the bathroom and look at everything pointing at them: air vents, smoke alarms, wall fittings, clocks, chargers and TV units. Shine your phone torch into vent grilles and small holes and look for the glint of a lens.",
+        "Anything that looks newly fitted, slightly out of line, or has a tiny dark hole where you wouldn't expect one deserves a closer look. If something worries you and you can't check it, ask to change rooms.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, can give you an extra check: the magnetometer close-up check helps flag electronics inside fittings you can reach, and the Wi-Fi camera check (Android only) helps you spot cameras on the same network as you. It's honest about its limits, with no ads, no account and no weekly subscription trap. A camera on a separate network, one that only records to a memory card, or one that's switched off won't show up on a scan.",
+        "If you find something, photograph it in place, don't remove or unplug it, and leave the room. Tell hotel management and report it to the police: in the UK call 101, or 999 if you're in danger. Abroad, contact the local police (or the local emergency number if you're in danger) and the nearest British embassy or consulate."
+      ],
+      "sources": [
+        {
+          "name": "BBC News: hidden cameras in Chinese hotel rooms livestreamed online (February 2026)",
+          "url": "https://www.bbc.com/news/articles/c62rexy9y3no"
+        },
+        {
+          "name": "NOS: BBC finds hidden-camera footage from Chinese hotels sold online",
+          "url": "https://nos.nl/l/2601162"
+        }
+      ],
+      "relatedGuides": [
+        "check-hotel-room-for-hidden-cameras",
+        "hidden-camera-detector"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1796282483973-11d6c3392a0c",
+        "alt": "A lit bedside lamp on a dark nightstand beside a bed with white pillows",
+        "credit": "Yanhao Fang on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/X4j0PQBkTFI"
+      }
     }
   ]
 }
