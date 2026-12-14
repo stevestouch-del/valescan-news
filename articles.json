@@ -1,6 +1,48 @@
 {
   "articles": [
     {
+      "slug": "obd-port-gps-tracker-what-it-looks-like-how-to-check",
+      "date": "2026-12-14",
+      "title": "OBD port GPS trackers: what they look like and how to check your car",
+      "description": "Plug-in GPS trackers hide in the diagnostic port under your dashboard. What an OBD tracker looks like, why phone scans often miss it, and a two-minute check.",
+      "kicker": "GPS trackers",
+      "h1": "The tracker that plugs in under your dashboard",
+      "intro": "Most people picture a tracker as a magnetic box under the bumper. Plenty of real ones are smaller and simpler: a plug-in unit pushed into the car's diagnostic port, out of sight under the steering column, powered by the car itself.",
+      "paragraphs": [
+        "Every car sold in the UK since the early 2000s has an OBD (on-board diagnostics) port. It's the socket a garage plugs into to read fault codes, and it's usually under the dashboard on the driver's side, near the steering column or above the pedals. Some cars hide it behind a small flap or in the centre console.",
+        "A whole category of GPS trackers is built to plug straight into that socket. They are sold for fleet management, insurance and anti-theft, and they're easy to buy. Industry guides describe a typical OBD tracker as roughly 5 cm by 5 cm by 2.5 cm and weighing 40 to 70 grams: a small plastic block with the same trapezoid plug a diagnostic tool uses. Some have a second socket on the back so a garage can still plug in, which makes them easy to overlook.",
+        "Because they draw power from the car, they never need charging, and they don't have to be hidden anywhere awkward. Fitting one takes seconds. The trade-off for whoever fits it is that the OBD port is one of the first places a garage technician looks, and US motoring site CarScoops noted in 2024 that the port is the easiest place to find one. Some are hidden further up the dash on an extension cable instead, so the visible socket looks normal.",
+        "Not every OBD device is sinister. Insurance black boxes, fleet trackers and finance-company trackers on cars bought on credit are common and usually disclosed in paperwork. The question is whether you know what it is and who put it there.",
+        "Most OBD trackers report location over the mobile network, not Bluetooth, so the unknown-tracker alerts on iPhone and Android won't flag them, and a Bluetooth scan often won't either. This is a job for your eyes and a torch."
+      ],
+      "takeaways": [
+        "Find your OBD port: lie in the driver's footwell with a torch and look under the dashboard near the steering column. Your handbook shows its exact position.",
+        "Anything plugged into the port that you didn't fit, especially a small block with a light or a second socket on the back, deserves a closer look. Follow any cable from the port to see where it goes.",
+        "Check your paperwork first: finance agreements, insurance black-box policies and company-car policies often mention a fitted tracker.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, walks you through a guided vehicle check of the places trackers end up. It's honest about its limits, with no ads, no account and no weekly subscription trap. Its Bluetooth scan can't see a tracker that only uses mobile data, which is why the hands-on check matters.",
+        "If you find something you don't recognise, photograph it in place and don't unplug it yourself, as it may be evidence and some units send an alert when removed. Get somewhere safe and report it to the police on 101. If you're in danger, call 999."
+      ],
+      "sources": [
+        {
+          "name": "CarScoops: Is your car spying on you? Hidden GPS trackers are on the rise (July 2024)",
+          "url": "https://www.carscoops.com/2024/07/is-your-car-spying-on-you-hidden-gps-trackers-on-the-rise/"
+        },
+        {
+          "name": "Navixy: OBD tracker fundamentals",
+          "url": "https://navixy.com/docs/expert-center/vehicle-telematics-technology/can-and-obdii/obd-tracker-fundamentals"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1727893380169-4dda123e19f7?w=1600&h=1000&fit=crop&crop=focalpoint&fp-x=0.35&fp-y=0.35&fp-z=1.5",
+        "alt": "A hand plugging a diagnostic cable into a car's port under the steering column",
+        "credit": "Mehmet Talha Onuk on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-man-sitting-in-a-car-using-a-laptop-computer-sEu9cAn7QLA"
+      }
+    },
+    {
       "slug": "once-is-enough-tracker-on-car-stalking-law",
       "date": "2026-12-05",
       "title": "Tracker found under a car bumper sparks “Once Is Enough” stalking law campaign",
