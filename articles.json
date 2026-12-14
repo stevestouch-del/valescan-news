@@ -4028,6 +4028,44 @@
         "credit": "Luke Miller on Unsplash",
         "creditUrl": "https://unsplash.com/photos/dark-hatchback-car-parked-in-a-garage-Pw2NiCIkG_I"
       }
+    },
+    {
+      "slug": "gps-tracker-wheel-arch-missed-first-search-canberra-stalker-fined",
+      "date": "2026-12-14",
+      "title": "GPS tracker under a car's panel guard missed on first search: Canberra case",
+      "description": "A tracker hidden behind a car's front panel guard was missed when the car was first searched. Her ex admitted stalking. Here's how to check a car thoroughly.",
+      "kicker": "GPS trackers",
+      "h1": "The tracker that was missed the first time the car was searched",
+      "intro": "In Canberra, Australia, a woman's former partner hid a GPS tracker under the front-left panel guard of the car she drove. Her car was searched after she went to the police, but the device wasn't found. It only turned up when the car was searched again. He later admitted stalking her.",
+      "paragraphs": [
+        "The Canberra Times reported that the 44-year-old man pleaded guilty in the ACT Magistrates Court to stalking and to breaching a family violence order. The paper did not name him, to protect the woman's identity.",
+        "The court heard the car was a Holden he had bought in May 2021, which only she drove. The tracker held a mobile SIM registered in his name, and it sent him the car's coordinates with a map link. He saved its number in his phone as \"GPS Dog\". He used it 106 times over seven days, and 23 more times over four days after an interim family violence order was in place.",
+        "After she went to the police, officers searched her car but didn't find the device. It was found only when she had the car searched again after returning from a trip to Batemans Bay. Police seized it and removed the SIM. The magistrate fined him $1,500 for stalking and gave him a two-month prison sentence, suspended on a 12-month good behaviour order, for breaching the order.",
+        "Two lessons stand out. First, this was a GPS tracker running on mobile data, not a Bluetooth tag, so a phone would not have warned her about it. Second, the first search missed it. This one was tucked behind a panel guard near a wheel, so one quick glance under the car is not always enough. A slow, methodical check, repeated if your worries carry on, gives you a much better chance."
+      ],
+      "takeaways": [
+        "If someone always seems to know where your car is, check it slowly with a torch: inside each wheel arch and behind the liners and panel guards you can reach, under both bumpers, along the sills, behind the number plates, under the seats, in the boot and around the OBD port below the dashboard.",
+        "If a first check finds nothing but the signs carry on, check again, or ask a garage you trust to put the car on a ramp and look underneath.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional: honest about its limits, with no ads, no account and no weekly subscription trap. Its Bluetooth scan and Tracker Watch help you spot AirTags, SmartTags and Tiles that travel with you, and the magnetometer close-up check is an extra check on suspect spots. It can't detect GPS trackers that only use mobile data, like this one, or anything switched off, so the hands-on check matters.",
+        "If you find something, photograph it in place and don't remove it yourself. Get somewhere safe and report it to the police on 101. If you're in danger, call 999.",
+        "For advice and support in the UK, call the National Stalking Helpline on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "The Canberra Times: 'A form of coercive control': Man used tracker to stalk ex-partner",
+          "url": "https://www.canberratimes.com.au/story/7868687/a-form-of-coercive-control-man-used-tracker-to-stalk-ex-partner/"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1765707616964-464aa299da2b",
+        "alt": "Close-up of a vintage car's rear wing and wheel",
+        "credit": "Warren Griffiths on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/close-up-of-a-vintage-cars-rear-fender-and-wheel-HijHPcEgSqE"
+      }
     }
   ]
 }
