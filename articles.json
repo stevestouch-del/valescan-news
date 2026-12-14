@@ -4107,6 +4107,43 @@
         "credit": "Yanhao Fang on Unsplash",
         "creditUrl": "https://unsplash.com/photos/X4j0PQBkTFI"
       }
+    },
+    {
+      "slug": "hidden-camera-shared-bathroom-power-bank-under-sink-rented-room-jailed",
+      "date": "2026-12-14",
+      "title": "Hidden camera in a shared bathroom: the power bank that gave it away",
+      "description": "A tenant spotted a power bank taped under the bathroom sink and found a hidden camera. The man renting out the rooms was jailed. What it means if you rent a room or share a flat.",
+      "kicker": "Hidden cameras",
+      "h1": "The power bank taped under the bathroom sink",
+      "intro": "In April 2025 a 42-year-old man in Singapore was jailed for 18 weeks after secretly filming a woman who rented a room from him. The camera sat in the flat's shared bathroom for around five months, and it was finally found because of one small thing that looked out of place: a power bank hanging under the washbasin.",
+      "paragraphs": [
+        "According to Mothership, the man and his wife rented a flat and sublet rooms to four tenants. He bought a mini camera with a memory card, fixed it under a shelf in the shared bathroom and pointed it at the basin, toilet and shower. When the camera's battery started to run low, he taped a power bank under the washbasin to keep it going.",
+        "One evening the tenant noticed the power bank hanging beneath the sink. It led her straight to the camera. He was arrested a few days later, and police found six recordings on his memory card and phone, made over about five months. He faced three charges, including voyeurism and obstructing justice. He pleaded guilty to one, and the others were taken into account when he was sentenced.",
+        "This kind of camera is worth understanding because it doesn't need Wi-Fi. It records to a memory card, so it never appears on the home network and won't show up on any app that looks for cameras on Wi-Fi. What gave it away here was simply noticing something that didn't belong.",
+        "Most shared houses and rented rooms are exactly what they seem. But if you're a lodger, renting a spare room, or sharing a bathroom with people you don't know well, it's worth a few minutes of looking in the rooms where you'd expect the most privacy."
+      ],
+      "takeaways": [
+        "In a bathroom or bedroom you share or rent, look under shelves, sinks and cabinets, and at anything that faces the shower, toilet or bed. Shine your phone torch at small holes and look for the glint of a lens.",
+        "Treat odd bits of electronics as a question: a power bank, charger, cable or small box in a place nobody would normally leave one, especially if it's taped or stuck down.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, gives you an extra check: the magnetometer close-up check helps flag hidden electronics in places you can reach, such as under a shelf, and the Wi-Fi camera check (Android only) helps you spot cameras on the network. It's honest about its limits, with no ads, no account and no weekly subscription trap. A camera that only records to a memory card won't appear in a Wi-Fi check, and nothing switched off will show up on a scan.",
+        "If you find something, photograph it where it is, don't remove it or look through what it recorded, and leave the room. Report it to the police: in the UK call 101, or 999 if you're in danger."
+      ],
+      "sources": [
+        {
+          "name": "Mothership: man jailed for filming tenant with camera hidden in shared bathroom (April 2025)",
+          "url": "https://mothership.sg/2025/04/hidden-camera-power-bank-loose-female-tenant/"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1635286771551-9d7241ce7811",
+        "alt": "A bathroom sink with a mirror above it",
+        "credit": "Zane Persaud on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-bathroom-sink-with-a-mirror-above-it-CCSfXSTAXXQ"
+      }
     }
   ]
 }
