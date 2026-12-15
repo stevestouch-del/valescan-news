@@ -1,0 +1,50 @@
+{
+ "photo": "local: drawn bokeh background (no stock photo)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Christmas gift check",
+   "headline": "A present with no name on it? Check it before it comes inside."
+  },
+  {
+   "type": "text",
+   "label": "Why it matters",
+   "body": "An unexpected parcel, or a gift \"left for you\" by someone you've cut contact with, is an easy way to get a tracker into your home, your bag or your car.\n\nIn Brighton, a woman's coat beeped on a night out. An AirTag was hidden in the lining.",
+   "note": "Real cases: valescan.app/news"
+  },
+  {
+   "type": "steps",
+   "label": "Your 2-minute check",
+   "steps": [
+    "Keep it out of your car and bag until you've checked it.",
+    "Feel seams, bases and linings for a hard, coin-sized lump.",
+    "Run a Bluetooth scan with it right next to your phone."
+   ],
+   "note": "Found one? Don't remove it. Photograph it where it is. Get somewhere safe and call the police. National Stalking Helpline: 0808 802 0300."
+  },
+  {
+   "type": "screen",
+   "label": "Then scan it",
+   "body": "A tag that appears when the gift is close, and fades when you walk away, is worth a closer look.",
+   "screen": "/mnt/project-files/app-screens/11-bluetooth-scan.jpg",
+   "crop": [
+    0,
+    520,
+    512,
+    1536
+   ],
+   "ring": [
+    0.04,
+    0.661,
+    0.92,
+    0.1
+   ]
+  },
+  {
+   "type": "close",
+   "line": "Christmas offer: your first month free with code XMAS (until 24 Dec).",
+   "link": "valescan.app/r/xmas",
+   "small": "Built by a counter-surveillance professional. No ads, no account. iPhone and Android. Guided checks have limits."
+  }
+ ]
+}
