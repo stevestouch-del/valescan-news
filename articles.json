@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "slug": "hidden-camera-pen-college-shower-room-cambridge-cleaner-sentenced",
+      "date": "2026-12-15",
+      "title": "Hidden camera pen in a Cambridge college shower room: what gave it away",
+      "description": "A student-accommodation bathroom user noticed a pen that looked too thick. Inside was a hidden camera. The college cleaner who put it there has been sentenced.",
+      "kicker": "Hidden cameras",
+      "h1": "The pen that looked too thick",
+      "intro": "A cleaner at Queens' College, Cambridge, has been sentenced after hiding a camera disguised as a pen in a communal shower room. It was found because someone using the bathroom noticed one small thing: the pen looked unusually thick.",
+      "paragraphs": [
+        "According to the Cambridge Independent, on 23 February a man using a communal bathroom in one of the college's accommodation buildings spotted the pen, saw that it looked wrong, and found it held a hidden camera and a memory card. He reported it to the police.",
+        "The next day the cleaner, a 70-year-old man from Littleport, admitted putting the pen in the shower room to film people secretly, and told police he had used it on several earlier occasions. He said he had bought the disguised camera from Temu. Officers found images he had taken with it of several victims.",
+        "He pleaded guilty to five counts of voyeurism by recording and four counts of voyeurism by installing equipment. At Cambridge Magistrates' Court on 8 December he was given 18 weeks in prison, suspended for 18 months, and a five-year Sexual Harm Prevention Order. Detective Constable Chloe Beamiss called it \"a calculated invasion of privacy\" and thanked the person who spotted and reported the camera.",
+        "Pen cameras like this are cheap, sold openly online and record to a memory card. They don't join Wi-Fi, so they won't appear on a network scan. What caught this one was a person who noticed an everyday object that didn't look quite right, and acted on it."
+      ],
+      "takeaways": [
+        "In shared bathrooms, changing rooms and halls of residence, look at anything facing the shower, toilet or changing area: pens, hooks, chargers, air fresheners and smoke alarms. An object that is oddly thick, sits in a strange place or has a tiny hole facing you deserves a closer look.",
+        "Turn the lights down and shine your phone torch across objects and small holes. A camera lens often throws back a small glint.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, gives you a guided room check and a magnetometer close-up check that can help flag hidden electronics in objects you can reach. It's honest about its limits, with no ads, no account and no weekly subscription trap. A camera that only records to a memory card won't appear in a Wi-Fi check (Android only), and nothing switched off will show up on a scan, so the look-and-touch check matters.",
+        "If you find something, don't remove it or look through what it recorded. Photograph it where it is, leave the room, tell the site staff and report it to the police: in the UK call 101, or 999 if you're in danger."
+      ],
+      "sources": [
+        {
+          "name": "Cambridge Independent: Cleaner sentenced after hiding secret Temu camera in University of Cambridge college shower room",
+          "url": "https://cambridgeindependent.co.uk/news/cleaner-sentenced-after-hiding-secret-temu-camera-in-univers-9495408"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1571781418606-70265b9cce90",
+        "alt": "A clear glass shower stall in a bathroom",
+        "credit": "Curology on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/clear-shower-stall-ycEKahEaO5U"
+      }
+    },
+    {
       "slug": "second-hand-christmas-gifts-vinted-ebay-check-for-tracker",
       "date": "2026-12-15",
       "title": "Bought Christmas gifts second-hand? How to check them for a forgotten tracker",
