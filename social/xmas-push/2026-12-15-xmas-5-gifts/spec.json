@@ -1,0 +1,56 @@
+{
+ "photo": "local: drawn bokeh background (no stock photo)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Christmas gift check",
+   "headline": "5 Christmas gifts a tracker fits inside"
+  },
+  {
+   "type": "steps",
+   "label": "Where a coin-sized tag hides",
+   "steps": [
+    "Soft toys: inside the stuffing.",
+    "Handbags and wallets: behind the lining.",
+    "Coats: in a seam or an inside pocket.",
+    "Phone cases and keyrings.",
+    "Car gifts: air fresheners, seat covers."
+   ],
+   "note": "Most gifts are just gifts. A two-minute check is for the ones you're not sure about."
+  },
+  {
+   "type": "screen",
+   "label": "Then scan it",
+   "body": "Bring the gift right next to your phone. A new unknown tag shows up in the list.",
+   "screen": "/mnt/project-files/app-screens/11-bluetooth-scan.jpg",
+   "crop": [
+    0,
+    520,
+    512,
+    1536
+   ],
+   "ring": [
+    0.04,
+    0.661,
+    0.92,
+    0.1
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "Your 2-minute gift check",
+   "steps": [
+    "Squeeze and feel for a hard, coin-sized lump.",
+    "Look for re-stitched seams and loose linings.",
+    "Run a Bluetooth scan with the gift close by."
+   ],
+   "note": "Found one? Don't remove it. Photograph it where it is. Get somewhere safe and call the police."
+  },
+  {
+   "type": "close",
+   "line": "Christmas offer: your first month free with code XMAS (until 24 Dec).",
+   "link": "valescan.app/r/xmas",
+   "small": "Built by a counter-surveillance professional. No ads, no account. iPhone and Android. Guided checks have limits."
+  }
+ ]
+}

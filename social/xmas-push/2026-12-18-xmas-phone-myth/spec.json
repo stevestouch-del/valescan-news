@@ -1,0 +1,42 @@
+{
+ "photo": "local: drawn bokeh background (no stock photo)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Myth buster",
+   "headline": "\"My phone would warn me about a tracker.\" Not always."
+  },
+  {
+   "type": "text",
+   "label": "What your phone can miss",
+   "body": "iPhone and Android both have unknown tracker alerts. They help.\n\nBut alerts can take hours. They may not fire if the owner lives with you.\n\nAnd GPS trackers with a SIM card don't use Bluetooth at all, so no phone will ever warn you about them."
+  },
+  {
+   "type": "steps",
+   "label": "Do this instead",
+   "steps": [
+    "Make sure alerts are on. Android: Settings, Safety & emergency, Unknown tracker alerts.",
+    "Scan for Bluetooth tags yourself. Don't wait for an alert.",
+    "For the car, a physical check is the only way to find a SIM tracker."
+   ]
+  },
+  {
+   "type": "screen",
+   "label": "The physical check",
+   "body": "ValeScan walks you round the car, spot by spot, then a magnetic check helps you look closer.",
+   "screen": "/mnt/project-files/app-screens/12-check-my-vehicle.jpg",
+   "crop": [
+    512,
+    60,
+    1024,
+    1300
+   ]
+  },
+  {
+   "type": "close",
+   "line": "Christmas offer: your first month free with code XMAS (until 24 Dec).",
+   "link": "valescan.app/r/xmas",
+   "small": "Built by a counter-surveillance professional. No ads, no account. iPhone and Android. Guided checks have limits."
+  }
+ ]
+}

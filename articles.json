@@ -1,6 +1,90 @@
 {
   "articles": [
     {
+      "slug": "second-hand-christmas-gifts-vinted-ebay-check-for-tracker",
+      "date": "2026-12-15",
+      "title": "Bought Christmas gifts second-hand? How to check them for a forgotten tracker",
+      "description": "Pre-loved bags, coats, prams and toys from Vinted, eBay or Facebook Marketplace can arrive with an old Bluetooth tracker still inside. A 2-minute check before you wrap them.",
+      "kicker": "Bluetooth trackers",
+      "h1": "How to check second-hand Christmas gifts for a tracker",
+      "intro": "Buying presents second-hand is cheaper and greener, and most pre-loved items are exactly what they look like. But people put AirTags and other tags in bags, coats, luggage and pushchairs to stop them being lost or stolen, and they often forget to take them out before they sell. If a live tag is still inside, it keeps reporting its location, and once the gift is under your tree, that location is your home.",
+      "paragraphs": [
+        "Bluetooth trackers such as AirTags, Samsung SmartTags and Tiles are about the size of a large coin. They're popular in handbags, wallets, laptop bags, suitcases, prams and children's backpacks, which are also some of the most common things sold second-hand. A tag left inside by accident is usually harmless, but you can't tell from the outside whether the seller has forgotten it or whether someone still checks where it goes.",
+        "Your phone may warn you, but not always straight away. An iPhone on iOS 14.5 or later warns about an unknown AirTag travelling with you, and newer versions also cover compatible tags from other makers. Android has unknown tracker alerts built in: open Settings, then Safety & emergency, then Unknown tracker alerts, and tap Scan now. These alerts are designed to fire when a tag moves with you over time, so an item that has just arrived in the post may not trigger one yet.",
+        "That's why a quick manual check is worth it. Empty every pocket and card slot. Feel along linings, seams and padded straps for a hard, coin-shaped lump. Look under removable bases in bags and inside zipped compartments, hoods, pram baskets and the padding of car seats. Then bring the item right next to your phone and run a Bluetooth scan. ValeScan's Bluetooth scan lists nearby tags and devices, so you can see whether an unknown one appears when the item is close and fades when you walk away.",
+        "If you find a tag, hold an iPhone or an NFC-capable Android phone against an AirTag to see its serial number and part of the owner's contact details. In most cases, a polite message to the seller sorts it out. If anything about it worries you, for example if the item came from someone you know or the tag looks deliberately hidden, photograph it where it is and get advice before you disable it."
+      ],
+      "takeaways": [
+        "Empty every pocket, then feel along linings, seams, straps and padded bases for a coin-sized lump.",
+        "Bring the item right next to your phone and run a Bluetooth scan before you wrap it.",
+        "Make sure unknown tracker alerts are switched on: iPhone (Find My) and Android (Safety & emergency, Unknown tracker alerts).",
+        "Found one and worried? Photograph it where it is and get advice before you disable it. Police: 999 in an emergency, 101 otherwise. National Stalking Helpline: 0808 802 0300.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional: honest about its limits, with no ads, no account and no weekly subscription trap. Get it on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
+          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+        },
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1783432784323-8d53cb6e5c76",
+        "alt": "A green jacket hanging on a wooden coat rack in dim light",
+        "credit": "CS J0ke on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/wooden-coat-rack-with-a-green-jacket-in-dim-light-EQh8zMVQFhI"
+      }
+    },
+    {
+      "slug": "got-airtags-for-christmas-how-to-use-them-without-tracking-alerts",
+      "date": "2026-12-15",
+      "title": "Got AirTags or a tracker for Christmas? How to use them without setting off someone's alert",
+      "description": "Trackers are a popular Christmas present. How to use one on your keys, bags and luggage without it alerting your family, and where the legal line is in the UK.",
+      "kicker": "Bluetooth trackers",
+      "h1": "Got AirTags for Christmas? How to use them the right way",
+      "intro": "AirTags, SmartTags and Tiles are some of the most popular stocking fillers, and they're genuinely useful for keys, luggage and bags. But the same anti-stalking alerts that protect people can also fire when your own tag is innocently travelling with someone else, like your partner borrowing your car or your child carrying a bag you've tagged. Here's how to set one up so it helps you and doesn't worry anyone.",
+      "paragraphs": [
+        "Trackers are built to warn people when an unknown tag travels with them. If your tag is in a bag, car or coat that someone else uses, their phone may tell them an unknown tracker is moving with them. iPhones show alerts for AirTags and compatible Find My tags, and Android phones have unknown tracker alerts built in. That's the system working as intended, but it can cause a lot of worry over Christmas when families share cars and bags.",
+        "If you use an iPhone, Apple lets you share an AirTag's location with other people in Find My, which also stops them getting alerts about it. Tell anyone who regularly uses a tagged item that it's there. If a family member uses Android, a quick conversation is the simplest fix, so they know what the alert means if it appears.",
+        "Stick to your own things: keys, wallets, luggage, your own car and your own bags. Putting a tracker on someone else's car or in their belongings without their knowledge can be a criminal offence in the UK, including under stalking and harassment laws, and recent campaigns have pushed for tougher rules. If you want to keep track of a child, do it openly and with the right settings.",
+        "It works the other way too. If you get an unknown tracker alert yourself, it may be a family member's tag. Check with the people you're with first, play a sound on the tag if your phone lets you, and if nobody owns it, treat it seriously. ValeScan's Bluetooth scan shows nearby tags, and Active Hunt uses signal strength to help you find one that's been silenced."
+      ],
+      "takeaways": [
+        "Tag your own things only: keys, wallet, luggage, your own car and bags.",
+        "Tell anyone who uses a tagged item that it's there. On iPhone, share the AirTag in Find My so they don't get alerts.",
+        "Tracking another person without their knowledge can be a criminal offence in the UK.",
+        "Got an unknown tracker alert? Check whether it's a family member's tag first. If nobody owns it, find it, photograph it and get advice. National Stalking Helpline: 0808 802 0300.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional: honest about its limits, with no ads, no account and no weekly subscription trap. Get it on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). Until 24 December, code XMAS gives you your first month free on the monthly plan at valescan.app/r/xmas."
+      ],
+      "sources": [
+        {
+          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
+          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+        },
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1624204732809-9995dce9d77c",
+        "alt": "A hand holding a small round tracker tag",
+        "credit": "Mark Chan on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/person-holding-black-and-white-round-ornament-bMSE8HDpwlE"
+      }
+    },
+    {
       "slug": "obd-port-gps-tracker-what-it-looks-like-how-to-check",
       "date": "2026-12-14",
       "title": "OBD port GPS trackers: what they look like and how to check your car",

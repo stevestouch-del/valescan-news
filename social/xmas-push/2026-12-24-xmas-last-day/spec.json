@@ -1,0 +1,48 @@
+{
+ "photo": "local: drawn bokeh background (no stock photo)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Last day",
+   "headline": "Last day for a free month of ValeScan"
+  },
+  {
+   "type": "text",
+   "label": "Before the Christmas trips",
+   "body": "New gifts. Packed car parks. Hotels, Airbnbs and the in-laws' spare room.\n\nOne app to check your bags, your car and the room."
+  },
+  {
+   "type": "screen",
+   "label": "Then scan it",
+   "body": "Bluetooth scan for AirTags and other tags. Then a guided car check, a room check and Tracker Watch.",
+   "screen": "/mnt/project-files/app-screens/11-bluetooth-scan.jpg",
+   "crop": [
+    0,
+    520,
+    512,
+    1536
+   ],
+   "ring": [
+    0.04,
+    0.661,
+    0.92,
+    0.1
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "How to claim it today",
+   "steps": [
+    "Open valescan.app/r/xmas on your phone.",
+    "Get ValeScan with code XMAS applied.",
+    "Cancel any time if it's not for you."
+   ]
+  },
+  {
+   "type": "close",
+   "line": "Today is the last day: your first month free with code XMAS.",
+   "link": "valescan.app/r/xmas",
+   "small": "Built by a counter-surveillance professional. No ads, no account. iPhone and Android. Guided checks have limits."
+  }
+ ]
+}
