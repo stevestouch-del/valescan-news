@@ -1,0 +1,49 @@
+{
+ "photo": "local: drawn bokeh background (no stock photo)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Christmas gift check",
+   "headline": "Bought presents second-hand on Vinted, eBay or Marketplace?"
+  },
+  {
+   "type": "text",
+   "label": "Why it's worth a look",
+   "body": "Pre-loved bags, coats, prams and toys sometimes arrive with an old tracker still inside.\n\nUsually it's forgotten, not planted. But a live tag keeps reporting where it is. Once it's under your tree, that's your home.",
+   "note": "Real cases: valescan.app/news"
+  },
+  {
+   "type": "steps",
+   "label": "Check it before you wrap it",
+   "steps": [
+    "Empty every pocket and feel along the lining.",
+    "Check zipped sections, bases and removable panels.",
+    "Run a Bluetooth scan with the item next to your phone."
+   ]
+  },
+  {
+   "type": "screen",
+   "label": "Then scan it",
+   "body": "An unknown tag that shows up next to the item, and nowhere else, is worth a closer look.",
+   "screen": "/mnt/project-files/app-screens/11-bluetooth-scan.jpg",
+   "crop": [
+    0,
+    520,
+    512,
+    1536
+   ],
+   "ring": [
+    0.04,
+    0.661,
+    0.92,
+    0.1
+   ]
+  },
+  {
+   "type": "close",
+   "line": "Christmas offer: your first month free with code XMAS (until 24 Dec).",
+   "link": "valescan.app/r/xmas",
+   "small": "Built by a counter-surveillance professional. No ads, no account. iPhone and Android. Guided checks have limits."
+  }
+ ]
+}

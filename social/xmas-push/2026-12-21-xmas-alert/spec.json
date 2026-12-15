@@ -1,0 +1,49 @@
+{
+ "photo": "local: drawn bokeh background (no stock photo)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "Save this",
+   "headline": "Got a tracker alert over Christmas? Here's what to do."
+  },
+  {
+   "type": "text",
+   "label": "What the alert says",
+   "body": "iPhone: \"AirTag Found Moving With You\" or \"Unknown Accessory Detected\".\n\nAndroid: \"Unknown tracker traveling with you\".\n\nIt can be innocent, like a family member's keys in the car. It can also be someone following you."
+  },
+  {
+   "type": "steps",
+   "label": "Don't ignore it",
+   "steps": [
+    "Open the alert and play a sound if you can.",
+    "Screenshot the alert and the map before you do anything else.",
+    "Find it, but don't remove it if you feel unsafe. Get advice first."
+   ],
+   "note": "In danger? Call 999. Otherwise 101. National Stalking Helpline: 0808 802 0300."
+  },
+  {
+   "type": "screen",
+   "label": "Can't hear it? Hunt it",
+   "body": "Speaker removed? ValeScan's Active Hunt uses signal strength to walk you closer.",
+   "screen": "/mnt/project-files/app-screens/11-bluetooth-scan.jpg",
+   "crop": [
+    512,
+    0,
+    1024,
+    1100
+   ],
+   "ring": [
+    0.03,
+    0.3,
+    0.94,
+    0.3
+   ]
+  },
+  {
+   "type": "close",
+   "line": "Christmas offer: your first month free with code XMAS (until 24 Dec).",
+   "link": "valescan.app/r/xmas",
+   "small": "Built by a counter-surveillance professional. No ads, no account. iPhone and Android. Guided checks have limits."
+  }
+ ]
+}

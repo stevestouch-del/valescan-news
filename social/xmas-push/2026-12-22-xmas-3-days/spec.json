@@ -1,0 +1,47 @@
+{
+ "photo": "local: drawn bokeh background (no stock photo)",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "3 days left",
+   "headline": "One month of ValeScan free. Code XMAS ends 24 December."
+  },
+  {
+   "type": "steps",
+   "label": "What you get",
+   "steps": [
+    "Bluetooth scan for AirTags and other tags.",
+    "A guided car check and a magnetic check.",
+    "A room check for hidden cameras, plus a Wi-Fi check on Android.",
+    "Tracker Watch: flags a tag that keeps following you."
+   ]
+  },
+  {
+   "type": "screen",
+   "label": "Real app screens",
+   "body": "Built by a counter-surveillance professional. No ads, no account, no weekly subscription trap.",
+   "screen": "/mnt/project-files/app-screens/12-check-my-vehicle.jpg",
+   "crop": [
+    0,
+    60,
+    512,
+    1150
+   ]
+  },
+  {
+   "type": "steps",
+   "label": "How to claim it",
+   "steps": [
+    "Open valescan.app/r/xmas on your phone.",
+    "Get ValeScan with the offer applied.",
+    "Cancel any time if it's not for you."
+   ]
+  },
+  {
+   "type": "close",
+   "line": "Christmas offer: your first month free with code XMAS (until 24 Dec).",
+   "link": "valescan.app/r/xmas",
+   "small": "Built by a counter-surveillance professional. No ads, no account. iPhone and Android. Guided checks have limits."
+  }
+ ]
+}
