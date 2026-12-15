@@ -1033,6 +1033,83 @@
    "title": "Hidden cameras in hotels abroad: where to look on holiday",
    "desc": "Police in South Korea found 1mm-lens cameras in TV boxes and sockets in 30 hotels. Where to look on holiday, and a phone check that travels with you.",
    "link": "https://valescan.app/news/hidden-cameras-hotels-abroad-travel-check/"
+  },
+  {
+   "id": "c34",
+   "type": "case",
+   "slug": "hidden-camera-pen-college-shower-room-cambridge-cleaner-sentenced",
+   "photo": "https://images.unsplash.com/photo-1571781418606-70265b9cce90",
+   "kicker": "Real case · Cambridge",
+   "headline": "A pen in the shower room looked too thick. It was a hidden camera",
+   "sub": "What to check in shared bathrooms.",
+   "board": "Hidden Camera Detection Tips",
+   "title": "The pen in a student shower room that hid a camera",
+   "desc": "A student noticed a pen in a shared shower room looked too thick. Inside was a hidden camera, and the cleaner who planted it was sentenced. What to check in shared bathrooms.",
+   "link": "https://valescan.app/news/hidden-camera-pen-college-shower-room-cambridge-cleaner-sentenced/"
+  },
+  {
+   "id": "c35",
+   "type": "case",
+   "slug": "tracker-on-exhaust-pipe-found-by-mechanic-cork-harassment-jailed",
+   "photo": "https://images.unsplash.com/photo-1777173649680-45b71ee019d5",
+   "kicker": "Real case · Cork",
+   "headline": "Her ex kept turning up. A mechanic found a tracker on her exhaust",
+   "sub": "Trust the pattern, and get the car checked.",
+   "board": "Car Security & Anti-Theft",
+   "title": "A tracker on the exhaust pipe explained why her ex kept turning up",
+   "desc": "A woman kept bumping into her ex. A mechanic checked her car and found a tracker on the exhaust, and he was jailed. What to do if someone keeps turning up.",
+   "link": "https://valescan.app/news/tracker-on-exhaust-pipe-found-by-mechanic-cork-harassment-jailed/"
+  },
+  {
+   "id": "c36",
+   "type": "case",
+   "slug": "hidden-camera-carbon-monoxide-alarm-tenant-room-brighton-landlord",
+   "photo": "https://images.unsplash.com/photo-1516044734145-07ca8eef8731",
+   "kicker": "Real case · Brighton",
+   "headline": "She pressed the test button on her new alarm. Nothing happened",
+   "sub": "It was a hidden camera. Test every alarm.",
+   "board": "Hidden Camera Detection Tips",
+   "title": "The carbon monoxide alarm that didn't beep was a hidden camera",
+   "desc": "A Brighton tenant pressed the test button on her new carbon monoxide alarm and nothing happened. A wire led to a camera, and her landlord admitted voyeurism. Test every alarm when you move in.",
+   "link": "https://valescan.app/news/hidden-camera-carbon-monoxide-alarm-tenant-room-brighton-landlord/"
+  },
+  {
+   "id": "l33",
+   "type": "list",
+   "slug": "got-airtags-for-christmas-how-to-use-them-without-tracking-alerts",
+   "photo": "https://images.unsplash.com/photo-1624204732809-9995dce9d77c",
+   "kicker": "New AirTags?",
+   "headline": "Got AirTags for Christmas? Use them the right way",
+   "items": [
+    "Tag your own things: keys, wallet, luggage, bags",
+    "Tell anyone who uses a tagged item that it's there",
+    "On iPhone, share the AirTag in Find My",
+    "Never track another person without them knowing",
+    "Unknown alert? Check it's not a family tag first"
+   ],
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "Got AirTags for Christmas? How to use them the right way",
+   "desc": "How to use a new AirTag on your keys, bags and luggage without worrying your family, and where the legal line is in the UK.",
+   "link": "https://valescan.app/news/got-airtags-for-christmas-how-to-use-them-without-tracking-alerts/"
+  },
+  {
+   "id": "l34",
+   "type": "list",
+   "slug": "airport-parking-christmas-check-car-for-tracker",
+   "photo": "https://images.unsplash.com/photo-1760163288073-74799d2275c4",
+   "kicker": "Airport parking",
+   "headline": "Back from your trip? A 5-minute car check",
+   "items": [
+    "Walk round the car with a Bluetooth scan open",
+    "Check wheel arches, bumpers and the number plate",
+    "Look in the boot",
+    "Check the OBD port under the dashboard",
+    "Found something? Leave it, photograph it, call police"
+   ],
+   "board": "Car Security & Anti-Theft",
+   "title": "Airport parking: a five-minute tracker check when you get your car back",
+   "desc": "Your car sat for days somewhere you don't control. A five-minute tracker check when you collect it, before you drive home.",
+   "link": "https://valescan.app/news/airport-parking-christmas-check-car-for-tracker/"
   }
  ]
 }
