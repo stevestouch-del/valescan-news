@@ -4340,6 +4340,43 @@
         "credit": "Misha Feshchak on Unsplash",
         "creditUrl": "https://unsplash.com/photos/syCXK9WndqQ"
       }
+    },
+    {
+      "slug": "landlord-cctv-cameras-inside-shared-rental-christchurch-tribunal-privacy",
+      "date": "2026-12-15",
+      "title": "Landlord's cameras inside a shared rental ruled an invasion of privacy",
+      "description": "A landlord in Christchurch, New Zealand, watched a shared kitchen and lounge on CCTV. A tribunal called it a gross invasion of privacy. How to check the rooms you rent.",
+      "kicker": "Hidden cameras",
+      "h1": "The camera over the shared kitchen",
+      "intro": "In a decision reported in November 2026, a tribunal in New Zealand ordered a landlord who ran an unconsented boarding house in Christchurch to pay more than NZ$9,400 for one tenant, after finding that a CCTV camera inside the house was a \"gross invasion of privacy\". The landlord argued that because the cameras were written into the tenancy agreement, there could be no harassment. The tribunal rejected that.",
+      "paragraphs": [
+        "According to 1News, six tenants lived in the house. One camera watched the shared kitchen and lounge, and another faced the car park and the exit outside. The tenant who gave evidence knew the cameras were there, but said they made him feel uncomfortable, especially when his girlfriend stayed over. He didn't know whether they recorded sound.",
+        "The tribunal said putting a CCTV camera inside a rented home was a serious breach of a tenant's right to quiet enjoyment, and that mentioning the cameras in the tenancy agreement made no difference. The money ordered covered compensation, a refund of rent and exemplary damages, and the landlord was given a four-year restraining order because the tribunal could not be confident the breaches would stop.",
+        "The case came to light after Christchurch City Council complained to New Zealand's housing ministry, MBIE, which investigated. The tenancy agreements also lacked required statements on insulation, healthy homes and insurance, and a 2025 visit found numerous fire risks. The tenant moved out once he learned the property wasn't lawful.",
+        "The lesson travels well beyond New Zealand. A camera you were told about can still be one you never really agreed to, and in a shared house you often don't know what's connected, where it points or whether it listens. It's reasonable to ask, and to check the rooms you use."
+      ],
+      "takeaways": [
+        "Read your tenancy agreement and house rules for any mention of cameras, and ask the landlord in writing where each camera is, what it points at, whether it records sound and who can watch the footage.",
+        "Check the rooms you use, especially your bedroom and the bathroom: look closely at smoke alarms, clocks, chargers, plugs and anything facing the bed or shower for a tiny lens or a light that shouldn't be there.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, gives you an extra check: on Android its Wi-Fi camera check helps you spot cameras on the network you're connected to, and the guided room check and magnetometer close-up check help with the spots you can reach. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't find a camera that only records to a memory card, a wired device, or anything switched off, so a careful look still matters.",
+        "If you find a camera in a private space, photograph it where it is and don't remove it. Go somewhere you feel safe and report it to the police (101 in the UK, or 999 if you're in danger). For problems with your tenancy, Citizens Advice or Shelter can help."
+      ],
+      "sources": [
+        {
+          "name": "1News: 'Gross invasion of privacy': CCTV monitored tenants at illegal boarding house (November 2026)",
+          "url": "https://www.1news.co.nz/2026/11/11/gross-invasion-of-privacy-cctv-monitored-tenants-at-illegal-boarding-house/"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1687942691222-0876157ac76f",
+        "alt": "An open-plan living room with sofas leading into a kitchen",
+        "credit": "ASR Design Studio on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-kitchen-B22qL4LX4_8"
+      }
     }
   ]
 }
