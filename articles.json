@@ -4302,6 +4302,44 @@
         "credit": "Shaturniano's Photography on Unsplash",
         "creditUrl": "https://unsplash.com/photos/close-up-of-a-cars-dual-exhaust-pipes-OzPjpZjtqxE"
       }
+    },
+    {
+      "slug": "hidden-camera-carbon-monoxide-alarm-tenant-room-brighton-landlord",
+      "date": "2026-12-15",
+      "title": "Hidden camera in a fake carbon monoxide alarm: Brighton landlord case",
+      "description": "A Brighton tenant pressed the test button on her new carbon monoxide alarm and nothing happened. A wire led to a network camera. Her landlord admitted voyeurism.",
+      "kicker": "Hidden cameras",
+      "h1": "The alarm that didn't beep",
+      "intro": "A Brighton landlord admitted secretly filming his tenant with a camera disguised as a carbon monoxide alarm in her room. She caught it with a simple check most of us never think to do: she pressed the test button, and nothing happened.",
+      "paragraphs": [
+        "According to Brighton and Hove News, Lucas Pauling, then 33, of St Helen's Road, Brighton, put the device in his female tenant's room in August 2018. The court heard he had messaged her to say he had fitted a carbon monoxide detector in her room.",
+        "In December that year she grew suspicious when she pressed the alarm's test button and it gave no sound and no light. She followed a wire from it to a router with a network camera attached, and found private images and videos of herself. She called the police straight away.",
+        "At Brighton Magistrates' Court in November 2021, Pauling pleaded guilty to installing the camera and to voyeurism. He told police he had done it out of curiosity. He was bailed, with sentencing adjourned to the following year.",
+        "Two things stand out. A real carbon monoxide or smoke alarm should beep or flash when you test it, so a silent one in a rented room is worth a closer look. And this camera was connected to a network, which is the kind of device a Wi-Fi check can sometimes help bring to light."
+      ],
+      "takeaways": [
+        "When you move into a rented room, press the test button on every smoke and carbon monoxide alarm. A real one beeps or flashes. If it stays silent, or has a wire running from it to a router or socket, look more closely.",
+        "Look at anything that faces the bed, shower or changing area: alarms, clocks, chargers and plug adaptors. Turn the lights down and shine your phone torch across small holes, as a camera lens often throws back a glint.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, can help you spot camera-like devices on the Wi-Fi you're connected to (Android only) and walks you through a guided room check, with a magnetometer close-up check for objects you can reach. It's honest about its limits, with no ads, no account and no weekly subscription trap: it can't see cameras on a network you're not on, ones that only record to a memory card, wired devices or anything switched off.",
+        "If you find something, don't remove it or go through what it recorded. Photograph it where it is, leave the room and report it to the police: in the UK call 101, or 999 if you're in danger."
+      ],
+      "sources": [
+        {
+          "name": "Brighton and Hove News: Landlord admits installing secret camera to film tenant",
+          "url": "https://www.brightonandhovenews.org/2021/11/05/landlord-admits-installing-secret-camera-to-film-tenant"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "check-hotel-room-for-hidden-cameras",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1516044734145-07ca8eef8731",
+        "alt": "A white and black home Wi-Fi router with four green lights",
+        "credit": "Misha Feshchak on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/syCXK9WndqQ"
+      }
     }
   ]
 }
