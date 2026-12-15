@@ -1,0 +1,34 @@
+{
+  "article": "https://valescan.app/news/airport-parking-christmas-check-car-for-tracker/",
+  "photo": "https://images.unsplash.com/photo-1760163288073-74799d2275c4",
+  "photoCredit": "Aditya Sethia on Unsplash",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "Back from the holidays?",
+      "headline": "Your car sat at the airport all week."
+    },
+    {
+      "type": "text",
+      "label": "Why check",
+      "body": "A car left for days somewhere you don't control is a car someone could tag.\n\nThe RAC has reported gangs hiding small tags in wheel arches, behind fuel caps and in boots.\n\nDriven straight home, it could lead them to your driveway.",
+      "note": "Source: RAC"
+    },
+    {
+      "type": "steps",
+      "label": "Before you drive home",
+      "steps": [
+        "Walk round with ValeScan's Bluetooth scan. Watch for a tag that gets stronger.",
+        "Wheel arches, bumpers, number plate, boot and the OBD port.",
+        "Let Tracker Watch run on the drive home."
+      ],
+      "note": "Found one? Don't remove it. Photograph it, get somewhere safe and call 101 (999 in danger)."
+    },
+    {
+      "type": "close",
+      "line": "The five-minute airport parking check:",
+      "link": "valescan.app/news",
+      "small": "Free to download on Android and iPhone. 7-day free trial, or a £2.99 week pass for one trip. No ads, no account."
+    }
+  ]
+}

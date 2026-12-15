@@ -1,0 +1,33 @@
+{
+  "article": "https://valescan.app/news/hire-car-rental-car-tracker-check/",
+  "photo": "https://images.unsplash.com/photo-1653565217811-85b41bcd1edb",
+  "photoCredit": "Ivan Kazlouskij on Unsplash",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "Hire car this January?",
+      "headline": "Check it before you drive off."
+    },
+    {
+      "type": "text",
+      "label": "What's normal",
+      "body": "Rental firms often use built-in telematics. That's in the small print.\n\nWhat isn't normal: a coin-sized tag in a wheel arch, a magnetic box under the bumper, or anything taped under the dashboard."
+    },
+    {
+      "type": "steps",
+      "label": "Your 2-minute check",
+      "steps": [
+        "Wheel arches, bumpers, number plates and the OBD port under the dashboard.",
+        "Walk round with ValeScan's Bluetooth scan and the magnetic search.",
+        "Hand it back: delete your paired phone and saved destinations."
+      ],
+      "note": "Found one? Don't remove it. Photograph it and tell the rental desk and the police."
+    },
+    {
+      "type": "close",
+      "line": "The full hire car check:",
+      "link": "valescan.app/news",
+      "small": "Free to download on Android and iPhone. 7-day free trial, or a £2.99 week pass for one trip. No ads, no account."
+    }
+  ]
+}

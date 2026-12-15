@@ -1,0 +1,36 @@
+{
+  "article": "https://valescan.app/news/solo-female-travel-safety-checklist-hidden-cameras-trackers/",
+  "photo": "https://images.unsplash.com/photo-1784295070532-13b4ec3fcda0",
+  "photoCredit": "Bora on Unsplash",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "Solo trip in 2027?",
+      "headline": "The checklist worth saving."
+    },
+    {
+      "type": "steps",
+      "label": "Before you go",
+      "steps": [
+        "Switch on unknown tracker alerts on your phone.",
+        "Check who can see your location. Share it on purpose with one trusted person.",
+        "Note the local emergency number for where you're going."
+      ]
+    },
+    {
+      "type": "steps",
+      "label": "While you're there",
+      "steps": [
+        "Arrival: the 2-minute room check. Torch on, lights off, what faces the bed?",
+        "Nights out: bags zipped. Run Tracker Watch on the way back.",
+        "Driving: walk round the car with a Bluetooth scan if it's been parked for days."
+      ]
+    },
+    {
+      "type": "close",
+      "line": "The full solo travel checklist:",
+      "link": "valescan.app/news",
+      "small": "Free to download on Android and iPhone. 7-day free trial, or a £2.99 week pass for one trip. No ads, no account."
+    }
+  ]
+}
