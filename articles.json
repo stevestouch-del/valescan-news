@@ -4144,6 +4144,43 @@
         "credit": "Zane Persaud on Unsplash",
         "creditUrl": "https://unsplash.com/photos/a-bathroom-sink-with-a-mirror-above-it-CCSfXSTAXXQ"
       }
+    },
+    {
+      "slug": "tracker-on-exhaust-pipe-found-by-mechanic-cork-harassment-jailed",
+      "date": "2026-12-15",
+      "title": "Tracker on a car exhaust: the mechanic's check that exposed a stalker",
+      "description": "A woman kept bumping into her ex. On police advice a mechanic checked her car and found a tracker on the exhaust. He was jailed in Cork. What to do if someone keeps turning up.",
+      "kicker": "Tracking devices",
+      "h1": "The tracker on the exhaust pipe",
+      "intro": "In February 2026 a 39-year-old man from Cork, Seán Fagan, was jailed after admitting six months of harassment of his ex-girlfriend. For months he seemed to turn up wherever she went. The explanation was found only when, on the advice of gardaí, she had a mechanic check her car: a tracking device was attached to the exhaust pipe.",
+      "paragraphs": [
+        "According to the Irish Examiner, the pair had split up in January 2020. From September 2021 the woman kept running into him. He parked outside a café window while she was inside with her mother, and two people saw him crouch down in his car and follow her and a friend on foot. Early on, she even found his bank card lying behind her parked car and reported it.",
+        "Each encounter could be explained away on its own, and he claimed they were coincidences. Gardaí advised her to have her car checked, and in March 2022 a mechanic found the tracker on the exhaust. When gardaí searched his home they found two more tracking devices and a tracker app on his phone holding her home location and some of her journeys.",
+        "At Cork Circuit Criminal Court he pleaded guilty to harassment. He was sentenced to four years with the last two suspended, and ordered to have no contact with her and to stay at least 500 metres from her home and workplace for 15 years. In her statement she said she had thought \"things like this only happen in movies.\"",
+        "The lesson is the pattern. Someone who keeps appearing where you are, with no good reason to know where that is, is a reason to check your car and your belongings, not to doubt yourself. Asking a mechanic to look underneath, as she did, is a sensible step."
+      ],
+      "takeaways": [
+        "Trust the pattern. If someone keeps turning up at places they shouldn't know you'd be, write down each time and place, and tell the police.",
+        "Check your car properly, or ask a garage to put it on a ramp: look under the rear and front bumpers, around the exhaust, inside the wheel arches, under the seats and in the boot. Trackers are often small black boxes held on by magnets or tape.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, gives you an extra check: the Bluetooth scan and Tracker Watch help you spot an AirTag, SmartTag or Tile that keeps travelling with you, and the magnetometer close-up check helps flag hidden electronics in spots you can reach. It's honest about its limits, with no ads, no account and no weekly subscription trap. A GPS tracker that only uses mobile data, or anything switched off, won't show up on a phone scan, so a physical check still matters.",
+        "If you find something, photograph it where it is and don't remove it. Drive somewhere safe and report it to the police (101 in the UK, or 999 if you're in danger). For advice, call the National Stalking Helpline on 0808 802 0300. If you're in danger, call 999."
+      ],
+      "sources": [
+        {
+          "name": "Irish Examiner: Cork man who put tracking device on ex-girlfriend's car jailed for harassment (February 2026)",
+          "url": "https://www.irishexaminer.com/news/courtandcrime/arid-41798933.html"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1777173649680-45b71ee019d5",
+        "alt": "Close-up of a car's dual exhaust pipes",
+        "credit": "Shaturniano's Photography on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/close-up-of-a-cars-dual-exhaust-pipes-OzPjpZjtqxE"
+      }
     }
   ]
 }
