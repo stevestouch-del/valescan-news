@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/tracker-found-under-car-shopping-centre-car-park-kent-christmas-check/",
+  "photo": "https://images.unsplash.com/photo-1758115011143-69c011ef9912",
+  "photoCredit": "Haberdoedas on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "Real case · Kent", "headline": "A shopping trip. Then something stuck under her car."},
+    {"type": "text", "label": "What happened", "body": "After shopping trips in north Kent, a driver spotted something odd under her Audi.\n\nShe thought a part had come loose. It wouldn't budge.\n\nIt was a tracker, held on by magnets.", "note": "Source: KentOnline"},
+    {"type": "text", "label": "How it was caught", "body": "She trusted the feeling that something wasn't right.\n\nA garage pulled it off. Opened up, it was flashing and beeping: a battery-powered Bluetooth tracker.\n\nPolice made inquiries. Nobody was arrested."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["After a busy car park, torch under the bumpers and behind the tow bar.", "Check near the fuel cap and inside the wheel arches.", "Run a ValeScan Bluetooth scan for tags travelling with you."], "note": "Found one? Photograph it where it is, don't remove it, and call 101 (999 in danger)."},
+    {"type": "close", "line": "The full story and a step-by-step check:", "link": "valescan.app/news", "small": "ValeScan helps you check rooms, rentals and cars. Android and iPhone, 3-day free trial."}
+  ]
+}
