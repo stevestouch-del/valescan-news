@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "slug": "airtags-on-27-cars-former-police-officer-jailed-frankston-stalking",
+      "date": "2026-12-16",
+      "title": "AirTags on 27 people's cars: former police officer jailed for stalking in Melbourne",
+      "description": "A former Victorian police officer hid Apple AirTags on 27 people's vehicles and logged their movements in diaries. Phone alerts helped expose him. He has now been jailed.",
+      "kicker": "Bluetooth trackers",
+      "h1": "27 cars, 27 AirTags, one stalker",
+      "intro": "A former Victorian police officer who hid Apple AirTags on the vehicles of 27 different people has been jailed. Some of the people he followed only found out because their own phones warned them that an AirTag was travelling with them.",
+      "paragraphs": [
+        "According to ABC News, the 66-year-old pleaded guilty to 27 stalking offences, each involving a different victim. Between June and September this year he attached Apple AirTags to their vehicles. Some of the victims were alerted when their phones notified them that an unknown AirTag was tracking them, and police linked the devices to his Apple ID.",
+        "Police raided his home in the Frankston area, south-east of Melbourne, in September. They found audio recording devices, an unopened packet of AirTags and diaries logging the victims' movements under nicknames. He also faced weapons charges.",
+        "On 16 December a magistrate sentenced him to eight months in prison followed by a two-year community corrections order. She said the offending was planned and meticulously executed, that it had a serious and long-lasting impact on the victims, and that the 95 days he had already served were insufficient.",
+        "The case shows two things. A tag hidden on a car can follow someone for weeks. And the built-in unknown-tracker alerts on iPhone and Android work: they are what tipped off some of the people being followed. An alert is worth taking seriously, and worth following up with a proper look at the car."
+      ],
+      "takeaways": [
+        "If your phone says an unknown AirTag or tracker is moving with you, don't dismiss it. Play a sound from the alert and look for the tag, especially around your car.",
+        "Check the car where a tag can be pushed in quickly: under the bumpers, inside the wheel arches, behind the number plate, under the seats, in the boot lining and the glovebox.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, has a Bluetooth scan that helps you spot a tag nearby and walk towards the strongest signal, a guided vehicle check, and Tracker Watch to see whether one device keeps turning up with you. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't see GPS trackers that only use a SIM, or anything switched off.",
+        "If you find a tracker, photograph it where it is and leave it in place if you can. In the UK, report it to the police on 101, and call 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "ABC News: Former Victorian police officer who used Apple AirTags to stalk victims sentenced to jail",
+          "url": "https://www.abc.net.au/news/2026-12-16/former-police-officer-stalker-used-apple-airtags-sentence/107507640"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1792490681783-4a7ffb814ab7",
+        "alt": "A quiet city street at night with parked cars under streetlights",
+        "credit": "Heng Chiu on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/ZOVa2TbhhKA"
+      }
+    },
+    {
       "slug": "hidden-camera-pen-college-shower-room-cambridge-cleaner-sentenced",
       "date": "2026-12-15",
       "title": "Hidden camera pen in a Cambridge college shower room: what gave it away",
