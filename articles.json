@@ -4689,6 +4689,44 @@
         "credit": "Mayur Roxan on Unsplash",
         "creditUrl": "https://unsplash.com/photos/massage-table-and-sink-in-spa-JnsuyfJrxQw"
       }
+    },
+    {
+      "slug": "airtag-in-tissue-packet-glued-under-car-bumper-dundee-man-fined",
+      "date": "2026-12-16",
+      "title": "AirTag hidden in a tissue packet under a car bumper: Dundee man fined",
+      "description": "A Dundee man glued an AirTag, hidden in a tissue packet, under his estranged wife's rear bumper. Her iPhone warned her the same day. How to check your car.",
+      "kicker": "Bluetooth trackers",
+      "h1": "The AirTag hidden in a tissue packet under a bumper",
+      "intro": "A Dundee man who hid an Apple AirTag inside a plastic tissue packet and glued it under his estranged wife's car has been fined. She found it the same day, after her iPhone warned her that an AirTag was travelling with her.",
+      "paragraphs": [
+        "According to The Courier, Ameen Sattar, 43, from Dundee, pleaded guilty at Dundee Sheriff Court to behaving in a threatening or abusive manner by attaching and concealing a tracking device on his wife's vehicle on 19 March 2023. The couple had separated in January that year.",
+        "The court heard that the AirTag was tucked inside a green plastic tissue packet that had been stapled shut, then glued to the underside of the rear bumper, next to the exhaust. He had been seen with a glue gun.",
+        "After driving that day, his wife received an alert on her iPhone saying her location had been seen by the owner of an AirTag. Back on her driveway, she heard beeping coming from the rear bumper and found the packet. The tag's serial number was linked to a phone number ending in the same four digits as his.",
+        "His solicitor told the court he had been suspicious about where his wife was going and had made a foolish decision. In March 2025 the sheriff fined him £370.",
+        "What stands out is how quickly this was caught. The tag was disguised as litter and hidden in an awkward spot, but the phone alert and the tag's beep led her to it the same day."
+      ],
+      "takeaways": [
+        "If your phone says an unknown AirTag or tracker is moving with you, take it seriously. Use the alert to play a sound, then listen around the car, especially the bumpers and wheel arches.",
+        "Look for anything that doesn't belong: a packet, a pouch, tape or fresh glue under the bumpers, behind the number plate, inside the wheel arches, under the seats and in the boot lining. A tag can be wrapped in something that looks like litter.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, has a Bluetooth scan that helps you spot a tag nearby and follow the signal, a guided vehicle check, and Tracker Watch to see whether one device keeps turning up with you. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't see GPS trackers that only use a SIM, or anything switched off.",
+        "If you find a tracker, photograph it where it is and leave it in place if you can. Get somewhere safe, then report it to the police on 101. If you're in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "The Courier: Dundee optometrist glue-gunned Apple tracker to estranged wife's car",
+          "url": "https://thecourier.co.uk/fp/news/courts/5198283/dundee-optometrist-glue-gunned-apple-tracker-car"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1692309175422-b9d614f4764e",
+        "alt": "A close-up of a car's exhaust pipe below the rear bumper",
+        "credit": "Nick Thomas on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-close-up-of-a-cars-exhaust-pipe-BFtHJRUboVo"
+      }
     }
   ]
 }
