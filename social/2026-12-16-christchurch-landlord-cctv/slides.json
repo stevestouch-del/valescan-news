@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/landlord-cctv-cameras-inside-shared-rental-christchurch-tribunal-privacy/",
+  "photo": "https://images.unsplash.com/photo-1687942691222-0876157ac76f?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "ASR Design Studio on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "Real case · New Zealand", "headline": "The landlord's camera watched the shared kitchen"},
+    {"type": "text", "label": "What happened", "body": "A landlord ran a boarding house for six tenants in Christchurch.\n\nOne CCTV camera watched the shared kitchen and lounge.\n\nThe landlord argued it was in the tenancy agreement, so it was fine.", "note": "Source: 1News"},
+    {"type": "text", "label": "The ruling", "body": "A tribunal called it a gross invasion of privacy.\n\nMentioning the camera in the agreement made no difference.\n\nThe landlord was ordered to pay over NZ$9,400 and given a four-year restraining order."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["Ask your landlord in writing where every camera is and whether it records sound.", "Check smoke alarms, clocks and chargers facing your bed or shower for a tiny lens.", "Run a ValeScan room check. On Android, add the Wi-Fi camera check."], "note": "Found one in a private space? Photograph it, don't remove it, report it."},
+    {"type": "close", "line": "The full story and a rented-room check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}

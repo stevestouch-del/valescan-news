@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/magnetic-tracker-on-car-burgled-for-keys-northampton-gang-jailed/",
+  "photo": "https://images.unsplash.com/photo-1771775751198-17ecea4b17f5?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "Erik Mclean on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "Real case · Northampton", "headline": "They tracked the car home. Then broke in for the keys."},
+    {"type": "text", "label": "What happened", "body": "Two men stuck magnetic trackers on cars they wanted.\n\nThey followed them home, burgled the houses for the keys and drove the cars away.\n\n12 burglaries. A Golf, a BMW and two Audis among the cars taken.", "note": "Source: ITV News Anglia"},
+    {"type": "text", "label": "How it ended", "body": "Northamptonshire Police's burglary team tracked them down.\n\nThe pair admitted conspiracy to burgle and were jailed for 14 years between them.\n\nThe tracker came first. The break-in came later."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["Torch under the bumpers, inside the wheel arches and along the sills.", "Look for a small box stuck to metal that looks cleaner than the parts around it.", "Run ValeScan's vehicle check and magnetometer close-up check."], "note": "Found one? Photograph it, leave it in place, call 101 (999 in danger)."},
+    {"type": "close", "line": "The full story and a step-by-step car check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}

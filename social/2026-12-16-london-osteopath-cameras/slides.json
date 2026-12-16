@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/hidden-cameras-osteopath-clinic-treatment-room-london-jailed/",
+  "photo": "https://images.unsplash.com/photo-1787651343620-8d5303006ecb?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "Mayur Roxan on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "Real case · London", "headline": "His patients trusted him. He hid cameras in the clinic."},
+    {"type": "text", "label": "What happened", "body": "A London osteopath hid cameras in his own private clinic to film patients.\n\nProsecutors said he secretly recorded around 2,000 women over more than a decade.", "note": "Source: Crown Prosecution Service"},
+    {"type": "text", "label": "How it was caught", "body": "A member of the public reported a suspicious car outside student flats.\n\nPolice found a camera inside, then a hard drive and SD cards full of footage.\n\nHe admitted eight voyeurism charges and was jailed."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["Before you undress, look at anything facing the couch: clocks, chargers, smoke alarms, plants.", "Dim the lights and sweep your phone torch over small holes. Lenses glint.", "Run a ValeScan room check for hidden electronics."], "note": "Found one? Don't touch it. Photograph it, leave, call 101 (999 in danger)."},
+    {"type": "close", "line": "The full story and a treatment-room check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}
