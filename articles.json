@@ -4414,6 +4414,49 @@
         "credit": "ASR Design Studio on Unsplash",
         "creditUrl": "https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-kitchen-B22qL4LX4_8"
       }
+    },
+    {
+      "slug": "magnetic-tracker-on-car-burgled-for-keys-northampton-gang-jailed",
+      "date": "2026-12-16",
+      "title": "Magnetic trackers used to follow cars home: Northampton gang jailed",
+      "description": "Two men fitted magnetic trackers to cars, followed them home, burgled the houses for the keys and drove the cars away. How to check your car for a hidden tracker.",
+      "kicker": "GPS trackers",
+      "h1": "The gang that tracked cars home, then burgled for the keys",
+      "intro": "Two Northampton men have been jailed for a combined 14 years after using hidden magnetic trackers to find out where cars were kept, then breaking into the owners' homes to take the keys and drive the cars away.",
+      "paragraphs": [
+        "According to ITV News Anglia and Greatest Hits Radio, Warren Cook, 41, and Clint Walters, 38, both from Northampton, admitted conspiracy to commit burglary. At Northampton Crown Court in October 2024, Cook was jailed for six years and six months and Walters for seven years and six months.",
+        "The court heard that the pair attached a magnetic tracking device to a car they wanted, then texted the device to get its location. They drove to the address in a vehicle on cloned or stolen plates, burgled the house to find the keys, and stole the car.",
+        "The thefts happened between February and July 2019 in Northamptonshire and Norfolk. Cars taken included a Volkswagen Golf, a BMW 1 Series, an Audi RS3, a Peugeot 207 and an Audi S3. There were 12 burglaries in all, and designer clothing and jewellery were taken too.",
+        "Northamptonshire Police's burglary team identified the men after what it described as a complex investigation. A detective called the offences \"a one-way ticket to prison\".",
+        "The detail worth noticing is the order of events. The tracker came first, and the burglary came later. A hidden box on the car was the early warning sign, if anyone had known to look for it."
+      ],
+      "takeaways": [
+        "Every so often, and especially if your car is a model thieves like, take a few minutes with a torch to look under the bumpers, inside the wheel arches and along the underside. Magnetic trackers are usually small boxes stuck to metal, and often look cleaner than the parts around them.",
+        "Pay extra attention after the car has been parked somewhere public for a long time, or if someone has been seen near it for no clear reason.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional: honest about its limits, with no ads, no account and no weekly subscription trap. Its guided vehicle check walks you round the car, and its magnetometer close-up check helps you spot hidden electronics near the surface you're checking.",
+        "Be clear about what a phone can't do. A tracker that reports its location by text or mobile data, like the ones in this case, won't show up in a Bluetooth scan, so a careful look under the car still matters. A scan is an extra check, not a guarantee.",
+        "If you find something, don't remove it. Photograph it in place, move somewhere safe, and report it to the police on 101, or 999 if you feel in danger."
+      ],
+      "sources": [
+        {
+          "name": "ITV News Anglia: Thieves used magnetic trackers to follow cars on stealing spree",
+          "url": "https://itv.com/news/anglia/2024-10-25/thieves-used-magnetic-trackers-to-follow-cars-on-stealing-spree"
+        },
+        {
+          "name": "Greatest Hits Radio: Men who used trackers to steal cars jailed at Northampton Crown Court",
+          "url": "https://www.hellorayo.co.uk/greatest-hits/northamptonshire/news/men-who-used-trackers-to-steal-cars-jailed-at-northampton-crown-court"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "bug-sweep"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1771775751198-17ecea4b17f5",
+        "alt": "A car parked in front of a building beside trees lit up with lights at night",
+        "credit": "Erik Mclean on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/C3JJ0M0PfIk"
+      }
     }
   ]
 }
