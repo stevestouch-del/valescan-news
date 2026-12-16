@@ -1110,6 +1110,77 @@
    "title": "Airport parking: a five-minute tracker check when you get your car back",
    "desc": "Your car sat for days somewhere you don't control. A five-minute tracker check when you collect it, before you drive home.",
    "link": "https://valescan.app/news/airport-parking-christmas-check-car-for-tracker/"
+  },
+  {
+   "id": "c37",
+   "type": "case",
+   "slug": "airtags-on-27-cars-former-police-officer-jailed-frankston-stalking",
+   "kicker": "Real case · Australia",
+   "headline": "27 cars, 27 AirTags, one stalker. Phone alerts helped expose him",
+   "sub": "Don't dismiss an unknown tracker alert.",
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "27 cars, 27 hidden AirTags: how phone alerts exposed a stalker",
+   "desc": "A former police officer in Australia hid AirTags on 27 people's vehicles. Some only found out because their phones warned them. He has been jailed. How to check your car.",
+   "link": "https://valescan.app/news/airtags-on-27-cars-former-police-officer-jailed-frankston-stalking/",
+   "photo": "https://images.unsplash.com/photo-1792490681783-4a7ffb814ab7"
+  },
+  {
+   "id": "c38",
+   "type": "case",
+   "slug": "magnetic-tracker-on-car-burgled-for-keys-northampton-gang-jailed",
+   "kicker": "Real case · Northampton",
+   "headline": "They tracked cars home, then burgled the houses for the keys",
+   "sub": "How to check your car for a magnetic tracker.",
+   "board": "Car Security & Anti-Theft",
+   "title": "Gang used magnetic trackers to follow cars home and steal the keys",
+   "desc": "Two Northampton men fitted magnetic trackers to cars, followed them home, burgled the houses for the keys and drove off. Both were jailed. How to check your car.",
+   "link": "https://valescan.app/news/magnetic-tracker-on-car-burgled-for-keys-northampton-gang-jailed/",
+   "photo": "https://images.unsplash.com/photo-1771775751198-17ecea4b17f5"
+  },
+  {
+   "id": "c39",
+   "type": "case",
+   "slug": "hidden-cameras-osteopath-clinic-treatment-room-london-jailed",
+   "kicker": "Real case · London",
+   "headline": "An osteopath hid cameras in his clinic to film patients",
+   "sub": "What to check before you undress in a treatment room.",
+   "board": "Hidden Camera Detection Tips",
+   "title": "Hidden cameras in a treatment room: London osteopath jailed",
+   "desc": "A London osteopath hid cameras in his private clinic to film patients and was jailed. What to look for before you undress in a treatment, massage or beauty room.",
+   "link": "https://valescan.app/news/hidden-cameras-osteopath-clinic-treatment-room-london-jailed/",
+   "photo": "https://images.unsplash.com/photo-1787651343620-8d5303006ecb"
+  },
+  {
+   "id": "c40",
+   "type": "case",
+   "slug": "airtag-in-tissue-packet-glued-under-car-bumper-dundee-man-fined",
+   "kicker": "Real case · Dundee",
+   "headline": "An AirTag in a tissue packet, glued under her bumper",
+   "sub": "Her iPhone warned her the same day.",
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "AirTag hidden in a tissue packet under a car bumper",
+   "desc": "A Dundee man glued an AirTag hidden in a tissue packet under his estranged wife's bumper. Her iPhone warned her the same day, and he was fined. How to check your car.",
+   "link": "https://valescan.app/news/airtag-in-tissue-packet-glued-under-car-bumper-dundee-man-fined/",
+   "photo": "https://images.unsplash.com/photo-1692309175422-b9d614f4764e"
+  },
+  {
+   "id": "l35",
+   "type": "list",
+   "slug": "unknown-tracker-alert-innocent-reasons-how-to-tell",
+   "kicker": "Tracker alert?",
+   "headline": "Unknown tracker alert: harmless or not?",
+   "items": [
+    "Harmless: a family tag, a borrowed or hire car",
+    "Harmless: a long journey beside the same person",
+    "Worry if alerts keep coming back",
+    "Worry if someone knows where you've been",
+    "Play Sound to find it, then note the serial number"
+   ],
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "Unknown tracker alert: harmless or not? How to tell",
+   "desc": "Common harmless reasons for tracker alerts, and the signs that mean you should take it seriously.",
+   "link": "https://valescan.app/news/unknown-tracker-alert-innocent-reasons-how-to-tell/",
+   "photo": "https://images.unsplash.com/photo-1630993094890-f7d47e9dcf56"
   }
  ]
 }
