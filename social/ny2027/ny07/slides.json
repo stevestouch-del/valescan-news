@@ -1,0 +1,39 @@
+{
+  "article": "https://valescan.app/news/hidden-cameras-hotel-rooms-china-livestreamed-bbc-investigation/",
+  "photo": "https://images.unsplash.com/photo-1796282483973-11d6c3392a0c",
+  "photoCredit": "Yanhao Fang on Unsplash",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "BBC investigation · 2026",
+      "headline": "Hotel guests were streamed live. The camera was in the vent."
+    },
+    {
+      "type": "text",
+      "label": "What the BBC found",
+      "body": "Six sites and apps claimed access to more than 180 hotel-room cameras in China.\n\nOne was traced to a room in Zhengzhou: inside the wall vent, wired into the building, pointed at the bed.",
+      "note": "Source: BBC News, February 2026"
+    },
+    {
+      "type": "text",
+      "label": "The lesson for travellers",
+      "body": "In one case the BBC examined, a detector sold as a must-have for hotel guests gave no warning.\n\nNo single gadget or app catches everything. Your eyes and a torch matter."
+    },
+    {
+      "type": "steps",
+      "label": "Your 2-minute check",
+      "steps": [
+        "Look at everything facing the bed: vents, clocks, smoke alarms, TV boxes.",
+        "Lights off, torch on. Look for a small, sharp glint.",
+        "Run ValeScan's guided room check, including the Wi-Fi check on Android."
+      ],
+      "note": "Found one? Don't touch it. Photograph it, leave and report it."
+    },
+    {
+      "type": "close",
+      "line": "The full story and a step-by-step check:",
+      "link": "valescan.app/news",
+      "small": "Free to download on Android and iPhone. 7-day free trial, or a £2.99 week pass for one trip. No ads, no account."
+    }
+  ]
+}

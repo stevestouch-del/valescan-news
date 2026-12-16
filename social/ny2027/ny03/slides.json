@@ -1,0 +1,39 @@
+{
+  "article": "https://valescan.app/news/airbnb-camera-rules-what-hosts-can-and-cant-do/",
+  "photo": "https://images.unsplash.com/photo-1779216032276-250b67929698",
+  "photoCredit": "Rads Vacation on Unsplash",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "Booking an Airbnb?",
+      "headline": "Any indoor camera breaks the rules."
+    },
+    {
+      "type": "text",
+      "label": "The rules since April 2024",
+      "body": "Airbnb banned indoor security cameras in all listings worldwide, even if they're switched off or disclosed.\n\nOutdoor and doorbell cameras must be disclosed before you book, and must not look inside.",
+      "note": "Source: Airbnb Newsroom"
+    },
+    {
+      "type": "text",
+      "label": "Also not allowed",
+      "body": "Cameras over private outdoor spaces like an enclosed outdoor shower or sauna.\n\nNoise monitors are allowed only if disclosed, and they can't record sound.\n\nSmart speakers are allowed. You can ask to unplug them."
+    },
+    {
+      "type": "steps",
+      "label": "Your arrival check",
+      "steps": [
+        "Bedroom and bathroom first: clocks, chargers, smoke alarms, air fresheners.",
+        "Lights off, torch on. Look for a small lens glint.",
+        "Run ValeScan's guided room check, including the Wi-Fi check on Android."
+      ],
+      "note": "Found one? Don't touch it. Photograph it, leave, report it to Airbnb and the police."
+    },
+    {
+      "type": "close",
+      "line": "Airbnb's camera rules, explained:",
+      "link": "valescan.app/news",
+      "small": "Free to download on Android and iPhone. 7-day free trial, or a £2.99 week pass for one trip. No ads, no account."
+    }
+  ]
+}

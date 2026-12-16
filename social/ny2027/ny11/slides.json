@@ -1,0 +1,33 @@
+{
+  "article": "https://valescan.app/news/check-campervan-motorhome-van-for-trackers/",
+  "photo": "https://images.unsplash.com/photo-1789043550893-ac2142339a23",
+  "photoCredit": "Peyman Shojaei on Unsplash",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "Winter trip in the van?",
+      "headline": "More hiding places than any car."
+    },
+    {
+      "type": "text",
+      "label": "Why vans and motorhomes",
+      "body": "Valuable, often parked in the same places, and full of spots a coin-sized tag or a magnetic GPS box can disappear into.\n\nA UK stalking case involved an AirTag wound into a van's front grille."
+    },
+    {
+      "type": "steps",
+      "label": "Your check",
+      "steps": [
+        "Cab: seats, door bins, glovebox, OBD port.",
+        "Outside: bumpers, wheel arches, number plates, grille, chassis rails.",
+        "Habitation: lockers, under beds, gas locker, behind the leisure battery. Then ValeScan's guided vehicle check."
+      ],
+      "note": "Found one? Don't remove it. Photograph it and call 101 (999 in danger)."
+    },
+    {
+      "type": "close",
+      "line": "The full van and motorhome check:",
+      "link": "valescan.app/news",
+      "small": "Free to download on Android and iPhone. 7-day free trial, or a £2.99 week pass for one trip. No ads, no account."
+    }
+  ]
+}
