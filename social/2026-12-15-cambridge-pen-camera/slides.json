@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/hidden-camera-pen-college-shower-room-cambridge-cleaner-sentenced/",
+  "photo": "https://images.unsplash.com/photo-1571781418606-70265b9cce90?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "Curology on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "News · Cambridge", "headline": "The pen in the shower room was a camera"},
+    {"type": "text", "label": "What happened", "body": "A man using a communal college bathroom noticed a pen that looked unusually thick.\n\nInside: a hidden camera and a memory card.\n\nThe cleaner who put it there has now been sentenced.", "note": "Source: Cambridge Independent"},
+    {"type": "text", "label": "The red flag", "body": "It looked like an everyday pen, just a bit too thick.\n\nHe bought it on Temu. Cameras like this record to a memory card.\n\nNo Wi-Fi, so a network scan won't see them. A sharp eye did."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["Look at anything facing the shower, toilet or changing area: pens, hooks, chargers, air fresheners.", "Lights down, torch on. Sweep it across objects and small holes and look for a lens glint.", "Anything odd you can reach? Pick it up. Too heavy, too thick or a tiny hole is a question."], "note": "Found something? Don't touch the files. Photograph it, leave, call 101 (999 in danger)."},
+    {"type": "close", "line": "The full story and a step-by-step room check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}

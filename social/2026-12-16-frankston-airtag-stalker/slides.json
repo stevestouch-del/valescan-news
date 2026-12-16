@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/airtags-on-27-cars-former-police-officer-jailed-frankston-stalking/",
+  "photo": "https://images.unsplash.com/photo-1792490681783-4a7ffb814ab7?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "Heng Chiu on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "News · Melbourne", "headline": "An ex-cop hid AirTags on 27 people's cars"},
+    {"type": "text", "label": "What happened", "body": "A former Victorian police officer stuck AirTags on 27 people's vehicles from June to September.\n\nHe logged their movements in diaries.\n\nThis week he was jailed.", "note": "Source: ABC News"},
+    {"type": "text", "label": "How it was caught", "body": "Some victims got a phone alert: an unknown AirTag was travelling with them.\n\nPolice linked the tags to his Apple ID.\n\nA raid on his home found diaries and a packet of new AirTags."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["Got an unknown tracker alert? Don't swipe it away. Tap it and play a sound.", "Check the car: bumpers, wheel arches, number plate, under the seats, boot lining.", "Run a Bluetooth scan and walk towards the strongest signal."], "note": "Found one? Photograph it, leave it in place, call 101 (999 in danger). Stalking Helpline 0808 802 0300."},
+    {"type": "close", "line": "The full story and a step-by-step car check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}

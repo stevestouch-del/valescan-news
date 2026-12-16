@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/hidden-camera-carbon-monoxide-alarm-tenant-room-brighton-landlord/",
+  "photo": "https://images.unsplash.com/photo-1516044734145-07ca8eef8731?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "Misha Feshchak on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "Real case · Brighton", "headline": "Her carbon monoxide alarm didn't beep. It was a camera"},
+    {"type": "text", "label": "What happened", "body": "A landlord told his tenant he had fitted a carbon monoxide alarm in her room.\n\nIt was a camera. He later pleaded guilty to voyeurism.", "note": "Source: Brighton and Hove News"},
+    {"type": "text", "label": "How it was caught", "body": "She pressed the test button. No sound, no light.\n\nShe followed a wire from it to a router with a network camera attached.\n\nA real alarm beeps or flashes when you test it."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["Press the test button on every smoke and CO alarm in a rented room. Silent? Look closer.", "Check anything facing the bed or shower: alarms, clocks, chargers. Lights down, torch on, look for a lens glint.", "Follow any wire that runs from an alarm or clock to a router or socket."], "note": "Found something? Don't touch the files. Photograph it, leave, call 101 (999 in danger)."},
+    {"type": "close", "line": "The full story and a step-by-step room check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}
