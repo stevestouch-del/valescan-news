@@ -4727,6 +4727,48 @@
         "credit": "Nick Thomas on Unsplash",
         "creditUrl": "https://unsplash.com/photos/a-close-up-of-a-cars-exhaust-pipe-BFtHJRUboVo"
       }
+    },
+    {
+      "slug": "airtag-hidden-near-spare-tyre-in-car-boot-kansas-stalker-guilty",
+      "date": "2026-12-17",
+      "title": "AirTag hidden by the spare tyre in a car boot: Kansas stalker guilty",
+      "description": "A Kansas man hid an AirTag near the spare tyre of his ex's car and followed her home. Her iPhone alert led police to it. How to check your boot and what to do.",
+      "kicker": "Bluetooth trackers",
+      "h1": "The AirTag tucked beside the spare tyre",
+      "intro": "A man in Leavenworth, Kansas, was found guilty of stalking after hiding an Apple AirTag near the spare tyre of his ex-partner's car. She was alerted by her iPhone while he was following her home, and a police officer found the tag.",
+      "paragraphs": [
+        "According to a Leavenworth County Attorney press release, Aaron Lee Barber, 33, was found guilty of one count of stalking by a jury on 14 November 2023, after a one-day trial. Sentencing was set for the following month.",
+        "On 21 April 2023 his ex was driving home from work when she noticed him following her. He pulled up at a petrol station and asked if she wanted to hang out, and later she spotted his car parked on a slip road before he followed her again.",
+        "While she was driving, her iPhone showed a notification that an AirTag near her was being tracked. He turned off before she got home, and she called the police. A Leavenworth officer found the AirTag hidden near the car's spare tyre. FOX 4 Kansas City reported that police also had video of him going through her boot earlier that day.",
+        "After a search warrant, Apple's records showed the AirTag belonged to him. The county attorney said AirTags are meant to find lost items and are \"not designed to help people stalk people\".",
+        "The useful lesson is where it was hidden. Most people checking a car look under the bumpers and wheel arches, but a tag can just as easily sit inside the boot, under the floor panel or beside the spare wheel, out of sight but easy to reach."
+      ],
+      "takeaways": [
+        "If your phone warns that an unknown AirTag or tracker is moving with you, take it seriously. If you think you're being followed, don't lead them home: drive somewhere busy and well lit, or to a police station, and call 999.",
+        "When you check the car, include the inside. Lift the boot floor, look around the spare wheel or tyre kit, check side pockets in the boot, under the seats and seat pockets, as well as the bumpers and wheel arches.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, has a Bluetooth scan that helps you spot a tag nearby and follow the signal, a guided vehicle check, and Tracker Watch to see if one device keeps turning up with you. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't see GPS trackers that only use a SIM, wired devices, or anything switched off.",
+        "If you find a tracker, photograph it where it is and leave it in place if you can. Get somewhere safe, then report it to the police on 101. If you're in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "Leavenworth County Attorney: Barber trial press release",
+          "url": "https://files.leavenworthcounty.gov/Barber%20Trial.pdf"
+        },
+        {
+          "name": "FOX 4 Kansas City via Yahoo News: Leavenworth man found guilty of using Apple AirTag to stalk ex",
+          "url": "https://www.yahoo.com/news/leavenworth-man-found-guilty-using-204223729.html"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1797394808381-f183d7d2c0b1",
+        "alt": "The open boot of a car showing a dark carpeted cargo area",
+        "credit": "Andreas Andreas Conrad on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/open-car-trunk-with-cargo-space-VlLz3AFQAPQ"
+      }
     }
   ]
 }
