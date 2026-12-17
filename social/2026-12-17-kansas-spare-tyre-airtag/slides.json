@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/airtag-hidden-near-spare-tyre-in-car-boot-kansas-stalker-guilty/",
+  "photo": "https://images.unsplash.com/photo-1797394808381-f183d7d2c0b1?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "Andreas Andreas Conrad on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "Real case · Kansas", "headline": "The AirTag was hidden by the spare tyre"},
+    {"type": "text", "label": "What happened", "body": "A man followed his ex as she drove home from work.\n\nHe had hidden an AirTag in her car boot, next to the spare tyre.\n\nA jury found him guilty of stalking.", "note": "Source: Leavenworth County Attorney"},
+    {"type": "text", "label": "How it was caught", "body": "Her iPhone warned that an unknown AirTag was travelling with her.\n\nShe called the police, and an officer found the tag by the spare tyre.\n\nApple's records showed it was his."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["Got an unknown tracker alert? Don't swipe it away. Tap it and play a sound.", "Check inside the car too: lift the boot floor, look round the spare wheel, under the seats.", "Run a Bluetooth scan and walk towards the strongest signal."], "note": "Found one? Photograph it, leave it in place, call 101 (999 in danger). Stalking Helpline 0808 802 0300."},
+    {"type": "close", "line": "The full story and a step-by-step car check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}
