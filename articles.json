@@ -5065,6 +5065,57 @@
         "credit": "Vitaly Gariev on Unsplash",
         "creditUrl": "https://unsplash.com/photos/hands-exchanging-a-gift-with-red-ribbon-0X3416CNi4c"
       }
+    },
+    {
+      "slug": "silent-airtag-speaker-removed-how-to-find-one",
+      "date": "2027-01-19",
+      "title": "Silent AirTags: how to find a tracker that won't beep",
+      "description": "Some AirTags have their speaker disabled so they never chirp. Your phone can still warn you about one. Here's how to find it when Play Sound stays quiet.",
+      "kicker": "Trackers",
+      "h1": "Silent AirTags: how to find a tracker that won't beep",
+      "intro": "An AirTag is meant to give itself away. When one is separated from its owner and starts moving, it plays a sound, and your phone can warn you that an unknown tag is travelling with you. Some people get round the first part by disabling the speaker. Here's what that changes, and what it doesn't.",
+      "paragraphs": [
+        "How tags get silenced. 'Silent' AirTags with the speaker removed have been listed for sale online since at least 2022. In February 2026, Hackaday covered a method that disables the speaker through a small hole behind the battery, which can't be seen unless the battery is taken out. And in 2026 a US accessory maker sold a gadget that punched a pin through the speaker, sold as theft protection for bikes and bags. It was pulled from sale on 13 October 2026 after criticism that it helped stalkers.",
+        "What a silent tag still does. The speaker is only one of the warnings. The alert on your phone comes from Bluetooth, not sound, so a silenced AirTag can still trigger the 'AirTag found moving with you' notification on an iPhone, and Android phones running Android 6.0 or later can warn you about unknown trackers too and run a manual scan. The owner can still see it on their map, so a silent tag works as a tracker in every other way.",
+        "What it takes away. When you tap Play Sound on the alert, nothing happens. That's the part that matters. People who get an alert often tap Play Sound, hear nothing, and decide it was a false alarm or a tag that has already gone. A tag that never makes a noise is a reason to look harder, not to stop.",
+        "How to find one without the sound. On an iPhone 11 or later (not the iPhone SE), Apple's Find Nearby can point you to an AirTag with distance and direction, no sound needed. Otherwise, use the Bluetooth signal: walk slowly and watch whether it gets stronger or weaker. Check the places people hide tags: coat linings and bag compartments, inside a car's boot and spare-wheel well, under seats, and in the bumpers and wheel arches. ValeScan is the tracker and camera check built by a counter-surveillance professional: honest about its limits, with no ads, no account and no weekly subscription trap. Its Bluetooth scan shows how strong a nearby tag's signal is as you move, which helps when the tag won't beep.",
+        "If you find it. Hold the white side of the AirTag to the top of an iPhone, or the NFC spot on an Android phone, to see its serial number and part of the owner's phone number, and photograph it where you found it. Apple's instructions to disable a tag involve removing the battery, which stops the owner seeing its location. Note that a silenced tag may show a small hole or melted mark under the battery. If you're worried about your safety, go somewhere public and call the police on 101, or 999 if you're in danger. Police can ask Apple to link the serial number to an account, so keep the tag."
+      ],
+      "takeaways": [
+        "Some AirTags are sold or modified with the speaker disabled, so they never chirp.",
+        "A silent tag can still trigger the unknown-tracker alert on iPhone and Android.",
+        "If Play Sound stays quiet, keep looking: that's not proof the tag has gone.",
+        "Use Find Nearby or Bluetooth signal strength to locate it, then keep it for police.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "Apple Support: What to do if you get an alert that an AirTag is with you",
+          "url": "https://support.apple.com/en-in/HT212227"
+        },
+        {
+          "name": "Hackaday: AirTag has hole behind the battery? It's likely been silenced (Feb 2026)",
+          "url": "https://hackaday.com/2026/02/17/airtag-has-hole-behind-the-battery-its-likely-been-silenced"
+        },
+        {
+          "name": "MacRumors: Elevation Lab pulls AirTag Silencer after stalking concerns (Oct 2026)",
+          "url": "https://macrumors.com/2026/10/13/elevation-lab-airtag-silencer"
+        },
+        {
+          "name": "MacRumors: Sale of 'silent AirTags' on eBay and Etsy raises privacy concerns (Feb 2022)",
+          "url": "https://www.macrumors.com/2022/02/03/silent-airtags-privacy-concerns/"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1620376153436-02f9a4b44d88",
+        "alt": "A hand holding a white Apple AirTag",
+        "credit": "Onur Binay on Unsplash",
+        "creditUrl": "https://unsplash.com/@onurbinay"
+      }
     }
   ]
 }
