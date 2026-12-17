@@ -4769,6 +4769,44 @@
         "credit": "Andreas Andreas Conrad on Unsplash",
         "creditUrl": "https://unsplash.com/photos/open-car-trunk-with-cargo-space-VlLz3AFQAPQ"
       }
+    },
+    {
+      "slug": "hidden-camera-fake-router-airbnb-cabin-texas-host-jailed",
+      "date": "2026-12-17",
+      "title": "Hidden camera in a fake router at an Airbnb cabin: Texas host jailed",
+      "description": "A Texas Airbnb host hid a camera in the power adapter of a fake router facing the bed. Guests spotted it. What to look for in a rental and what to do if you find one.",
+      "kicker": "Hidden cameras",
+      "h1": "The router by the bed that wasn't a router",
+      "intro": "An Airbnb and VRBO host in Texas was jailed after guests found a hidden camera built into the power adapter of a fake Wi-Fi router in a cabin he rented out. It faced the bed and is thought to have been there for nine months or more.",
+      "paragraphs": [
+        "According to KSAT in San Antonio, A. Jay Allee, 55, rented out a cabin on his property in Comfort, Kendall County. He was an Airbnb Superhost and a VRBO Premier Host.",
+        "In summer 2021 a couple staying in the cabin found the device and investigators became involved. The camera was built into the AC power adapter for a router that faced the bed, and the router itself was fake. It took a picture every few seconds.",
+        "Investigators searched the cabin and his home in July 2021, seizing the camera, the fake router and six electronic devices, and recovered 2,126 thumbnail images. Six victims were confirmed. Allee pleaded guilty to six felony counts of invasive visual recording and in February 2023 was sentenced to one year in state jail.",
+        "The detail worth remembering is how ordinary it looked. A router and its plug are things nobody questions in a holiday let. What gave it away was where it sat and which way it pointed, not what it was.",
+        "Airbnb settled a lawsuit over the case out of court, KSAT reported. Platform rules and reviews help, but a quick look round when you arrive is still the simplest extra check you can do yourself."
+      ],
+      "takeaways": [
+        "When you arrive, look at anything plugged in or with a power lead that faces the bed, the shower or the sofa: routers, chargers, adapters, clocks and smoke alarms. Ask yourself why it is there and why it points that way.",
+        "Turn the lights off and sweep the room slowly with your phone torch. A small lens often gives a tiny glint from a hole or a dark patch on an otherwise plain device.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, helps you spot possible cameras on the rental's Wi-Fi (Android only), scan for Bluetooth devices nearby, and do a close-up magnetometer check of a suspect gadget, with a guided room check to follow. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't see a camera that only records to a memory card, a wired device, or anything switched off, so your own eyes still matter.",
+        "If you find something, photograph it where it is and don't remove or unplug it. Leave the room, get somewhere safe, and report it to the police on 101, or 999 if you're in danger. Then tell the booking platform."
+      ],
+      "sources": [
+        {
+          "name": "KSAT: Hill Country man who secretly recorded guests sentenced to one year in jail",
+          "url": "https://ksat.com/news/ksat-investigates/2023/02/10/hill-country-man-who-secretly-recorded-guests-sentenced-to-one-year-in-jail"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "check-hotel-room-for-hidden-cameras"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1750712263185-edde9f359e33",
+        "alt": "A small wireless router with two antennas on a wooden desk",
+        "credit": "User_Pascal on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-wireless-router-sits-on-a-wooden-table-mTm0YLorp1Y"
+      }
     }
   ]
 }
