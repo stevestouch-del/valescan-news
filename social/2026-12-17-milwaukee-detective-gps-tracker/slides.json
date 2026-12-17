@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/gps-tracker-and-plate-cameras-milwaukee-detective-pleads-guilty/",
+  "photo": "https://images.unsplash.com/photo-1647663013612-d751ba1802f0?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "Andrew Heald on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "News · Milwaukee", "headline": "A police detective put a GPS tracker on a car"},
+    {"type": "text", "label": "What happened", "body": "A former Milwaukee detective tracked his ex and her partner.\n\nHe searched police plate cameras for them 20 times and hid a GPS device on a vehicle.\n\nThis week he pleaded guilty.", "note": "Source: WTMJ"},
+    {"type": "text", "label": "The red flag", "body": "He logged his plate-camera searches as \"training\" or \"test\".\n\nAn audit of those searches exposed him.\n\nNo phone can see a plate camera. A tracker on a car is different: it's a real object you can find."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["Check bumpers, wheel arches, behind the number plate and under the seats.", "Feel flat metal under the car for a magnetic box. Look near the OBD port too.", "Run a Bluetooth scan, then a magnetic check on any spot that looks wrong."], "note": "Found one? Photograph it, leave it in place, call 101 (999 in danger). Stalking Helpline 0808 802 0300."},
+    {"type": "close", "line": "The full story and a step-by-step car check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}
