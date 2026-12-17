@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/hidden-camera-fake-router-airbnb-cabin-texas-host-jailed/",
+  "photo": "https://images.unsplash.com/photo-1750712263185-edde9f359e33",
+  "photoCredit": "User_Pascal on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "Real case · Texas", "headline": "The router by the bed wasn't a router."},
+    {"type": "text", "label": "What happened", "body": "A host rented out a cabin on Airbnb and VRBO.\n\nFacing the bed sat a Wi-Fi router. It was fake.\n\nA camera was built into its power adapter, taking a picture every few seconds.", "note": "Source: KSAT"},
+    {"type": "text", "label": "How it was caught", "body": "A couple staying in the cabin noticed it and police got involved.\n\nInvestigators recovered over 2,000 images. Six victims were confirmed.\n\nThe host pleaded guilty and was jailed for a year."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["Look at anything plugged in that faces the bed, shower or sofa. Why is it there?", "Lights off, sweep slowly with your phone torch for a tiny lens glint.", "Run a ValeScan check for cameras and devices on the rental's Wi-Fi."], "note": "Found one? Photograph it, don't unplug it, leave, call 101 (999 in danger)."},
+    {"type": "close", "line": "The full story and a step-by-step room check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}
