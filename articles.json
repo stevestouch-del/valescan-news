@@ -1,6 +1,47 @@
 {
   "articles": [
     {
+      "slug": "gps-tracker-and-plate-cameras-milwaukee-detective-pleads-guilty",
+      "date": "2026-12-17",
+      "title": "A GPS tracker and 20 plate-camera searches: Milwaukee detective pleads guilty to tracking ex",
+      "description": "A former Milwaukee police detective has admitted putting a GPS tracker on a car and misusing plate-reader cameras to follow his ex and her partner.",
+      "kicker": "GPS trackers",
+      "h1": "A detective, a GPS tracker and 20 plate-camera searches",
+      "intro": "A former Milwaukee police detective has pleaded guilty to misusing a GPS device and the city's licence-plate camera system to keep tabs on two people. One of them was the mother of his children. The case shows how a tracker on a car and cameras on the street can be combined to follow someone.",
+      "paragraphs": [
+        "According to WTMJ, the former detective pleaded guilty in Milwaukee County Circuit Court on 16 December to three misdemeanours: two counts of attempted misconduct in public office and one count of misusing a GPS device to obtain information. Prosecutors say he searched the police department's Flock licence-plate reader system for two people 20 times, logging the searches as \"training\" or \"test\", and placed a GPS tracking device on one person's vehicle.",
+        "WISN 12 News reported that the two people he tracked were the mother of his children and her current partner. He had worked in Internal Affairs and was one of the detectives assigned to investigate another Milwaukee officer for misusing the same plate-camera system. He was fired in August.",
+        "The judge imposed six months in custody on each count but stayed it in favour of two years' probation. He must also complete 200 hours of community service and a batterer's intervention programme, and pay a $500 fine per count. The judge told him that stress and personal loss did not excuse what he did.",
+        "The case mixes two very different kinds of tracking. Plate-reader cameras are fixed infrastructure: no phone or app can tell you when someone looks up your number plate. A tracker hidden on a car is different. It is a physical object, and it can be found. Bluetooth tags such as AirTags can trigger phone alerts and show up in a Bluetooth scan. Dedicated GPS trackers with their own SIM card don't, so a careful look at the car matters."
+      ],
+      "takeaways": [
+        "If you think someone knows where you've been, check the car. Look under the bumpers, inside the wheel arches, behind the number plate, along the sills, under the seats, in the boot lining and around the OBD port under the dashboard.",
+        "Many GPS trackers are magnetic boxes stuck to metal under the car. Feel along flat metal surfaces and look for anything taped, cable-tied or clean where the rest is dirty.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, has a guided vehicle check, a Bluetooth scan for tags nearby, and a magnetic close-up check that helps you spot a magnet or electronics in a hidden spot. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't see GPS trackers that only use a SIM, wired devices or anything switched off.",
+        "If you find a tracker, photograph it where it is and leave it in place if you can. In the UK, report it to the police on 101. If you're in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "WTMJ: Former Milwaukee police detective avoids jail time after pleading guilty in tracking case",
+          "url": "https://wtmj.com/news/2026/12/16/former-milwaukee-police-detective-avoids-jail-time-after-pleading-guilty-in-tracking-case/"
+        },
+        {
+          "name": "WISN 12 News: Former Milwaukee detective sentenced for using Flock cameras and GPS to track ex-partner",
+          "url": "https://www.wisn.com/article/flock-milwaukee-detective-sentenced-gps-track-partner/74720526"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1647663013612-d751ba1802f0",
+        "alt": "A traffic light with several cameras attached to it",
+        "credit": "Andrew Heald on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-traffic-light-with-multiple-cameras-attached-to-it-BA2p0gFahp4"
+      }
+    },
+    {
       "slug": "airtags-on-27-cars-former-police-officer-jailed-frankston-stalking",
       "date": "2026-12-16",
       "title": "AirTags on 27 people's cars: former police officer jailed for stalking in Melbourne",
