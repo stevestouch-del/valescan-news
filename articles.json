@@ -1,6 +1,44 @@
 {
   "articles": [
     {
+      "slug": "tracker-under-car-wifi-jammer-burglary-sherman-oaks-los-angeles",
+      "date": "2026-12-18",
+      "title": "Burglars hid a tracker under his car, then jammed his cameras: $1m Los Angeles break-in",
+      "description": "A Sherman Oaks homeowner says burglars put a tracking device under his car and used a jammer on his Ring cameras before taking about $1 million in valuables.",
+      "kicker": "GPS trackers",
+      "h1": "A tracker under the car, a jammer on the cameras",
+      "intro": "A homeowner in Sherman Oaks, Los Angeles, says burglars hid a tracking device under his car so they would know when his house was empty, then used a jammer to get past his Ring security system. He found the tracker afterwards. The break-in shows how a hidden tracker can be the first step in a burglary, not just in stalking.",
+      "paragraphs": [
+        "According to ABC7 Los Angeles, the break-in happened on 5 December near Van Nuys and Magnolia Boulevards in Sherman Oaks. The homeowner told the station that burglars had put a tracking device under his vehicle, likely to learn when the house would be empty. He later found the device using an RF/GPS detector.",
+        "He thought a full Ring system would keep him safe. \"Unfortunately, they used a jammer,\" he told ABC7. The system alerted him about 30 minutes after he had left. By the time he got back, the burglars were gone. Surveillance video shows a group using a ladder to get into the home.",
+        "About $1 million in jewellery, luxury handbags and a safe holding sentimental photos were taken. The homeowner is offering a $200,000 reward. ABC7 says the case is one of more than two dozen home break-ins in the area. No arrests were reported.",
+        "Thieves using trackers to learn someone's routine isn't new. UK gangs have been jailed for putting trackers on cars to follow owners home. The report doesn't say what kind of tracker this was. That matters, because a Bluetooth tag like an AirTag can trigger phone alerts and show up in a Bluetooth scan, while a GPS tracker with its own SIM card sends its location over the mobile network and won't show up on a phone at all. Either way it's a physical object, and a careful look at the car can find it."
+      ],
+      "takeaways": [
+        "If you've been followed home, burgled, or someone seems to know when you're out, check the car: under the bumpers, inside the wheel arches, behind the number plate, along the sills and around the OBD port under the dashboard.",
+        "Many car trackers are magnetic boxes stuck to flat metal underneath. Look for anything clean where the rest is dirty, or held on with tape or cable ties.",
+        "Cameras on Wi-Fi can be jammed. A wired or battery-backed recorder, a loud local alarm and a neighbour who keeps an eye out don't depend on Wi-Fi.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, has a guided vehicle check, a Bluetooth scan for tags nearby and a magnetic close-up check that helps you spot a magnet or electronics in a hidden spot. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't see GPS trackers that only use a SIM, wired devices or anything switched off.",
+        "If you find a tracker, photograph it where it is, leave it in place if you can and report it to the police: 101 in the UK, or 999 if you're in danger."
+      ],
+      "sources": [
+        {
+          "name": "ABC7 Los Angeles: High-tech burglars track Sherman Oaks homeowner's location, get away with $1M in stolen items",
+          "url": "https://abc7.com/story/high-tech-burglars-track-sherman-oaks-homeowners-location-get-away-1m-stolen-items/20169939"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1781400868205-9af05a504017",
+        "alt": "Houses and parked cars on a residential street at night",
+        "credit": "Evangeline Bautista on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/night-view-of-houses-and-parked-cars-qMTKwXdcoTI"
+      }
+    },
+    {
       "slug": "gps-tracker-and-plate-cameras-milwaukee-detective-pleads-guilty",
       "date": "2026-12-17",
       "title": "A GPS tracker and 20 plate-camera searches: Milwaukee detective pleads guilty to tracking ex",
