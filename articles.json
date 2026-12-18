@@ -5229,6 +5229,47 @@
         "credit": "Katie Moum on Unsplash",
         "creditUrl": "https://unsplash.com/photos/a-couple-of-horses-that-are-standing-in-the-dirt-P7SY0EZ_jqE"
       }
+    },
+    {
+      "slug": "tracker-found-in-car-after-garage-visit-phone-alert-michigan-mechanic-charged",
+      "date": "2026-12-18",
+      "title": "Tracker found in car after garage visit: Michigan mechanic charged",
+      "description": "A woman's phone warned her of an unknown tracker after she collected her car from a repair shop. Police found it inside. What to check after anyone else has had your car.",
+      "kicker": "Tracking devices",
+      "h1": "The tracker that came back from the garage",
+      "intro": "Most of us hand our car keys over without a second thought: to a garage, a fitter, a valet or a car wash. A case from Michigan in the US is a reminder that it's worth a quick look once you get the car back. A woman collected her car from a repair shop, and soon afterwards her phone warned her that an unknown tracking device was travelling with her.",
+      "paragraphs": [
+        "According to Michigan State Police, as reported by Jalopnik and the local radio station WGRD in August 2026, the woman had taken her car to a shop in Cadillac, Michigan, to have modifications fitted. After she picked it up, her phone alerted her to a GPS device moving with her. She contacted the police and told them she believed she was being tracked.",
+        "Officers found the tracker in the car's passenger compartment. Police then got a search warrant for the phone of the 49-year-old man who had been hired to do the work, and reports say it held further evidence linking him to the device.",
+        "He was charged with placing a tracking device on a motor vehicle without the owner's consent and pleaded not guilty. At the time of the reports the case was still going through the courts, so these are allegations, not proven facts.",
+        "Two things stand out. First, the warning came from her own phone: the unknown-tracker alert did its job, and she acted on it rather than dismissing it. Second, the device was inside the car, not stuck underneath, which is the kind of place someone with your keys can reach easily. Cases like this are rare, and nearly every garage visit is exactly what it seems. But a short check after the car has been out of your hands costs very little."
+      ],
+      "takeaways": [
+        "Don't swipe away an unknown-tracker alert. If your phone warns you that a tag or device is travelling with you, note when and where it happened and check the car properly before you dismiss it.",
+        "After a garage visit, valet, car wash or hire, take a few minutes with a torch inside the car: under and between the seats, seat pockets, the glovebox, door pockets, the boot and spare-tyre well, and around the OBD port under the dashboard. Then look under the bumpers and inside the wheel arches.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, helps you check: its Bluetooth scan and Tracker Watch help you spot an AirTag, SmartTag or Tile that keeps turning up with you, and the guided vehicle check and magnetometer close-up help you go over the spots you can reach. It's honest about its limits, with no ads, no account and no weekly subscription trap. A GPS tracker that only uses mobile data, a wired device, or anything switched off won't show up on a phone scan, so a physical look still matters.",
+        "If you find something, photograph it where it is and don't remove it. Get somewhere safe and report it to the police on 101. For advice, call the National Stalking Helpline on 0808 802 0300. If you're in danger, call 999."
+      ],
+      "sources": [
+        {
+          "name": "Jalopnik: Michigan police arrest man for installing GPS tracker on woman's vehicle during modifications (August 2026)",
+          "url": "https://www.jalopnik.com/2240013/michigan-police-arrest-man-installing-gps-track-womens-vehicle-mods/"
+        },
+        {
+          "name": "97.9 WGRD: Cadillac mechanic charged over GPS tracker (August 2026)",
+          "url": "https://wgrd.com/cadillac-mechanic-gps-tracker/"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1797394808365-cc6e3af3298f",
+        "alt": "The inside of a car with grey fabric seats and a black steering wheel",
+        "credit": "Andreas Andreas Conrad on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/car-interior-with-grey-fabric-seats-BFoigLICAlA"
+      }
     }
   ]
 }
