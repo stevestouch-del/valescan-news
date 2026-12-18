@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/tracker-under-car-wifi-jammer-burglary-sherman-oaks-los-angeles/",
+  "photo": "https://images.unsplash.com/photo-1781400868205-9af05a504017?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "Evangeline Bautista on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "News · Los Angeles", "headline": "Burglars hid a tracker under his car first"},
+    {"type": "text", "label": "What happened", "body": "A Sherman Oaks homeowner says burglars put a tracker under his car to learn when the house was empty.\n\nThey jammed his Ring cameras and took about $1 million in valuables.", "note": "Source: ABC7 Los Angeles"},
+    {"type": "text", "label": "How it was caught", "body": "He found the tracker afterwards with an RF/GPS detector.\n\nA tracker on a car is a real object you can find. Some show up on a phone scan. GPS trackers with their own SIM don't, so look as well."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["Check bumpers, wheel arches, behind the number plate and the sills.", "Feel flat metal under the car for a magnetic box. Look near the OBD port too.", "Run a Bluetooth scan, then a magnetic check on any spot that looks wrong."], "note": "Found one? Photograph it, leave it in place, call 101 (999 in danger)."},
+    {"type": "close", "line": "The full story and a step-by-step car check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}
