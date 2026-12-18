@@ -6,12 +6,12 @@
     {
       "type": "hook",
       "kicker": "Car tracker check",
-      "headline": "5 places trackers get hidden on a car. Most people miss No. 5."
+      "headline": "5 places trackers get hidden on a car. No. 5 isn't on the outside."
     },
     {
       "type": "text",
       "label": "Where they actually get hidden",
-      "body": "1. Inside the front and rear bumpers\n2. Up inside the wheel arches\n3. Behind the number plate or tow bar\n4. Boot, spare wheel well and under the seats\n5. Plugged into the port under the dashboard",
+      "body": "1. Inside the bumpers\n2. Up inside the wheel arches\n3. Behind the number plate\n4. Boot and spare wheel well\n5. The port under the dashboard",
       "note": "From real cases at valescan.app/news"
     },
     {
@@ -33,7 +33,7 @@
       "type": "close",
       "line": "The full step-by-step car check:",
       "link": "valescan.app/news",
-      "small": "ValeScan is built by a counter-surveillance professional. No ads, no account. First month free with code XMAS until 24 Dec."
+      "small": "Built by a counter-surveillance professional. No ads, no account. First month free with code XMAS (until 24 Dec)."
     }
   ]
 }
