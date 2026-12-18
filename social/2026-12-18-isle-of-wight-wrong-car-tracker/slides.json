@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/tracker-put-on-wrong-car-isle-of-wight-stalking-community-order/",
+  "photo": "https://images.unsplash.com/photo-1760278357611-0c06ab1ded5b?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "Ivan Baton on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "Real case · Isle of Wight", "headline": "He said he tracked the wrong car"},
+    {"type": "text", "label": "What happened", "body": "A man put a tracking device on a car and monitored its owners' movements.\n\nHe claimed he thought it belonged to someone he suspected of an affair with his partner.\n\nHe admitted stalking.", "note": "Source: CPS Wessex"},
+    {"type": "text", "label": "The red flag", "body": "Prosecutors said his internet search history suggested an interest in stalking women.\n\nHe got a 12-month community order and a two-year restraining order.\n\nThe people he tracked had done nothing to invite it."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["With a torch, look under both bumpers, in the wheel arches and round the tow bar.", "Got an unknown tracker alert? Don't swipe it away. Tap it and play a sound.", "Run a Bluetooth scan, then a magnetic close-up on the spots you can reach."], "note": "Found one? Photograph it, leave it in place, call 101 (999 in danger). Stalking Helpline 0808 802 0300."},
+    {"type": "close", "line": "The full story and a step-by-step car check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}
