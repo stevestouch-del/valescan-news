@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/hidden-camera-air-freshener-equestrian-yard-bathroom-dressage-organiser-sentenced/",
+  "photo": "https://images.unsplash.com/photo-1704305619303-3ce771d18899?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "Katie Moum on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "Real case · West Sussex", "headline": "The yard's air freshener was a camera"},
+    {"type": "text", "label": "What happened", "body": "At a dressage training and competition yard, a young woman using the bathroom realised the air freshener was actually a hidden camera.\n\nThe organiser who put it there admitted voyeurism.", "note": "Source: Horse & Hound"},
+    {"type": "text", "label": "The red flag", "body": "It looked like it belonged, so nobody looked twice.\n\nAir fresheners, clocks, chargers and smoke alarms are common disguises in shared toilets at yards, clubs and gyms.\n\nHe got a suspended prison sentence and was ordered to pay £1,250 compensation."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["Look at anything facing the toilet, shower or changing area: air fresheners, clocks, chargers, hooks.", "Look for a tiny hole, a glint of glass or a small light. Shine your phone torch from a few angles.", "On Android, run a Wi-Fi check. Then a magnetic close-up on anything odd."], "note": "Found one? Don't touch it. Photograph it, leave the room and call 101 (999 in danger)."},
+    {"type": "close", "line": "The full story and a shared-bathroom check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}
