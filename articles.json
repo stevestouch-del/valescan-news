@@ -5270,6 +5270,49 @@
         "credit": "Andreas Andreas Conrad on Unsplash",
         "creditUrl": "https://unsplash.com/photos/car-interior-with-grey-fabric-seats-BFoigLICAlA"
       }
+    },
+    {
+      "slug": "tracker-wired-into-car-fuse-box-listening-device-hitchin-stalker-jailed",
+      "date": "2026-12-18",
+      "title": "Tracker wired into a car's fuse box: Hitchin stalker jailed",
+      "description": "A stalker wired a tracker into his ex-partner's car and bugged her home. Why a wired tracker can be missed by a phone scan, and what checks still help.",
+      "kicker": "GPS trackers",
+      "h1": "The tracker wired into the fuse box",
+      "intro": "When people picture a car tracker, they usually imagine a small tag stuck under a bumper. This case from Hertfordshire is a reminder that some trackers are wired into the car itself, and that a quick phone scan has real limits.",
+      "paragraphs": [
+        "According to the Comet and Hitchin Nub News, Michael Hampton, 32, of Harlow, stalked his former partner from Hitchin between July 2023 and January 2024, after their relationship ended.",
+        "The reports say he had a tracker wired into the fuse box of her car to follow her daily movements, and planted a listening device in her home, which he used to listen in on her more than 600 times. He also kept phoning her, turned up at her home, and once followed her in his car before grabbing and pushing her.",
+        "Hampton pleaded guilty to harassment with stalking involving serious alarm and to assault by beating. At Peterborough Crown Court in August 2024 he was jailed for four years and given an indefinite restraining order. The case was investigated by Hertfordshire Constabulary's Domestic Abuse Investigation Support Unit.",
+        "The practical lesson is about how different devices behave. Bluetooth tags such as AirTags send out signals your phone can pick up. A tracker that draws power from the car's wiring and reports over mobile data may send nothing your phone can see. So if someone seems to know where you've been, a clean phone scan isn't the end of the story."
+      ],
+      "takeaways": [
+        "Notice the pattern: if an ex or someone else keeps turning up where you are, or knows where you've been without being told, treat it as a reason to check your car, your home and your phone, not as coincidence.",
+        "Use your phone first. iPhone and Android both give unknown-tracker alerts, and ValeScan, the tracker and camera check built by a counter-surveillance professional, adds a Bluetooth scan, Tracker Watch for a tag that keeps turning up with you, and a magnetometer close-up check. It's honest about its limits, with no ads, no account and no weekly subscription trap. A tracker wired into the car that only uses mobile data, a wired listening device, or anything switched off may not show up on any phone scan.",
+        "If you're still worried after a scan, ask a garage or auto electrician you trust to look over the car's wiring, fuse box area and anything that doesn't belong to the car. At home, look for chargers, plugs, adaptors or gadgets you don't remember buying.",
+        "If you find something, photograph it where it is and don't remove it, as it may be evidence. Get somewhere safe, then report it to the police on 101. If you're in danger, call 999.",
+        "For support with stalking, call the National Stalking Helpline on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "The Comet: Hitchin stalker Michael Hampton jailed for four years (August 2024)",
+          "url": "https://thecomet.net/news/24529607.hitchin-stalker-michael-hampton-jailed-four-years"
+        },
+        {
+          "name": "Hitchin Nub News: Man jailed for stalking ex-partner in Hitchin (August 2024)",
+          "url": "https://hitchin.nub.news/news/local-news/man-jailed-for-stalking-ex-partner-in-hitchin-237868"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "bug-sweep",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1745766294376-70be29fbc8c3",
+        "alt": "Close-up of labelled fuses in a car fuse box",
+        "credit": "Diego Romeo on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/rt2yrfIHl5c"
+      }
     }
   ]
 }
