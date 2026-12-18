@@ -1181,6 +1181,83 @@
    "desc": "Common harmless reasons for tracker alerts, and the signs that mean you should take it seriously.",
    "link": "https://valescan.app/news/unknown-tracker-alert-innocent-reasons-how-to-tell/",
    "photo": "https://images.unsplash.com/photo-1630993094890-f7d47e9dcf56"
+  },
+  {
+   "id": "c41",
+   "type": "case",
+   "slug": "hidden-camera-fake-router-airbnb-cabin-texas-host-jailed",
+   "kicker": "Real case · Texas",
+   "headline": "The router by the bed wasn't a router. It hid a camera",
+   "sub": "What to check in a rental.",
+   "board": "Travel Safety & Privacy",
+   "title": "A fake router by the bed hid a camera in an Airbnb cabin",
+   "desc": "A Texas Airbnb host hid a camera in the power adapter of a fake router facing the bed. Guests spotted it and he was jailed. What to check in a rental.",
+   "link": "https://valescan.app/news/hidden-camera-fake-router-airbnb-cabin-texas-host-jailed/",
+   "photo": "https://images.unsplash.com/photo-1750712263185-edde9f359e33"
+  },
+  {
+   "id": "c42",
+   "type": "case",
+   "slug": "airtag-hidden-near-spare-tyre-in-car-boot-kansas-stalker-guilty",
+   "kicker": "Real case · Kansas",
+   "headline": "An AirTag tucked beside the spare tyre in her boot",
+   "sub": "Her iPhone alert led police to it.",
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "AirTag hidden beside the spare tyre: check your boot too",
+   "desc": "A Kansas man hid an AirTag near the spare tyre of his ex's car and followed her home. Her iPhone alert led police to it, and he was found guilty. Check the boot, not just the outside.",
+   "link": "https://valescan.app/news/airtag-hidden-near-spare-tyre-in-car-boot-kansas-stalker-guilty/",
+   "photo": "https://images.unsplash.com/photo-1797394808381-f183d7d2c0b1"
+  },
+  {
+   "id": "c43",
+   "type": "case",
+   "slug": "gps-tracker-and-plate-cameras-milwaukee-detective-pleads-guilty",
+   "kicker": "Real case · USA",
+   "headline": "A detective put a GPS tracker on his ex's car",
+   "sub": "He admitted it in court. How to check your car.",
+   "board": "Car Security & Anti-Theft",
+   "title": "Detective admits putting a GPS tracker on his ex's car",
+   "desc": "A former Milwaukee detective admitted using a GPS tracker and plate-reader cameras to follow his ex and her partner. How to check your car for a magnetic GPS tracker.",
+   "link": "https://valescan.app/news/gps-tracker-and-plate-cameras-milwaukee-detective-pleads-guilty/",
+   "photo": "https://images.unsplash.com/photo-1647663013612-d751ba1802f0"
+  },
+  {
+   "id": "l36",
+   "type": "list",
+   "slug": "how-to-find-a-tracker-using-bluetooth-signal-strength",
+   "kicker": "Hot and cold",
+   "headline": "Find a hidden tracker by signal strength",
+   "items": [
+    "Move away from other tags and set yours aside",
+    "Walk slowly round the car or bag with a scan open",
+    "Pause at each spot and watch the signal",
+    "At the warmest spot, check each hiding place close up",
+    "Play a sound to finish the search"
+   ],
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "How to find a hidden tracker using Bluetooth signal strength",
+   "desc": "Your phone can tell you when you're getting closer to an AirTag or tag. How to use signal strength to find one in a car or bag.",
+   "link": "https://valescan.app/news/how-to-find-a-tracker-using-bluetooth-signal-strength/",
+   "photo": "https://images.unsplash.com/photo-1694065464506-daad98ebcd2f"
+  },
+  {
+   "id": "l37",
+   "type": "list",
+   "slug": "moved-into-new-home-check-for-previous-owners-cameras-smart-devices",
+   "kicker": "New home",
+   "headline": "Moved in? Who can still see inside?",
+   "items": [
+    "Doorbells and cameras may be on the old owner's account",
+    "Take ownership in each app, or remove the device",
+    "Check smart hubs and thermostats too",
+    "Reset the router and change the Wi-Fi password",
+    "Look for any camera you didn't know was there"
+   ],
+   "board": "Hidden Camera Detection Tips",
+   "title": "New home? Check who can still see your doorbell and cameras",
+   "desc": "Doorbells, cameras and smart hubs often stay on the last owner's account. How to take control of them and check for devices you didn't know about.",
+   "link": "https://valescan.app/news/moved-into-new-home-check-for-previous-owners-cameras-smart-devices/",
+   "photo": "https://images.unsplash.com/photo-1758523670991-ee93bc48d81d"
   }
  ]
 }
