@@ -1,0 +1,12 @@
+{
+  "article": "https://valescan.app/news/trackers-behind-number-plates-wheel-wells-police-warning-canada/",
+  "photo": "https://images.unsplash.com/photo-1576957911110-800b892d713e?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "Joel Timothy on Unsplash",
+  "slides": [
+    {"type": "hook", "kicker": "Police warning · Canada", "headline": "When did you last look behind your number plate?"},
+    {"type": "text", "label": "What happened", "body": "Police in Waterloo, Ontario warned that unknown smart trackers were turning up on cars and belongings.\n\nThe owners had no idea they were there.", "note": "Source: CP24"},
+    {"type": "text", "label": "Where they were hidden", "body": "Under vehicles. Behind licence plates. Inside tow-hitch fittings. In the wheel wells.\n\nAnd in bags and jackets, among the things people carry every day."},
+    {"type": "steps", "label": "Your 2-minute check", "steps": ["With a torch, look behind both number plates, in the wheel arches and round the tow bar.", "Got an unknown tracker alert? Don't swipe it away. Tap it and play a sound.", "Run a Bluetooth scan, then a magnetic close-up on the spots you can reach."], "note": "Found one? Photograph it, leave it in place, call 101 (999 in danger). Stalking Helpline 0808 802 0300."},
+    {"type": "close", "line": "The full story and a step-by-step car check:", "link": "valescan.app/news", "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."}
+  ]
+}
