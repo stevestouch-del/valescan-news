@@ -1,0 +1,39 @@
+{
+  "article": "https://valescan.app/news/holiday-cottage-caravan-hidden-camera-check/",
+  "photo": "https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e",
+  "photoCredit": "Abby Rurenko on Unsplash",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "Real case · Whitby",
+      "headline": "The camera was in the cottage alarm clock."
+    },
+    {
+      "type": "text",
+      "label": "What happened",
+      "body": "A holiday cottage owner hid a motion-triggered camera in the alarm clock beside the main bed.\n\nA guest noticed something odd about the clock, found a memory card and called the police.\n\nHe was jailed for 12 months.",
+      "note": "Source: Yorkshire Post"
+    },
+    {
+      "type": "text",
+      "label": "Why it matters",
+      "body": "It recorded to a memory card. No Wi-Fi, so no network scan would find it.\n\nThe only way was to look closely at the clock."
+    },
+    {
+      "type": "steps",
+      "label": "Your arrival check",
+      "steps": [
+        "Clocks, smoke alarms and anything plugged in beside the bed.",
+        "Use ValeScan's magnetic search to compare similar objects. Electronics stand out.",
+        "Lights off, torch on. Then the Wi-Fi check on Android for cameras that stream."
+      ],
+      "note": "Found one? Don't touch it. Photograph it, leave and call the police."
+    },
+    {
+      "type": "close",
+      "line": "The full story and a step-by-step check:",
+      "link": "valescan.app/news",
+      "small": "Free to download on Android and iPhone. 7-day free trial, or a £2.99 week pass for one trip. No ads, no account."
+    }
+  ]
+}

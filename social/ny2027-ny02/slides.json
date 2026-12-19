@@ -1,0 +1,39 @@
+{
+  "article": "https://valescan.app/news/tracker-found-under-car-shopping-centre-car-park-kent-christmas-check/",
+  "photo": "https://images.unsplash.com/photo-1758115011143-69c011ef9912",
+  "photoCredit": "Haberdoedas on Unsplash",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "Real case · Bluewater, Kent",
+      "headline": "Sales shopping? She found a tracker under her Audi."
+    },
+    {
+      "type": "text",
+      "label": "What happened",
+      "body": "After shopping trips, a driver noticed something on the underside of her car.\n\nShe thought a part had come loose. It was \"rock solid\", held on by magnets.\n\nA garage removed it. Opened up, it was flashing and beeping.",
+      "note": "Source: KentOnline"
+    },
+    {
+      "type": "text",
+      "label": "Why it matters",
+      "body": "Thieves tag cars in busy car parks, follow them home, then come back for the keys.\n\nPolice in Canada linked cheap Bluetooth tags to car thefts. They were hidden near fuel caps, behind tow bars and under bumpers."
+    },
+    {
+      "type": "steps",
+      "label": "Your 2-minute car check",
+      "steps": [
+        "Before you drive home: wheel arches, under the bumpers, behind the number plates.",
+        "Walk round with ValeScan's Bluetooth scan. Does a tag get stronger in one spot?",
+        "Use the magnetic search for GPS boxes that don't show on Bluetooth."
+      ],
+      "note": "Found one? Don't remove it. Photograph it, get somewhere safe and call 101 (999 in danger)."
+    },
+    {
+      "type": "close",
+      "line": "The full story and a step-by-step check:",
+      "link": "valescan.app/news",
+      "small": "Free to download on Android and iPhone. 7-day free trial, or a £2.99 week pass for one trip. No ads, no account."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "article": "https://valescan.app/news/new-year-travel-safety-checklist-2027-trackers-hidden-cameras/",
+  "photo": "https://images.unsplash.com/photo-1618773928121-c32242e63f39",
+  "photoCredit": "Vojtech Bruzek on Unsplash",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "January trip booked?",
+      "headline": "Do this before you unpack."
+    },
+    {
+      "type": "text",
+      "label": "Why bother",
+      "body": "Most rooms are exactly what they look like.\n\nBut real cases keep finding cameras in clocks, chargers, smoke alarms and air fresheners, facing the bed or the shower.\n\nTwo minutes on arrival means you can relax."
+    },
+    {
+      "type": "steps",
+      "label": "Your 2-minute room check",
+      "steps": [
+        "Stand in the doorway. What faces the bed, shower and toilet?",
+        "Lights off, torch on. Sweep slowly. A lens shows as a small, sharp glint.",
+        "Run ValeScan's guided room check: Wi-Fi (Android), Bluetooth and magnetic checks."
+      ],
+      "note": "Found one? Don't touch it. Photograph it, leave the room and call the police."
+    },
+    {
+      "type": "close",
+      "line": "The full New Year travel checklist:",
+      "link": "valescan.app/news",
+      "small": "Free to download on Android and iPhone. 7-day free trial, or a £2.99 week pass for one trip. No ads, no account."
+    }
+  ]
+}
