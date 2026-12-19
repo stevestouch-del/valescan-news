@@ -3,7 +3,15 @@
 Usage: python social/render.py social/<post-id>/slides.json [--photo-file local.jpg]
 
 Reads slides.json, downloads the background photo (free-licence Unsplash/Pexels URL),
-and writes 01.jpg, 02.jpg ... next to it: 1080x1350 JPEG, safe for Instagram,
+and writes 01.jpg, 02.jpg ... next to it. Since 19 Dec 2026 every slide carries a picture
+(Steve: "make sure there's some photos ... so it's not all text"):
+  hook  - the main photo, full bleed (as before)
+  text  - a photo panel on top: the slide's own "photo" URL, else one from
+          assets/photo-bank.json picked to match the post (car/tracker or room/camera)
+  steps - a real ValeScan app screen in a phone (slide "screen": bt, bt2, wifi, wifi1,
+          mag, veh, veh2; picked by topic when not given), or a "photo"
+  close - a real app screen in a phone above the ValeScan sign-off
+Set "picture": "none" on a slide to get the old text-only look.: 1080x1350 JPEG, safe for Instagram,
 Facebook and TikTok photo mode (TikTok rejects anything over 1080 wide).
 """
 import io
@@ -118,6 +126,144 @@ def bg_dim(photo):
     return Image.blend(base, overlay, 0.84)
 
 
+ASSETS = os.path.join(HERE, "assets")
+SCREENS = os.path.join(ASSETS, "screens")
+_CACHE = {}
+
+
+def fetch_photo(url):
+    """Download a free-licence photo (cached per run) and return it as RGB."""
+    if url in _CACHE:
+        return _CACHE[url]
+    if url.startswith("http"):
+        u = url
+        if "images.unsplash.com" in u and "w=" not in u:
+            u += ("&" if "?" in u else "?") + "w=1600&fm=jpg&q=85"
+        req = urllib.request.Request(u, headers={"User-Agent": "valescan-social-render/1.0"})
+        raw = urllib.request.urlopen(req, timeout=60).read()
+        img = Image.open(io.BytesIO(raw)).convert("RGB")
+    else:  # local file (tests)
+        img = Image.open(url).convert("RGB")
+    _CACHE[url] = img
+    return img
+
+
+def bank_url(pid):
+    return pid if pid.startswith("http") else f"https://images.unsplash.com/photo-{pid}"
+
+
+def topic_of(spec):
+    words = json.dumps(spec.get("slides", [])).lower()
+    car = sum(words.count(k) for k in ("car", "tracker", "airtag", "gps", "vehicle", "bumper", "wheel", "driv", "tyre"))
+    room = sum(words.count(k) for k in ("camera", "hotel", "airbnb", "room", "bathroom", "shower", "wi-fi", "clock",
+                                         "smoke", "charger", "landlord", "rental", "router", "lens"))
+    return "car" if car >= room else "room"
+
+
+class Pictures:
+    """Hands out a different picture to each slide of one post (deterministic per post folder)."""
+
+    def __init__(self, spec, seed, local=None):
+        import random
+        self.topic = topic_of(spec)
+        self.local = local
+        bank = json.load(open(os.path.join(ASSETS, "photo-bank.json")))
+        main = spec.get("photo", "")
+        if self.topic == "car":
+            pool = bank["tracker"] + bank["car"]
+        else:
+            pool = bank["room"]
+        rnd = random.Random(seed)
+        tr = list(bank["tracker"]) if self.topic == "car" else []
+        rest = [p for p in pool if p not in tr]
+        rnd.shuffle(tr)
+        rnd.shuffle(rest)
+        people = list(bank["people"])
+        rnd.shuffle(people)
+        # car posts: lead with an AirTag close-up, then cars; room posts: rooms, then a person on their phone
+        order = (tr[:1] + rest[:3] + people[:1] + rest[3:]) if self.topic == "car" else (rest[:3] + people[:1] + rest[3:])
+        self.queue = [p for p in order if p not in main]
+        used_screens = set()
+        self.used_screens = used_screens
+
+    def photo(self, s):
+        if self.local:
+            return fetch_photo(self.local)
+        url = s.get("photo") or bank_url(self.queue.pop(0))
+        try:
+            return fetch_photo(url)
+        except Exception as e:  # never fail the whole post over one panel photo
+            print("photo failed, trying next:", url, e)
+            return fetch_photo(bank_url(self.queue.pop(0)))
+
+    def screen(self, s, kind):
+        name = s.get("screen")
+        if not name:
+            if kind == "steps":
+                text = json.dumps(s).lower()
+                if "magnetic" in text and "bluetooth" not in text:
+                    name = "mag"
+                elif self.topic == "car":
+                    name = "bt"
+                else:
+                    name = "wifi1"
+            else:  # close
+                name = "veh" if self.topic == "car" else "wifi"
+            if name in self.used_screens:
+                name = {"bt": "veh2", "veh": "bt2", "wifi1": "wifi", "wifi": "bt", "mag": "bt"}[name]
+        self.used_screens.add(name)
+        return Image.open(os.path.join(SCREENS, name + ".jpg")).convert("RGB")
+
+
+def fade_panel(img, ph):
+    """Photo cropped to W x ph with its lower part fading into navy."""
+    r = max(W / img.width, ph / img.height)
+    im = img.resize((round(img.width * r), round(img.height * r)), Image.LANCZOS)
+    left, top = (im.width - W) // 2, max(0, int((im.height - ph) * 0.45))
+    im = im.crop((left, top, left + W, top + ph))
+    g = Image.new("L", (1, ph))
+    for y in range(ph):
+        t = y / max(1, ph - 1)
+        a = 0 if t < 0.55 else int(255 * ((t - 0.55) / 0.45) ** 1.3)
+        g.putpixel((0, y), a)
+    im.paste(Image.new("RGB", (W, ph), NAVY), (0, 0), g.resize((W, ph)))
+    return im
+
+
+def phone_panel(screen, bg, ph, phone_w=440, top=44):
+    """A real app screen inside a simple phone frame, rising out of the bottom of the panel."""
+    panel = bg.copy().resize((W, ph)) if bg is not None else Image.new("RGB", (W, ph), NAVY)
+    if bg is not None:
+        panel = Image.blend(panel.filter(ImageFilter.GaussianBlur(22)), Image.new("RGB", (W, ph), NAVY), 0.72)
+    bez = 14
+    sw = phone_w - 2 * bez
+    scr = screen.resize((sw, round(screen.height * sw / screen.width)), Image.LANCZOS)
+    body_h = ph - top + 80
+    x0 = (W - phone_w) // 2
+    # soft gold glow behind the phone
+    glow = Image.new("L", (W, ph), 0)
+    ImageDraw.Draw(glow).ellipse((x0 - 160, top + 40, x0 + phone_w + 160, ph + 260), fill=120)
+    panel.paste(Image.new("RGB", (W, ph), GOLD_DARK), (0, 0), glow.filter(ImageFilter.GaussianBlur(90)))
+    d = ImageDraw.Draw(panel)
+    d.rounded_rectangle((x0, top, x0 + phone_w, top + body_h), radius=52, fill=(18, 20, 24), outline=(70, 74, 82), width=3)
+    mask = Image.new("L", (sw, min(scr.height, body_h - bez)), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, sw - 1, mask.height + 60), radius=40, fill=255)
+    panel.paste(scr.crop((0, 0, sw, mask.height)), (x0 + bez, top + bez), mask)
+    # fade the bottom of the panel into navy so the text below sits cleanly
+    g = Image.new("L", (1, ph))
+    for y in range(ph):
+        t = y / max(1, ph - 1)
+        g.putpixel((0, y), 0 if t < 0.7 else int(255 * ((t - 0.7) / 0.3) ** 1.2))
+    panel.paste(Image.new("RGB", (W, ph), NAVY), (0, 0), g.resize((W, ph)))
+    return panel
+
+
+def picture_panel(pics, photo, s, kind, ph):
+    if kind in ("steps", "close") and not s.get("photo"):
+        return phone_panel(pics.screen(s, kind), photo, ph)
+    return fade_panel(pics.photo(s), ph)
+
+
 def slide_hook(photo, s, n, total):
     img = photo.copy()
     shade = Image.new("RGB", (W, H), NAVY)
@@ -132,7 +278,9 @@ def slide_hook(photo, s, n, total):
     return img
 
 
-def slide_text(photo, s, n, total):
+def slide_text(photo, s, n, total, pics=None):
+    if pics is not None and s.get("picture") != "none":
+        return slide_text_pic(photo, s, n, total, pics)
     img = bg_dim(photo)
     d = ImageDraw.Draw(img)
     y = 150
@@ -147,7 +295,9 @@ def slide_text(photo, s, n, total):
     return img
 
 
-def slide_steps(photo, s, n, total):
+def slide_steps(photo, s, n, total, pics=None):
+    if pics is not None and s.get("picture") != "none":
+        return slide_steps_pic(photo, s, n, total, pics)
     img = bg_dim(photo)
     d = ImageDraw.Draw(img)
     y = 150
@@ -172,7 +322,9 @@ def slide_steps(photo, s, n, total):
     return img
 
 
-def slide_close(photo, s, n, total):
+def slide_close(photo, s, n, total, pics=None):
+    if pics is not None and s.get("picture") != "none":
+        return slide_close_pic(photo, s, n, total, pics)
     img = Image.new("RGB", (W, H), NAVY)
     # soft navy vignette
     glow = Image.new("RGB", (W, H), NAVY_2)
@@ -216,6 +368,125 @@ def slide_close(photo, s, n, total):
     return img
 
 
+NOTE_TOP = H - 150  # notes sit just above the footer
+
+
+def _note_h(d, s):
+    if not s.get("note"):
+        return 0, None
+    nf, nl, ns = fit(d, s["note"], body_font, W - 2 * M, 150, 30, 24, 1.3)
+    return len(nl) * ns * 1.3 + 30, (nf, nl, ns)
+
+
+def _label(d, y, text):
+    d.text((M, y), text.upper(), font=label_font(32), fill=GOLD)
+    d.line((M, y + 56, M + 90, y + 56), fill=GOLD, width=5)
+
+
+def slide_text_pic(photo, s, n, total, pics):
+    probe = ImageDraw.Draw(Image.new("RGB", (W, H)))
+    nh, note = _note_h(probe, s)
+    # biggest picture that still leaves the body readable (>= 44px), else shrink the picture
+    for ph in (640, 590, 540, 490, 440):
+        avail = NOTE_TOP - nh - (ph + 96)
+        f, lines, size = fit(probe, s["body"], body_font, W - 2 * M, avail, 60, 34, 1.3)
+        if size >= 44 and len(lines) * size * 1.3 <= avail:
+            break
+    img = Image.new("RGB", (W, H), NAVY)
+    img.paste(picture_panel(pics, photo, s, "text", ph), (0, 0))
+    d = ImageDraw.Draw(img)
+    _label(d, ph - 20, s["label"])
+    draw_lines(d, (M, ph + 72), lines, f, size, IVORY, 1.3)
+    if note:
+        nf, nl, ns = note
+        draw_lines(d, (M, NOTE_TOP - len(nl) * ns * 1.3), nl, nf, ns, MUTED, 1.3)
+    footer(d, n, total)
+    return img
+
+
+def _steps_layout(d, steps, avail):
+    for size in range(44, 29, -2):
+        f = body_font(size)
+        blocks = [wrap(d, st, f, W - 2 * M - 100) for st in steps]
+        h = sum(max(len(b) * size * 1.26, 64) + 30 for b in blocks)
+        if h <= avail:
+            return f, size, blocks
+    return f, size, blocks
+
+
+def slide_steps_pic(photo, s, n, total, pics):
+    probe = ImageDraw.Draw(Image.new("RGB", (W, H)))
+    nh, note = _note_h(probe, s)
+    for ph in (600, 550, 500, 450, 400):
+        avail = NOTE_TOP - nh - (ph + 96)
+        f, size, blocks = _steps_layout(probe, s["steps"], avail)
+        if size >= 38:
+            break
+    img = Image.new("RGB", (W, H), NAVY)
+    img.paste(picture_panel(pics, photo, s, "steps", ph), (0, 0))
+    d = ImageDraw.Draw(img)
+    _label(d, ph - 20, s["label"])
+    y = ph + 80
+    for i, lines in enumerate(blocks, 1):
+        cx, cy = M + 30, y + 30
+        d.ellipse((cx - 30, cy - 30, cx + 30, cy + 30), fill=GOLD)
+        nf = headline_font(34)
+        d.text((cx - d.textlength(str(i), font=nf) / 2, cy - 21), str(i), font=nf, fill=NAVY)
+        draw_lines(d, (M + 96, y + 4), lines, f, size, IVORY, 1.26)
+        y += max(len(lines) * size * 1.26, 64) + 30
+    if note:
+        nf2, nl, ns = note
+        draw_lines(d, (M, NOTE_TOP - len(nl) * ns * 1.3), nl, nf2, ns, MUTED, 1.3)
+    footer(d, n, total)
+    return img
+
+
+def slide_close_pic(photo, s, n, total, pics):
+    ph = 640
+    img = Image.new("RGB", (W, H), NAVY)
+    img.paste(picture_panel(pics, photo, s, "close", ph), (0, 0))
+    d = ImageDraw.Draw(img)
+
+    def centre(text, fnt, y, fill):
+        d.text(((W - d.textlength(text, font=fnt)) / 2, y), text, font=fnt, fill=fill)
+
+    shield = Image.open(os.path.join(ASSETS, "shield.png")).convert("RGBA")
+    sw = 76
+    shield = shield.resize((sw, round(shield.height * sw / shield.width)), Image.LANCZOS)
+    tf = headline_font(80)
+    tw = d.textlength("ValeScan", font=tf)
+    x = (W - (sw + 22 + tw)) / 2
+    y = ph - 6
+    img.paste(shield, (int(x), int(y + 4)), shield)
+    d.text((x + sw + 22, y), "ValeScan", font=tf, fill=IVORY)
+    y += 104
+    centre("Know what's around you.", body_font(38), y, GOLD)
+    y += 74
+    d.line(((W - 120) / 2, y, (W + 120) / 2, y), fill=GOLD_DARK, width=3)
+    y += 34
+    f, lines, size = fit(d, s.get("line", "The full story and a step-by-step check:"), body_font, W - 2 * M, 100, 38, 30, 1.3)
+    for ln in lines:
+        centre(ln, f, y, IVORY)
+        y += size * 1.3
+    y += 16
+    link = s.get("link", "valescan.app")
+    lf = label_font(44)
+    tw = d.textlength(link, font=lf)
+    if tw > W - 2 * M:
+        lf = label_font(34)
+        tw = d.textlength(link, font=lf)
+    d.rounded_rectangle(((W - tw) / 2 - 36, y - 6, (W + tw) / 2 + 36, y + 76), radius=41, outline=GOLD, width=3)
+    centre(link, lf, y + 8, GOLD)
+    y += 100
+    if s.get("small"):
+        sf, sl, ss = fit(d, s["small"], body_font, W - 2 * M, H - 60 - y, 30, 22, 1.3)
+        yy = max(y, H - 70 - len(sl) * ss * 1.3)
+        for ln in sl:
+            centre(ln, sf, yy, MUTED)
+            yy += ss * 1.3
+    return img
+
+
 RENDER = {"hook": slide_hook, "text": slide_text, "steps": slide_steps, "close": slide_close}
 
 
@@ -236,8 +507,13 @@ def main():
     photo = cover(Image.open(io.BytesIO(raw)))
     out = os.path.dirname(os.path.abspath(spec_path))
     slides = spec["slides"]
+    seed = os.path.basename(out)
+    pics = None if spec.get("pictures") == "none" else Pictures(spec, seed, local=os.environ.get("VS_TEST_PANEL_PHOTO"))
     for i, s in enumerate(slides, 1):
-        img = RENDER[s["type"]](photo, s, i, len(slides))
+        if s["type"] == "hook":
+            img = RENDER["hook"](photo, s, i, len(slides))
+        else:
+            img = RENDER[s["type"]](photo, s, i, len(slides), pics)
         assert img.size == (W, H)
         img.convert("RGB").save(os.path.join(out, f"{i:02d}.jpg"), "JPEG", quality=88, optimize=True, progressive=False)
     print(f"rendered {len(slides)} slides into {out}")
