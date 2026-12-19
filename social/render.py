@@ -259,7 +259,7 @@ def phone_panel(screen, bg, ph, phone_w=440, top=44):
 
 
 def picture_panel(pics, photo, s, kind, ph):
-    if kind in ("steps", "close") and not s.get("photo"):
+    if kind in ("steps", "close") and not s.get("photo") and not s.get("_photo_first"):
         return phone_panel(pics.screen(s, kind), photo, ph)
     return fade_panel(pics.photo(s), ph)
 
@@ -509,6 +509,12 @@ def main():
     slides = spec["slides"]
     seed = os.path.basename(out)
     pics = None if spec.get("pictures") == "none" else Pictures(spec, seed, local=os.environ.get("VS_TEST_PANEL_PHOTO"))
+    # only the last "steps" slide shows an app screen; earlier ones get a photo, so a post
+    # never runs phone, phone, phone
+    steps = [x for x in slides if x["type"] == "steps"]
+    for x in steps[:-1]:
+        if not x.get("screen"):
+            x["_photo_first"] = True
     for i, s in enumerate(slides, 1):
         if s["type"] == "hook":
             img = RENDER["hook"](photo, s, i, len(slides))
