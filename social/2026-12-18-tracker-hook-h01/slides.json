@@ -12,12 +12,14 @@
       "type": "text",
       "label": "Where they actually get hidden",
       "body": "1. Inside the bumpers\n2. Up inside the wheel arches\n3. Behind the number plate\n4. Boot and spare wheel well\n5. The port under the dashboard",
-      "note": "From real cases at valescan.app/news"
+      "note": "From real cases at valescan.app/news",
+      "photo": "https://images.unsplash.com/photo-1643701079732-3b1c7a797e3d"
     },
     {
       "type": "text",
       "label": "Two kinds, two checks",
-      "body": "AirTag-style tags use Bluetooth. Your phone can scan for them.\n\nGPS boxes with a SIM card use mobile data. No phone alert, no Bluetooth. Only a hands-on check finds those."
+      "body": "AirTag-style tags use Bluetooth. Your phone can scan for them.\n\nGPS boxes with a SIM card use mobile data. No phone alert, no Bluetooth. Only a hands-on check finds those.",
+      "photo": "https://images.unsplash.com/photo-1620787203332-208556f87858"
     },
     {
       "type": "steps",
