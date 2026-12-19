@@ -5352,6 +5352,170 @@
         "credit": "Joel Timothy on Unsplash",
         "creditUrl": "https://unsplash.com/photos/RPoB9HKNoTw"
       }
+    },
+    {
+      "slug": "airtag-found-moving-with-you-what-to-do",
+      "date": "2026-12-19",
+      "title": "\"AirTag Found Moving With You\": what the iPhone alert means and what to do next",
+      "description": "Your iPhone says an AirTag is moving with you. What the alert means, how to find the tag in minutes, how to see who it belongs to, and when to call the police.",
+      "kicker": "Tracker alerts",
+      "h1": "\"AirTag Found Moving With You\": what to do",
+      "intro": "Your iPhone has just told you an AirTag that isn't yours is travelling with you. Don't panic, and don't ignore it. Here's what the alert means and the five steps to take in the next ten minutes.",
+      "paragraphs": [
+        "What the alert means. Your iPhone has spotted an AirTag that is away from its owner and has been moving with you over time. It might be innocent: a family member's tag on shared keys, a borrowed car, a second-hand bag. Or someone may have hidden it to follow you. The alert can't tell the difference, so you have to check.",
+        "Step 1: make it beep. Tap the alert, tap Continue, then Play Sound. Listen in your bag, coat pockets, the car boot and under the seats. If your iPhone supports it, Find Nearby gives an arrow and distance to the tag. If Play Sound is missing, the tag may have moved away, be near its owner, or have changed its identity overnight.",
+        "Step 2: if you can't hear it, scan for it. Trackers are often hidden where sound doesn't carry: taped under a car, inside a bumper, sewn into a lining. ValeScan's Bluetooth scan lists the tags around you with signal strength, so you can walk towards the strongest signal and narrow down where it is.",
+        "Step 3: see who it belongs to. Hold the top of your iPhone against the white side of the AirTag and tap the notification. You'll see its serial number and the last four digits of the owner's phone number. Screenshot this before you do anything else.",
+        "Step 4: decide what to do with it. If you recognise it, that's your answer. If you don't, and especially if someone you're worried about could have planted it, keep the evidence. Turning off Bluetooth or Find My on your phone does NOT stop the owner seeing where the tag is. Apple's Instructions to Disable will stop it reporting, but that also tells you nothing more, so think about safety first.",
+        "Step 5: get help if you feel unsafe. Go somewhere public and call the police: 101, or 999 if you're in danger. Take the tag and its serial number; police can ask Apple for the owner's details. Being tracked without consent can be a stalking offence in the UK."
+      ],
+      "takeaways": [
+        "The alert means an AirTag away from its owner has been moving with you. It could be innocent or deliberate.",
+        "Tap the alert, then Continue, then Play Sound or Find Nearby to locate it.",
+        "Can't hear it? Hidden tags are often on cars. A Bluetooth scan with signal strength helps you home in.",
+        "Hold your iPhone against the AirTag to see its serial number. Screenshot it as evidence.",
+        "Turning off your Bluetooth doesn't stop the tag reporting. If you feel unsafe, call 101, or 999 in danger.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "Apple Support: What to do if you get an alert that an AirTag, set of AirPods or Find My network accessory is with you",
+          "url": "https://support.apple.com/en-in/HT212227"
+        }
+      ],
+      "relatedGuides": [
+        "unknown-tracker-alert-innocent-reasons-how-to-tell",
+        "found-a-tracker-on-my-car-what-to-do-uk"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1624204732809-9995dce9d77c",
+        "alt": "A hand holding a small round tracker tag",
+        "credit": "Mark Chan on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/person-holding-black-and-white-round-ornament-bMSE8HDpwlE"
+      }
+    },
+    {
+      "slug": "tracker-travelling-with-you-android-alert-what-to-do",
+      "date": "2026-12-19",
+      "title": "\"Tracker travelling with you\" on Android: what the alert means and what to do",
+      "description": "Your Android phone has flagged an unknown tracker moving with you. How to make it ring, how to scan for it, how long alerts last, and when to call the police.",
+      "kicker": "Tracker alerts",
+      "h1": "Android unknown tracker alert: what to do",
+      "intro": "Android phones now warn you when an unknown tracker, including an Apple AirTag, seems to be moving with you. If you've just had that alert, here's what it means and exactly what to do.",
+      "paragraphs": [
+        "What the alert means. Your phone has seen the same tracker near you in different places, while it was away from its owner. Android covers Apple AirTags and tags on Google's Find Hub network. It works on Android 6 and above.",
+        "Act quickly: alerts don't last. You get one alert per tracker per day, and alerts are deleted after 48 hours. Trackers separated from their owner can also change their ID, so the same tag may later look like a new one. Screenshot the alert and the map now.",
+        "Make it ring. Tap the alert, then Play sound. The owner isn't told. Tap it again to repeat. Search bags, coats, the car boot, under seats and around the wheel arches.",
+        "Scan again yourself. Open Settings, then Safety & emergency, then Unknown tracker alerts, then Scan now. It takes about ten seconds. On Android 11 and older it's under Google, then Personal & device safety.",
+        "Still can't find it? Tags hidden under cars or inside linings are hard to hear. ValeScan's Bluetooth scan shows nearby tags with signal strength so you can walk towards the strongest, and Tracker Watch logs devices over time to show whether one keeps turning up in different places.",
+        "If you feel unsafe. Airplane mode or turning off Bluetooth won't stop a tracker sharing its location. Go somewhere public and contact the police: 101, or 999 if you're in danger. Keep the tag and your screenshots as evidence."
+      ],
+      "takeaways": [
+        "The alert covers AirTags and Find Hub tags that seem to be moving with you, on Android 6 and above.",
+        "Alerts are deleted after 48 hours, so screenshot the alert and map straight away.",
+        "Tap Play sound to make it ring. Rescan in Settings, Safety & emergency, Unknown tracker alerts, Scan now.",
+        "For hidden tags, a scan with signal strength and a log over time shows where it is and whether it follows you.",
+        "Turning off Bluetooth won't stop it. If you feel unsafe, call 101, or 999 in danger.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        }
+      ],
+      "relatedGuides": [
+        "unknown-tracker-alert-innocent-reasons-how-to-tell",
+        "found-a-tracker-on-my-car-what-to-do-uk"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1793670031645-049b900328c1",
+        "alt": "A phone screen glowing beside a car's dashboard at night",
+        "credit": "shift on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/ppbNK5DdrIQ"
+      }
+    },
+    {
+      "slug": "unknown-accessory-detected-near-you-iphone-meaning",
+      "date": "2026-12-19",
+      "title": "\"Unknown Accessory Detected\" on iPhone: what it means and how to check it",
+      "description": "iPhone says an unknown accessory is near you. What this alert is, how it differs from the AirTag alert, and how to check whether you're being tracked.",
+      "kicker": "Tracker alerts",
+      "h1": "\"Unknown Accessory Detected\": what it means",
+      "intro": "\"Unknown Accessory Detected\" is one of the more confusing iPhone alerts. It isn't always an AirTag, and it isn't always sinister. Here's what it means and how to check.",
+      "paragraphs": [
+        "Which alert have you got? Apple uses different wording for different items. \"AirTag Found Moving With You\" means an AirTag. \"AirPods Detected\" (or Pro or Max) means someone's AirPods. A product name followed by \"Found Moving With You\" means another Find My accessory or a compatible Bluetooth tracker, such as some Tile or Chipolo tags.",
+        "\"Unknown Accessory Detected\" is the vaguer one. Apple says it appears for AirPods or other accessories, not AirTags, when the Find My app has trouble connecting to the item or to Apple's servers. So your phone knows something is moving with you, but can't say exactly what.",
+        "Try to make it play a sound. Tap the alert, tap Continue, then Play Sound if it's offered. If it isn't, the item may have moved away, be near its owner, or have changed its identity.",
+        "Scan for it. Because the alert gives so little detail, a Bluetooth scan helps. ValeScan lists the Bluetooth devices around you with signal strength, so you can see what's nearby and walk towards anything you don't recognise. Run it again in a different place: something that's still there after you've moved is worth looking for.",
+        "Check the usual hiding places. Bags you rarely empty, coat linings, a child's car seat, the car boot, under the seats and around the wheel arches and bumpers.",
+        "If it keeps happening, take it seriously. Repeated alerts after you've left the people and places it could belong to are a warning sign. Screenshot each alert, and if you feel unsafe call 101, or 999 in danger."
+      ],
+      "takeaways": [
+        "\"Unknown Accessory Detected\" usually means AirPods or another accessory Find My can't fully identify, not an AirTag.",
+        "Tap the alert, then Continue, then Play Sound if it's offered.",
+        "A Bluetooth scan with signal strength helps when the alert gives no detail. Rescan somewhere else to see if it follows you.",
+        "Check bags, coat linings, car seats, the boot, under seats and wheel arches.",
+        "Repeated alerts are a warning sign. Screenshot them and call 101, or 999 in danger.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "Apple Support: What to do if you get an alert that an AirTag, set of AirPods or Find My network accessory is with you",
+          "url": "https://support.apple.com/en-in/HT212227"
+        }
+      ],
+      "relatedGuides": [
+        "unknown-tracker-alert-innocent-reasons-how-to-tell",
+        "found-a-tracker-on-my-car-what-to-do-uk"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1644794472051-36d154dfe487",
+        "alt": "A person holding a phone in their hand",
+        "credit": "Clay Banks on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-person-holding-a-cell-phone-in-their-hand-kpmwxeDoNR4"
+      }
+    },
+    {
+      "slug": "airpods-detected-moving-with-you-not-mine",
+      "date": "2026-12-19",
+      "title": "\"AirPods Detected\" but they're not yours? What the alert means",
+      "description": "Your iPhone says AirPods are moving with you, but they aren't yours. Why it happens, whether AirPods can be used to track you, and how to check.",
+      "kicker": "Tracker alerts",
+      "h1": "\"AirPods Detected\" and they're not yours",
+      "intro": "An \"AirPods Detected\" alert when you don't own AirPods, or yours are in your ears, is unsettling. Usually it's harmless. Occasionally it isn't. Here's how to tell.",
+      "paragraphs": [
+        "Why you get it. Your iPhone has seen someone else's AirPods away from their owner and moving with you over time. Apple shows \"AirPods Detected\", \"AirPods Pro Detected\" or \"AirPods Max Detected\" depending on the model.",
+        "The innocent explanations. A family member's AirPods in a shared car or bag. A long journey next to someone, on a train, coach or plane, whose AirPods travel with you. A second-hand item with a case still inside.",
+        "Can AirPods be used to track someone? They can be located through Find My like an AirTag, and newer AirPods Pro charging cases also play a sound when separated from their owner and moved. They're less common as a tracking tool than AirTags or GPS trackers, but it does happen, so check.",
+        "Make it play a sound. Tap the alert, tap Continue, then Play Sound. Newer AirPods Pro cases can also be found with Find Nearby on supported iPhones.",
+        "Scan the area. ValeScan's Bluetooth scan shows the devices around you with signal strength, so you can see whether the AirPods are close and walk towards them. If the alert keeps returning in different places, that's the pattern to worry about.",
+        "If you feel unsafe. Keep screenshots, go somewhere public and call 101, or 999 if you're in danger."
+      ],
+      "takeaways": [
+        "\"AirPods Detected\" means someone else's AirPods, away from their owner, have been moving with you.",
+        "Most cases are innocent: shared cars and bags, long journeys beside the same person, second-hand items.",
+        "AirPods can be located through Find My, so check: tap the alert, then Continue, then Play Sound.",
+        "A Bluetooth scan with signal strength shows whether they're close. Repeated alerts in different places are the warning sign.",
+        "If you feel unsafe, call 101, or 999 in danger.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "Apple Support: What to do if you get an alert that an AirTag, set of AirPods or Find My network accessory is with you",
+          "url": "https://support.apple.com/en-in/HT212227"
+        }
+      ],
+      "relatedGuides": [
+        "unknown-tracker-alert-innocent-reasons-how-to-tell",
+        "found-a-tracker-on-my-car-what-to-do-uk"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1769542300531-2f9bf965260c",
+        "alt": "A crowded outdoor music festival with a stage",
+        "credit": "Tanya Prodaan on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-crowded-outdoor-music-festival-with-a-stage-KycDD2l0Uqk"
+      }
     }
   ]
 }
