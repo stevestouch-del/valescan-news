@@ -1297,6 +1297,82 @@
    "desc": "An Isle of Wight man put a tracker on a car he wrongly thought was someone else's, and admitted stalking. Why any car can be tracked, and how to check yours.",
    "link": "https://valescan.app/news/tracker-put-on-wrong-car-isle-of-wight-stalking-community-order/",
    "photo": "https://images.unsplash.com/photo-1760278357611-0c06ab1ded5b"
+  },
+  {
+   "id": "l38",
+   "type": "list",
+   "slug": "airtag-found-moving-with-you-what-to-do",
+   "kicker": "iPhone alert",
+   "headline": "\"AirTag Found Moving With You\": what to do",
+   "items": [
+    "Don't panic, and don't ignore it",
+    "Tap the alert, then Continue",
+    "Play Sound or Find Nearby to locate it",
+    "Can't hear it? Check the car, bags and coat",
+    "Hold your iPhone to it and screenshot the serial"
+   ],
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "\"AirTag Found Moving With You\": what to do next",
+   "desc": "Your iPhone says an AirTag is moving with you. What the alert means, how to find the tag in minutes, and when to call the police.",
+   "link": "https://valescan.app/news/airtag-found-moving-with-you-what-to-do/",
+   "photo": "https://images.unsplash.com/photo-1624204732809-9995dce9d77c"
+  },
+  {
+   "id": "l39",
+   "type": "list",
+   "slug": "tracker-travelling-with-you-android-alert-what-to-do",
+   "kicker": "Android alert",
+   "headline": "Android says a tracker is moving with you?",
+   "items": [
+    "Screenshot the alert and map straight away",
+    "Alerts are deleted after 48 hours",
+    "Tap Play sound to make it ring",
+    "Rescan: Safety & emergency, Unknown tracker alerts",
+    "Check the car and bags, then report it"
+   ],
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "Android unknown tracker alert: what to do",
+   "desc": "Your Android phone has flagged an unknown tracker moving with you. How to make it ring, how to scan for it, and when to call the police.",
+   "link": "https://valescan.app/news/tracker-travelling-with-you-android-alert-what-to-do/",
+   "photo": "https://images.unsplash.com/photo-1793670031645-049b900328c1"
+  },
+  {
+   "id": "l40",
+   "type": "list",
+   "slug": "trackers-behind-number-plates-wheel-wells-police-warning-canada",
+   "kicker": "Police warning",
+   "headline": "Where police say trackers are hidden on cars",
+   "items": [
+    "Behind the number plates",
+    "Inside the wheel arches",
+    "Under the bumpers",
+    "Around the tow bar",
+    "Found one? Photograph it and don't switch it off"
+   ],
+   "board": "Car Security & Anti-Theft",
+   "title": "Trackers hidden behind number plates: where to check your car",
+   "desc": "Police have warned that smart trackers are being hidden behind number plates and in wheel wells. Where they turn up, and the quick checks that help.",
+   "link": "https://valescan.app/news/trackers-behind-number-plates-wheel-wells-police-warning-canada/",
+   "photo": "https://images.unsplash.com/photo-1576957911110-800b892d713e"
+  },
+  {
+   "id": "l41",
+   "type": "list",
+   "slug": "can-someone-listen-to-me-in-my-car-trackers-with-microphones",
+   "kicker": "Car bugged?",
+   "headline": "Can someone listen to you in your car?",
+   "items": [
+    "Some cheap GPS trackers have microphones",
+    "Check the OBD port, USB and 12V sockets",
+    "Look behind trim and under the seats",
+    "Check who's linked to your car's app",
+    "Ask your dealer who has access"
+   ],
+   "board": "Car Security & Anti-Theft",
+   "title": "Is my car bugged? Trackers with microphones and how to check",
+   "desc": "Some cheap GPS trackers can record or stream sound, and car apps can share more than location. How to check your car.",
+   "link": "https://valescan.app/news/can-someone-listen-to-me-in-my-car-trackers-with-microphones/",
+   "photo": "https://images.unsplash.com/photo-1584310881889-93bc9c4577ff"
   }
  ]
 }
