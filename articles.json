@@ -5313,6 +5313,45 @@
         "credit": "Diego Romeo on Unsplash",
         "creditUrl": "https://unsplash.com/photos/rt2yrfIHl5c"
       }
+    },
+    {
+      "slug": "trackers-behind-number-plates-wheel-wells-police-warning-canada",
+      "date": "2026-12-19",
+      "title": "Trackers behind number plates and in wheel wells: police warning",
+      "description": "Canadian police warned that smart trackers were being hidden on cars and in belongings without owners knowing. Where they turn up, and the quick checks that help.",
+      "kicker": "Bluetooth trackers",
+      "h1": "The trackers hiding behind number plates",
+      "intro": "Most of us never look behind our own number plate. Police in Canada have warned that it's one of the places smart trackers are being hidden, and their advice on what to do if you find one works just as well in the UK.",
+      "paragraphs": [
+        "In August 2026, Waterloo Regional Police Service in Ontario warned the public about smart trackers being placed on vehicles and personal belongings without the owner's knowledge, CP24 reported. Police said they were increasingly seeing unidentified trackers turn up.",
+        "The places police listed are worth knowing: under vehicles, behind licence plates, inside trailer hitch assemblies, within wheel wells, and among belongings in or around the car. A technology analyst quoted in the report added that a tracker could just as easily be slipped into someone's bag or jacket.",
+        "The police advice was simple. Contact the police as soon as possible, and try not to handle, remove or switch off the device. Note when and where you found it, and tell officers anything that might explain why it was put there. An officer explained that the device itself may hold information that helps the investigation. Police also suggested checking your car and belongings from time to time.",
+        "A public safety analyst in the same report added a sensible point for drivers: if you find a tracker while you're out, pull over somewhere safe, well lit and busy, and call the police from there.",
+        "The lesson for UK drivers is that the outside of a car offers plenty of spots you never see day to day. A quick look with a torch, alongside a phone check, takes a few minutes and tells you far more than either on its own."
+      ],
+      "takeaways": [
+        "Every so often, look behind your number plates, inside the wheel arches, under the bumpers and around any tow bar, using a torch. Check the bags and coat pockets you carry every day too.",
+        "Use your phone as well. iPhone and Android both give unknown-tracker alerts, and ValeScan, the tracker and camera check built by a counter-surveillance professional, helps you check with a Bluetooth scan, Tracker Watch for a tag that keeps turning up with you, and a magnetometer close-up check. It's honest about its limits, with no ads, no account and no weekly subscription trap. A GPS tracker that only uses mobile data, or anything switched off, may not show up on any phone scan.",
+        "If you spot something while you're out driving, don't stop on a quiet road. Pull over somewhere safe, well lit and busy first.",
+        "If you find something, photograph it where it is and don't remove or switch it off, as it may hold evidence. Note when and where you found it, get somewhere safe, then report it to the police on 101. If you're in danger, call 999.",
+        "If you think someone is tracking you, the National Stalking Helpline can help on 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "CP24: Police warn about misused smart trackers after unknown devices found on belongings, cars (August 2026)",
+          "url": "https://www.cp24.com/news/canada/2026/08/17/police-warn-about-misused-smart-trackers-after-unknown-devices-found-on-belongings-cars/"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1576957911110-800b892d713e",
+        "alt": "Close-up of a car's bumper and wheel",
+        "credit": "Joel Timothy on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/RPoB9HKNoTw"
+      }
     }
   ]
 }
