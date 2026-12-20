@@ -5516,6 +5516,61 @@
         "credit": "Tanya Prodaan on Unsplash",
         "creditUrl": "https://unsplash.com/photos/a-crowded-outdoor-music-festival-with-a-stage-KycDD2l0Uqk"
       }
+    },
+    {
+      "slug": "what-does-a-gps-tracker-look-like",
+      "date": "2026-12-20",
+      "title": "What does a GPS tracker look like? Shapes, sizes and hiding spots",
+      "description": "Most car trackers are a small black box with a magnet, a plug-in unit in the diagnostic port, a wired module behind the dash, or a coin-sized tag like an AirTag. Here's how to spot each one.",
+      "kicker": "Car trackers",
+      "h1": "What does a GPS tracker look like?",
+      "intro": "Most trackers found on cars fall into four types: a small black box stuck on with a magnet, a plug-in unit in the car's diagnostic (OBD) port, a module wired into the car's power, or a coin-sized Bluetooth tag such as an AirTag. None of them looks dramatic. Usually it's a plain plastic shape that simply doesn't belong there.",
+      "paragraphs": [
+        "The magnetic box. This is the type most people picture. Motoring guides describe it as a small box roughly 8 to 10 cm long, about 5 cm wide and about 2.5 cm thick, with one magnetic side so it sticks to bare metal. It runs on its own battery, so there are no wires, and some have a small light or antenna. Expect it to be dirty if it's been under a car for a while. In one Kent case, a box held on by magnets under a car was found flashing and beeping when a garage opened it. Common spots are wheel arches (often behind the plastic liners), inside bumpers where there's room, the underside, and the boot and spare-wheel well.",
+        "Plug-in and wired trackers. An OBD tracker is a small plastic block plugged into the diagnostic port under the driver's side of the dashboard; it's powered by the car, so it never needs charging, but it's one of the easier ones to see because the port is in the open. Hardwired trackers are small modules tapped into the car's wiring, usually somewhere under the dash. Tell-tale signs are wiring that looks newer or neater than the rest, loose or scuffed trim panels, and a battery that drains faster than it used to. None of those signs proves a tracker on its own; they just tell you where to look harder.",
+        "Tags like AirTags, SmartTags and Tiles. These aren't true GPS trackers, but they're cheap and widely misused to follow cars. Apple's current AirTag is a disc about 32 mm across and 8 mm thick, weighing under 12 g, so it hides easily. The RAC has reported car criminals using tags \"as small as a coin\", and advises checking wheel arches, fuel caps and roof linings. They work by being picked up by nearby phones, which is why your own phone can often detect them too.",
+        "What a phone can and can't spot. A Bluetooth scan can pick up tags like AirTags while they're switched on and nearby. Your phone's magnetic sensor can help point to a magnet-mounted box at very close range. But a GPS tracker that only uses mobile data, a wired module, or anything switched off won't show up in a phone scan, so the physical search still matters. ValeScan, the tracker and camera check built by a counter-surveillance professional, is honest about those limits, with no ads, no account and no weekly subscription trap.",
+        "Doing the check in ValeScan. Open Check my vehicle and choose Guided Search (10 to 20 minutes) or the shorter Quick Search (3 to 5 minutes). The guided check starts outside with a walk-around, then the External physical search step takes you through six areas: wheel arches, front and rear bumpers, accessible underside edges, engine bay boundaries, the boot exterior and spare-wheel area, and recently disturbed exterior trim. Each area lists what to look for (extra wiring, non-standard sensors or modules, fresh marks or tool damage, unusual fittings or brackets), has a torch button and example images, and lets you mark it Checked or Flag for review. Then run the Bluetooth Scan: it lists nearby devices as known or unknown, can tag something like an unidentified Apple Find My accessory as a tracker indicator, and Start Active Hunt uses live signal strength to help you close in on it. Park safely first and never look underneath a car that isn't secure or is near traffic."
+      ],
+      "takeaways": [
+        "Look for a plain box with a magnet in the wheel arches, bumpers, underside and spare-wheel well, and check the OBD port under the driver's side of the dashboard for anything plugged in.",
+        "Under the dash, look for wiring that looks newer than the rest and loose or scuffed panels.",
+        "Run a Bluetooth scan for AirTag-style tags, but remember a phone can't see mobile-data-only GPS trackers, wired units or anything switched off.",
+        "If you find something, photograph it in place and don't remove it. Get somewhere safe and report it to the police on 101, or call 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download."
+      ],
+      "sources": [
+        {
+          "name": "YourMechanic: How to find a GPS tracker in your vehicle",
+          "url": "https://www.yourmechanic.com/article/how-to-find-a-tracker-hidden-in-your-car"
+        },
+        {
+          "name": "Jalopnik: How to find a hidden tracking device on your car",
+          "url": "https://jalopnik.com/2164721/how-to-find-hidden-tracking-device-car/"
+        },
+        {
+          "name": "Apple Support: AirTag (2nd generation) technical specifications",
+          "url": "https://support.apple.com/en-gb/126203"
+        },
+        {
+          "name": "RAC: Car criminals using cheap tracking devices to target drivers",
+          "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
+        },
+        {
+          "name": "Kent Online: Woman finds tracker device placed on her car",
+          "url": "https://www.kentonline.co.uk/medway/news/woman-finds-tracker-device-placed-on-prized-audi-268002/"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1730461747788-ced66cb36434",
+        "alt": "A car raised on a lift in a garage, showing its underside",
+        "credit": "Mathias Reding on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/0OPC0-DfEbM"
+      }
     }
   ]
 }
