@@ -12,12 +12,14 @@
       "type": "text",
       "label": "What happened",
       "body": "A holiday cottage owner hid a motion-triggered camera in the alarm clock beside the main bed.\n\nA guest noticed something odd about the clock, found a memory card and called the police.\n\nHe was jailed for 12 months.",
-      "note": "Source: Yorkshire Post"
+      "note": "Source: Yorkshire Post",
+      "photo": "https://images.unsplash.com/photo-1754487436530-11d3140ec634"
     },
     {
       "type": "text",
       "label": "Why it matters",
-      "body": "It recorded to a memory card. No Wi-Fi, so no network scan would find it.\n\nThe only way was to look closely at the clock."
+      "body": "It recorded to a memory card. No Wi-Fi, so no network scan would find it.\n\nThe only way was to look closely at the clock.",
+      "photo": "https://images.unsplash.com/photo-1631844820560-9140085ffc5f"
     },
     {
       "type": "steps",
