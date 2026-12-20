@@ -1373,6 +1373,44 @@
    "desc": "Some cheap GPS trackers can record or stream sound, and car apps can share more than location. How to check your car.",
    "link": "https://valescan.app/news/can-someone-listen-to-me-in-my-car-trackers-with-microphones/",
    "photo": "https://images.unsplash.com/photo-1584310881889-93bc9c4577ff"
+  },
+  {
+   "id": "l42",
+   "type": "list",
+   "slug": "what-does-a-gps-tracker-look-like",
+   "kicker": "Car check",
+   "headline": "What does a GPS tracker look like?",
+   "items": [
+    "A small black box stuck on with a magnet",
+    "A plug-in unit in the OBD port under the dash",
+    "A module wired into the car's power",
+    "A coin-sized tag like an AirTag",
+    "Usually just a plain shape that doesn't belong"
+   ],
+   "board": "Car Security & Anti-Theft",
+   "title": "What does a GPS tracker look like? The 4 types found on cars",
+   "desc": "Most car trackers are a magnetic black box, a plug-in OBD unit, a wired module or a coin-sized tag. How to spot each one.",
+   "link": "https://valescan.app/news/what-does-a-gps-tracker-look-like/",
+   "photo": "https://images.unsplash.com/photo-1730461747788-ced66cb36434"
+  },
+  {
+   "id": "l43",
+   "type": "list",
+   "slug": "phone-magnetic-sensor-find-hidden-devices-how-it-works",
+   "kicker": "Phone trick",
+   "headline": "Use your phone's compass sensor to find hidden devices",
+   "items": [
+    "Your phone's magnetometer senses magnets and steel",
+    "It can point to magnet-mounted GPS trackers",
+    "Metal causes false alarms, so compare similar spots",
+    "Move slowly and keep the phone at the same angle",
+    "Never trust a single reading on its own"
+   ],
+   "board": "Car Security & Anti-Theft",
+   "title": "How to use your phone's magnetic sensor to find hidden devices",
+   "desc": "Every phone has a magnetometer for its compass. Used the right way it can point you to magnets and electronics hidden in a car or room.",
+   "link": "https://valescan.app/news/phone-magnetic-sensor-find-hidden-devices-how-it-works/",
+   "photo": "https://images.unsplash.com/photo-1761084785896-dd93f20dae5c"
   }
  ]
 }
