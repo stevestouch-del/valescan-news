@@ -5640,7 +5640,7 @@
       "h1": "How cheap are Bluetooth trackers now?",
       "intro": "Very cheap. On 21 December 2026, AliExpress UK listed tags that work with Apple's Find My network from £1.84 each, and four-packs on Amazon UK have sold for £9.99, about £2.50 a tag. An Apple AirTag is £29. Most people buy these for keys and luggage, but the price means anyone can afford to hide one, and that's worth knowing.",
       "paragraphs": [
-        "What we found. We checked prices on 21 December 2026. On AliExpress UK, sorted by price, a Find My-compatible mini tag was listed from £1.84, and a similar tag with more than 7,000 sales from £1.93. The best-selling Find My tag, with more than 30,000 sales, was listed from £7.25 for one or four. Listings show a \"from\" price for the cheapest option, so colour, quantity and postage can change it. On Amazon UK, deal sites recorded four-packs of Find My tags at £9.99 in August and October 2026. On the high street, Lidl sold its Tronic Smart Tag, which works with both Apple Find My and Google Find Hub, for £4.99 with Lidl Plus, and Tesco lists a Find My tag at £8. Apple's own AirTag, updated in January 2026, is £29, or £99 for four.",
+        "What we found. We checked prices on 21 December 2026. On AliExpress UK, sorted by price, tags that work with Apple's Find My network were listed from £1.84 each. Listings show a \"from\" price for the cheapest option, so colour, quantity and postage can change it. On Amazon UK, deal sites recorded four-packs of Find My tags at £9.99 in 2026, about £2.50 a tag. On the high street, Lidl sold its Tronic Smart Tag, which works with both Apple Find My and Google Find Hub, for £4.99 with Lidl Plus. Apple's own AirTag, updated in January 2026, is £29, or £99 for four.",
         "Why the price matters. These tags don't have GPS or a SIM. They send out a small Bluetooth signal, and any passing iPhone (or Android phone, for Find Hub tags) quietly reports where it is to the owner. In a town, on a motorway or at a campsite, that's often enough to follow something on a map. A few years ago a hidden GPS tracker meant a device costing tens of pounds plus a SIM contract. Now the price of a coffee buys four of them, and the coin battery lasts about a year.",
         "Who should think about it. A van full of tools parked outside a house overnight. A caravan or motorhome in storage. A car, a horse box, a boat or a watch worth stealing. A tag slipped into a bag or a car can show a thief where something is kept, or show someone where you live and go. Police figures gathered by ITV News from 14 UK forces found GPS trackers recorded in 52 stalking and coercive control cases in 2018 and 217 in 2023. That's a small share of all cases, and most tags are bought for innocent reasons, but it is why the built-in safeguards matter.",
         "What protects you already. Apple and Google build alerts for unknown trackers into iPhones and Android phones, and tags certified for Find My or Find Hub are meant to trigger them and to beep after a while away from their owner. Those safeguards have gaps. Alerts can take hours to appear, a phone with Bluetooth or notifications switched off won't show them, and some people remove the speaker so the tag stays silent. Alerts also only help the person carrying the tag: no one is notified about a tag hidden in an empty van, caravan or boat.",
@@ -5660,24 +5660,12 @@
           "url": "https://www.aliexpress.com/w/wholesale-find-my-tracker-4-pack.html?SortType=price_asc"
         },
         {
-          "name": "AliExpress UK: Find My tracker search, sorted by orders (checked 21 December 2026)",
-          "url": "https://www.aliexpress.com/w/wholesale-find-my-tracker.html?SortType=total_tranpro_desc"
-        },
-        {
           "name": "HotUKDeals: Smart Tracker Tag 4-pack, Apple Find My, £9.99 (Amazon UK)",
           "url": "https://www.hotukdeals.com/deals/smart-tracker-tag-bluetooth-ltem-finder-4-pack-key-finder-locator-compatible-with-apple-find-my-ios-only-4942074"
         },
         {
-          "name": "HotUKDeals: VOCOlinc 4-pack Find My tracker tags, £9.99 (Amazon UK)",
-          "url": "https://www.hotukdeals.com/deals/vocolinc-key-finder-4-pack-smart-air-tracker-tag-compatible-with-apple-find-my-app-with-voucher-sold-by-easelife-tech-fba-4976089"
-        },
-        {
           "name": "HotUKDeals: Tronic Smart Tag (Find My and Find Hub), £4.99 at Lidl",
           "url": "https://www.hotukdeals.com/deals/tronic-smart-tag-finder-supports-apple-find-my-and-google-find-hub-ps499-with-lidl-app-4894349"
-        },
-        {
-          "name": "Tesco: Status Smart World Tag (Apple Find My)",
-          "url": "https://www.tesco.com/shop/en-GB/products/323424552"
         },
         {
           "name": "Apple Newsroom UK: Apple introduces new AirTag (January 2026)",
@@ -5686,10 +5674,6 @@
         {
           "name": "ITV News: GPS tracker cases in stalking and coercive control rose 317% (April 2024)",
           "url": "https://www.itv.com/news/2024-04-02/airtags-become-weapon-of-choice-of-stalkers-and-abusers-as-cases-rocket"
-        },
-        {
-          "name": "Six Colors: Silencing AirTags enables stalkers and domestic violence (October 2026)",
-          "url": "https://sixcolors.com/post/2026/10/silencing-airtags-enables-stalkers-and-domestic-violence/"
         }
       ],
       "relatedGuides": [
