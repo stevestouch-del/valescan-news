@@ -1411,6 +1411,44 @@
    "desc": "Every phone has a magnetometer for its compass. Used the right way it can point you to magnets and electronics hidden in a car or room.",
    "link": "https://valescan.app/news/phone-magnetic-sensor-find-hidden-devices-how-it-works/",
    "photo": "https://images.unsplash.com/photo-1761084785896-dd93f20dae5c"
+  },
+  {
+   "id": "l44",
+   "type": "list",
+   "slug": "how-to-tell-if-a-mirror-is-two-way",
+   "kicker": "Mirror check",
+   "headline": "Is that mirror two-way? Better tests than your fingernail",
+   "items": [
+    "Check how it's fitted: is it set into the wall?",
+    "Knock on it and listen for a hollow sound",
+    "Lights off, cup your hands to the glass",
+    "Shine a torch in and compare with a mirror you trust",
+    "Then check smoke alarms, clocks and chargers"
+   ],
+   "board": "Hidden Camera Detection Tips",
+   "title": "How to tell if a mirror is two-way (the fingernail test isn't enough)",
+   "desc": "The fingernail test isn't reliable. A two-way mirror needs a dark room behind it, so the light, torch and knock tests tell you far more.",
+   "link": "https://valescan.app/news/how-to-tell-if-a-mirror-is-two-way/",
+   "photo": "https://images.unsplash.com/photo-1613849925352-96348d26bc51"
+  },
+  {
+   "id": "l45",
+   "type": "list",
+   "slug": "how-cheap-are-bluetooth-trackers-now-under-2-pounds",
+   "kicker": "Under £2",
+   "headline": "Tracker tags now cost less than a coffee",
+   "items": [
+    "Find My tags listed from £1.84 each online",
+    "Four-packs have sold for about £2.50 a tag",
+    "No GPS or SIM: they use nearby phones",
+    "Phone alerts only warn the person carrying one",
+    "So check vans, cars, caravans and bags yourself"
+   ],
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "Bluetooth tracker tags now cost under £2: why it matters",
+   "desc": "Find My tracker tags now sell for under £2 online. What that means for vans, cars, caravans and personal safety, and how to check.",
+   "link": "https://valescan.app/news/how-cheap-are-bluetooth-trackers-now-under-2-pounds/",
+   "photo": "https://images.unsplash.com/photo-1620787259628-39a4d9937bac"
   }
  ]
 }
