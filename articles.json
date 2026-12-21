@@ -5582,6 +5582,54 @@
         "credit": "Mathias Reding on Unsplash",
         "creditUrl": "https://unsplash.com/photos/0OPC0-DfEbM"
       }
+    },
+    {
+      "slug": "how-to-tell-if-a-mirror-is-two-way",
+      "date": "2026-12-21",
+      "title": "How to tell if a mirror is two-way: the tests that actually work",
+      "description": "The fingernail test isn't reliable. A two-way mirror only works with a dark room behind it, so the light, torch and knock tests tell you far more. Here's how to check in a few minutes.",
+      "kicker": "Hidden cameras",
+      "h1": "How do you tell if a mirror is two-way?",
+      "intro": "Don't rely on the fingernail test alone. A two-way mirror only works when the room behind it is much darker than yours, so the better checks are about light: turn your lights off, cup your hands to the glass, shine a torch into it, and knock to hear whether it sounds hollow.",
+      "paragraphs": [
+        "How a two-way mirror works. It's glass with a very thin reflective coating that bounces back only part of the light and lets the rest through. On the bright side you see your reflection; from a dark room behind, someone can see through. The trick depends entirely on lighting. Glass.com puts the reflective side at about 10 times brighter than the viewing side, and if both sides are equally lit, people on each side can see the other. That's why the light tests below work, and why a two-way mirror has to be fitted into a wall with a space behind it rather than simply hung on one.",
+        "Why the fingernail test isn't enough. The idea is that on a normal mirror there's a small gap between your nail and its reflection, because the silvering sits behind the glass, while on a two-way mirror the nail touches its reflection. Fact-checkers at Africa Check and Lead Stories found it often works but can mislead both ways. Some ordinary mirrors are \"first surface\" mirrors with the coating on the front, so they show no gap, and polished metal shows no gap either. Some two-way mirrors are mounted behind another sheet of glass, so they do show a gap. Use it as one clue, never as the answer.",
+        "The checks that tell you more. First, look at how the mirror is fitted: one set into the wall is worth a closer look, one hanging on a hook or fixed onto the surface is much less likely to have a viewing space behind it. Knock on it: a hollow sound can mean a space behind, a solid one suggests it's mounted on the wall. Turn the room lights off, press your face to the glass and cup your hands round your eyes to block the light; if there's a lit space behind, you may see into it. Shine a phone torch at the glass and see whether light passes through. Finally, compare it with another mirror you trust: a two-way mirror usually looks a little dimmer.",
+        "What a phone can and can't help with. A two-way mirror isn't the only way a room can be watched: small cameras can be hidden in everyday objects, so check the room as well as the mirror. ValeScan, the tracker and camera check built by a counter-surveillance professional, helps you do that, and it's honest about its limits, with no ads, no account and no weekly subscription trap. A phone can't see through a mirror, and it can't find a camera that only records to a memory card and has no lens on your side, a wired device, or anything switched off. Looking for lens reflections helps, but a reflection isn't proof of a camera.",
+        "Doing the room check in ValeScan. Open Room check and work through the guided steps; your progress is saved as you go. Before you scan, Prepare your phone reminds you to remove magnetic cases and keep a steady grip. The Bluetooth step (Start Bluetooth scan) looks for unfamiliar devices in range, and the Magnetic check shows a live 0 to 100 response as you move slowly round accessible areas. Look for lens reflections opens Lens search, so you can inspect one object at a time with the camera from different angles; use it on the frame and edges around a mirror too. The final physical check lists smoke alarms and detectors, sockets and chargers, clocks and lamps, ceiling and wall pinholes and the undersides of furniture, each with Checked or Flag for review, and the last screen lets you review flagged observations, notes and photos. On Android, the Wi-Fi check also lists nearby networks and flags unfamiliar device names."
+      ],
+      "takeaways": [
+        "Don't trust the fingernail test on its own: some normal mirrors fail it and some two-way mirrors pass it.",
+        "Check how the mirror is fitted, knock for a hollow sound, then turn the lights off and cup your hands to the glass to look for a lit space behind it.",
+        "Shine a phone torch into the glass and compare its brightness with a mirror you trust.",
+        "Check the rest of the room too, especially smoke alarms, clocks, chargers and small holes.",
+        "If you find something, don't touch it. Photograph it in place, leave and get somewhere safe, then report it to the police on 101, or call 999 if you're in danger. Tell the host, hotel or venue as well.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download."
+      ],
+      "sources": [
+        {
+          "name": "Africa Check: Finger test won't always tell the difference between real and two-way mirrors",
+          "url": "https://africacheck.org/fact-checks/fbchecks/no-space-leave-place-finger-test-wont-always-tell-difference-between-real-and"
+        },
+        {
+          "name": "Lead Stories: Fact check on the hotel mirror test",
+          "url": "https://leadstories.com/hoax-alert/2022/09/fact-check-this-test-of-hotel-mirror-does-not-conclusively-demonstrate-if-it-is-2-way-mirror.html"
+        },
+        {
+          "name": "Mental Floss: How do two-way mirrors work?",
+          "url": "https://www.mentalfloss.com/technology/how-do-two-way-mirrors-work"
+        }
+      ],
+      "relatedGuides": [
+        "check-hotel-room-for-hidden-cameras",
+        "hidden-camera-detector"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1613849925352-96348d26bc51",
+        "alt": "A white bathroom sink beneath a wall mirror",
+        "credit": "Zac Gudakov on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/d5yfKfMSk9o"
+      }
     }
   ]
 }
