@@ -1468,6 +1468,38 @@
    "desc": "Since 26 November 2026, courts in England and Wales can impose stalking protection orders directly. What changed, and what it means if you have been tracked.",
    "link": "https://valescan.app/news/stalking-protection-orders-new-court-powers-uk-explained/",
    "photo": "https://images.unsplash.com/photo-1780396070926-5abdd2a7928a"
+  },
+  {
+   "id": "c47",
+   "type": "case",
+   "slug": "ucl-study-spy-device-detectors-miss-most-hidden-devices",
+   "kicker": "UCL study, 2026",
+   "headline": "Bug detectors still missed most hidden devices",
+   "sub": "Researchers tested 19 consumer detectors. People using them missed 58.8% of hidden devices. Bluetooth tracker apps did better, missing 27.6%.",
+   "board": "Hidden Camera Detection Tips",
+   "title": "Do bug detectors work? What a 2026 UCL study found",
+   "desc": "UCL researchers tested 19 consumer bug and camera detectors. People using them still missed 58.8% of hidden devices. What the study found, and how to check properly.",
+   "link": "https://valescan.app/news/ucl-study-spy-device-detectors-miss-most-hidden-devices/",
+   "photo": "https://images.unsplash.com/photo-1789391347944-19c96ae7a5bb"
+  },
+  {
+   "id": "l47",
+   "type": "list",
+   "slug": "how-to-find-a-hidden-airtag-car-bag-coat",
+   "kicker": "AirTag check",
+   "headline": "How to find a hidden AirTag",
+   "items": [
+    "Got an alert? Tap Play Sound or Find Nearby",
+    "No sound? Bluetooth scan, walk to the strongest signal",
+    "Bags and coats: feel linings and hems for a 32 mm disc",
+    "Cars: seats, boot, spare wheel, arches, bumpers",
+    "Found one? Photograph it in place and call 101"
+   ],
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "How to find a hidden AirTag in a car, bag or coat",
+   "desc": "Make it play a sound if your phone lets you, follow the Bluetooth signal, then search by hand. Where a hidden AirTag tends to be, and what to do if you find one.",
+   "link": "https://valescan.app/news/how-to-find-a-hidden-airtag-car-bag-coat/",
+   "photo": "https://images.unsplash.com/photo-1575032617751-6ddec2089882"
   }
  ]
 }
