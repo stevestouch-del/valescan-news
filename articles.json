@@ -5686,6 +5686,63 @@
         "credit": "Daniel Romero on Unsplash",
         "creditUrl": "https://unsplash.com/photos/7Oxnu9lcVD0"
       }
+    },
+    {
+      "slug": "how-to-find-a-hidden-airtag-car-bag-coat",
+      "date": "2026-12-22",
+      "title": "How to find a hidden AirTag in your car, bag or coat: where to look",
+      "description": "Make it play a sound if your phone lets you, follow the Bluetooth signal, then search by hand. Here's where a hidden AirTag tends to be in a car, bag or coat, and what to do if you find one.",
+      "kicker": "AirTags",
+      "h1": "How do you find a hidden AirTag?",
+      "intro": "Use your phone to get close, then your hands to finish the job. If your phone has shown a tracker alert, open it and tap Play Sound. If there's no alert or no sound, run a Bluetooth scan, move towards the strongest signal, then check pockets, linings, seats, wheel arches and bumpers one at a time.",
+      "paragraphs": [
+        "Start with what your phone can already do. On an iPhone, open the \"AirTag Found Moving With You\" alert, tap Continue, then Play Sound. If your iPhone supports Find Nearby, it shows the distance and direction to the tag. You can look back at past alerts in the Find My app under Items, then Items Detected With You. On Android 6.0 or later, go to Settings, Safety & emergency, Unknown tracker alerts, then Scan now; it takes about 10 seconds. If a tracker shows up, Play sound makes it chime, and Google says the owner isn't told. If the sound option is missing, Apple says the tag may have left, may be near its owner, or may have changed its identifier overnight. No alert doesn't prove there's no tag: alerts only come once a tag away from its owner has been moving with you for a while.",
+        "Where to look in a bag or coat. An AirTag is a smooth disc about 32 mm across and 8 mm thick, roughly the size of a large coin but thicker. Empty the bag completely, then feel it rather than just looking. Go through every pocket and compartment, including the ones you never use, and press along the lining and base for a hard, round lump. Look for a small slit or stitching that doesn't match. With a coat, check inside pockets, the hood and collar, then run the lining and hem between your fingers. Check anything you've borrowed or been given recently too.",
+        "Where to look in a car. Start inside: under and behind the seats, the gaps between cushions, under the floor mats, the glovebox, door pockets, the boot floor and the spare-wheel well. Then go outside with a torch: wheel arches, behind the bumpers and the fuel flap. The RAC also mentions roof linings. A tag might be taped or wrapped in something, so look for fresh tape, glue or a small bundle as well as a white disc. Park somewhere safe and well lit, and never reach under a car that isn't secure or is near traffic.",
+        "Doing the check in ValeScan. ValeScan, the tracker and camera check built by a counter-surveillance professional, can help you narrow it down. Move your own tags and earbuds away first, then open Bluetooth Scan. Nearby devices appear in a list marked known or unknown, and a possible tag can show as \"Apple Find My accessory\" with the label Tracker indicator. Tap it to see its signal strength, then choose Start Active Hunt. Move slowly: the dial rises as the signal gets stronger, and when you're very close it tells you to sweep the phone slowly over surfaces. For a car, open Check my vehicle and pick Guided Search (10 to 20 minutes) or Quick Search (3 to 5 minutes). The guided check takes you through areas inside and out, and you can mark each one as checked or flag it for review. Signal strength is a guide, not a distance, because metal and bodies get in the way.",
+        "What a phone scan can miss. It can only pick up a tag that's switched on, in range and sending a signal. A tag that's still near its owner may not be flagged as a tracker, a flat battery means no signal, and a tag with its speaker removed won't chime. A GPS tracker that only uses mobile data won't show up in a Bluetooth scan at all, which is why the hand search matters. An unknown Apple device in the list isn't proof of anything either, as it could be a neighbour's keys or a passer-by's earbuds. Try again somewhere quieter and see if the same one is still with you. ValeScan is honest about those limits, with no ads, no account and no weekly subscription trap.",
+        "What to do if you find one. Stop and photograph it exactly where it is, and don't remove it. If you can reach it safely, hold the top of an iPhone, or any phone with NFC, near its white side and tap the notification. You'll see the serial number and the last four digits of the owner's phone number, so take a screenshot. It may be innocent, such as a family member's tag in a shared car. If it isn't, get somewhere safe and public before you do anything else. Disabling the tag stops the owner getting updates, which may also tell them you've found it, so get advice first if you're worried about someone you know. Report it to the police on 101; they can work with Apple using the serial number. The National Stalking Helpline is on 0808 802 0300. If you're in danger, call 999."
+      ],
+      "takeaways": [
+        "Try the alert first: Play Sound or Find Nearby on iPhone, or Scan now under Unknown tracker alerts on Android.",
+        "No sound? Use a Bluetooth scan and move slowly towards the strongest signal, with your own tags and earbuds out of the way.",
+        "In a bag or coat, empty it and feel the pockets, lining, base, hood and hem for a hard disc about 32 mm across.",
+        "In a car, check seats, mats, glovebox, boot and spare-wheel well, then wheel arches, bumpers and fuel flap.",
+        "If you find one, photograph it in place, don't remove it, get somewhere safe and call 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download."
+      ],
+      "sources": [
+        {
+          "name": "Apple Support: What to do if you get an alert that an AirTag is with you",
+          "url": "https://support.apple.com/en-us/119874"
+        },
+        {
+          "name": "Google: Find unknown trackers on Android",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        },
+        {
+          "name": "Apple Support: AirTag technical specifications",
+          "url": "https://support.apple.com/en-gb/126203"
+        },
+        {
+          "name": "Fast Company: How to know if you're being stalked with an AirTag",
+          "url": "https://www.fastcompany.com/90789854/how-to-know-if-youre-being-stalked-with-an-airtag"
+        },
+        {
+          "name": "RAC: Car criminals using cheap tracking devices to target drivers",
+          "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1575032617751-6ddec2089882",
+        "alt": "A hand holding a dark red handbag by its strap",
+        "credit": "Irene Kredenets on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/brown-leather-bag-pSVYyO-XlJk"
+      }
     }
   ]
 }
