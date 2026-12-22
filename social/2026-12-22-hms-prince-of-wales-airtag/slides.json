@@ -1,0 +1,39 @@
+{
+  "article": "https://valescan.app/news/airtag-hidden-on-hms-prince-of-wales-youtubers-claim-royal-navy/",
+  "photo": "https://images.unsplash.com/photo-1678353888985-6f2659bef53a?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "MD Amadul Haque on Unsplash",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "News · Royal Navy",
+      "headline": "YouTubers say they hid an AirTag on a warship"
+    },
+    {
+      "type": "text",
+      "label": "What happened",
+      "body": "Two Australian YouTubers say they left an AirTag in a toilet on HMS Prince of Wales in 2025.\n\nThe Royal Navy says a search found no evidence of one. It is investigating.",
+      "note": "Source: LBC, UK Defence Journal"
+    },
+    {
+      "type": "text",
+      "label": "Could it work?",
+      "body": "An AirTag has no GPS and no SIM. It needs other people's phones nearby to report where it is.\n\nAt sea, that's hard. In a car park full of phones, it's easy."
+    },
+    {
+      "type": "steps",
+      "label": "Your 2-minute check",
+      "steps": [
+        "Check where nobody looks: bumpers, wheel arches, boot lining, bag pockets.",
+        "Run a Bluetooth scan and walk towards the stronger signal.",
+        "Phone alert about a tag? Don't swipe it away. Play the sound, then search."
+      ],
+      "note": "Found one? Photograph it, leave it in place, call 101 (999 in danger)."
+    },
+    {
+      "type": "close",
+      "line": "The full story and what an AirTag can really do:",
+      "link": "valescan.app/news",
+      "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."
+    }
+  ]
+}

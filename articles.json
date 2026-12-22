@@ -1,6 +1,57 @@
 {
   "articles": [
     {
+      "slug": "airtag-hidden-on-hms-prince-of-wales-youtubers-claim-royal-navy",
+      "date": "2026-12-22",
+      "title": "YouTubers say they hid an AirTag on HMS Prince of Wales: what we know",
+      "description": "Two Australian YouTubers say they hid an AirTag in a toilet on a Royal Navy aircraft carrier. The Navy says a search found no tag. Here's what an AirTag can and can't do.",
+      "kicker": "Bluetooth trackers",
+      "h1": "Did an AirTag really track a Royal Navy aircraft carrier?",
+      "intro": "Two Australian YouTubers say they were invited aboard HMS Prince of Wales in Darwin last year and left an AirTag in one of the ship's toilets. The Royal Navy says a search found no evidence of an AirTag, and that it is urgently investigating the allegations. Whatever turns out to be true, the row is a good lesson in how these small tags really work.",
+      "paragraphs": [
+        "The claim comes from the YouTube channel Boy Boy, in a video released at the weekend. According to LBC and AFP, the pair filmed one of them hiding the tag in a ship's toilet while the carrier was in Darwin, northern Australia, in July 2025. They say they later followed the ship on a phone while it was at sea near Papua New Guinea, and joked about trying to sell the location in China. That went nowhere.",
+        "The Royal Navy sees it differently. It said a search of the ship found no evidence of an AirTag, and that it was \"confident that devices of this nature cannot transmit location data from onboard the ship\". The pair told AFP they took legal advice and don't believe they broke any laws. The UK Defence Journal says several of their claims, including that their bags weren't searched, are unconfirmed.",
+        "So could it work? An AirTag has no satellite receiver and no SIM card. It sends out a short-range Bluetooth signal, and its owner only sees it on a map if someone else's Apple device passes close by and has a data connection to report where it was. On a busy high street that happens all the time. On a ship at sea, behind steel walls and with few connected phones around, it may not happen at all.",
+        "There's a second catch for anyone hiding one. The UK Defence Journal notes that an AirTag separated from its owner starts to beep after somewhere between 8 and 24 hours. iPhones and Android phones can also warn you when a tag that isn't yours keeps moving with you. Those alerts are useful, but they can take a while, and a muffled speaker is easy to miss.",
+        "Most of us will never have to search a warship. The pattern is familiar, though: a small tag, left in a private spot where nobody was looking. In the cases we cover, that spot is a car's bumper, a boot lining, a coat pocket or the bottom of a bag, on roads full of the phones a tag needs to report back."
+      ],
+      "takeaways": [
+        "An AirTag needs other people's phones. In a town or a car park there are plenty, so a hidden tag can update often. Somewhere remote it can go quiet for hours.",
+        "Think about where nobody looks. On a car, that's under the bumpers, inside the wheel arches, behind the number plate, in the boot lining and around the spare wheel. In a bag, check the lining and side pockets.",
+        "If your phone says a tag is moving with you, don't swipe it away. Play the sound if you can, then search by hand, because the speaker may be muffled or removed.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, scans for Bluetooth tags nearby and helps you walk towards a stronger signal. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't see trackers that only use a SIM card, wired devices or anything switched off.",
+        "If you find a tag you don't recognise, photograph it where it is and tell the police on 101. If you're in danger, call 999."
+      ],
+      "sources": [
+        {
+          "name": "UK Defence Journal: Navy search finds no tracker aboard HMS Prince of Wales",
+          "url": "https://ukdefencejournal.org.uk/youtubers-claim-to-have-hid-tracker-aboard-british-aircraft-carrier/"
+        },
+        {
+          "name": "LBC: Navy invited Australian influencers on board aircraft carrier HMS Prince of Wales",
+          "url": "https://www.lbc.co.uk/article/navy-invited-australian-influencers-aircraft-carrier-hms-prince-of-wales-5HjdpkL_2/"
+        },
+        {
+          "name": "Euronews: UK navy probing Australian comics' tracking device on aircraft carrier",
+          "url": "https://www.euronews.com/2026/12/21/australian-comedian-says-no-laws-broken-after-planting-tracking-device-on-uk-aircraft-carr"
+        },
+        {
+          "name": "AFP via Taipei Times: UK navy probes tracking device on aircraft carrier",
+          "url": "https://taipeitimes.com/News/world/archives/2026/12/22/2003869912"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1678353888985-6f2659bef53a",
+        "alt": "An aircraft carrier on the water (illustrative photo, not HMS Prince of Wales)",
+        "credit": "MD Amadul Haque on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-large-aircraft-carrier-floating-on-top-of-a-body-of-water-lZI_OluwQxM"
+      }
+    },
+    {
       "slug": "tracker-under-car-wifi-jammer-burglary-sherman-oaks-los-angeles",
       "date": "2026-12-18",
       "title": "Burglars hid a tracker under his car, then jammed his cameras: $1m Los Angeles break-in",
