@@ -1500,6 +1500,38 @@
    "desc": "Make it play a sound if your phone lets you, follow the Bluetooth signal, then search by hand. Where a hidden AirTag tends to be, and what to do if you find one.",
    "link": "https://valescan.app/news/how-to-find-a-hidden-airtag-car-bag-coat/",
    "photo": "https://images.unsplash.com/photo-1575032617751-6ddec2089882"
+  },
+  {
+   "id": "c48",
+   "type": "case",
+   "slug": "trackers-duct-taped-to-cars-in-car-parks-london-theft-gang-jailed",
+   "kicker": "Jailed · West London",
+   "headline": "Thieves taped trackers to cars in car parks",
+   "sub": "They followed the cars home, then stole them overnight with relay devices. Two men were jailed for a combined 13 years and 9 months.",
+   "board": "Car Security & Anti-Theft",
+   "title": "The gang that taped trackers to cars in car parks",
+   "desc": "Two men picked out cars in car parks, taped trackers underneath, followed them home and stole them overnight. What the Met says happened, and how to check your car.",
+   "link": "https://valescan.app/news/trackers-duct-taped-to-cars-in-car-parks-london-theft-gang-jailed/",
+   "photo": "https://images.unsplash.com/photo-1746525657798-3b109337c490"
+  },
+  {
+   "id": "l48",
+   "type": "list",
+   "slug": "how-to-tell-if-your-car-has-a-hardwired-tracker",
+   "kicker": "Car check",
+   "headline": "Signs your car has a hardwired tracker",
+   "items": [
+    "Check the paperwork: insurance, finance, company car",
+    "Torch under the dash, at the OBD port and fuse box",
+    "Look around the battery and under the seats",
+    "Battery keeps going flat? Ask a garage to test it",
+    "A phone scan won't see a wired GPS tracker"
+   ],
+   "board": "Car Security & Anti-Theft",
+   "title": "How to tell if your car has a hardwired tracker",
+   "desc": "Look for wiring that doesn't match, an extra box under the dash or near the fuse box, and a battery that keeps going flat. A phone scan usually can't see a wired tracker.",
+   "link": "https://valescan.app/news/how-to-tell-if-your-car-has-a-hardwired-tracker/",
+   "photo": "https://images.unsplash.com/photo-1632656687740-c83b67a55854"
   }
  ]
 }
