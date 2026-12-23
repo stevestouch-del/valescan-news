@@ -1,0 +1,39 @@
+{
+  "article": "https://valescan.app/news/trackers-duct-taped-to-cars-in-car-parks-london-theft-gang-jailed/",
+  "photo": "https://images.unsplash.com/photo-1746525657798-3b109337c490?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "Haberdoedas on Unsplash",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "News · London",
+      "headline": "They taped trackers to cars in car parks"
+    },
+    {
+      "type": "text",
+      "label": "What happened",
+      "body": "Thieves picked out cars in car parks, hid trackers on them, followed them home and stole them overnight.\n\nTwo men have been jailed over the £2.6 million network.",
+      "note": "Source: Metropolitan Police"
+    },
+    {
+      "type": "text",
+      "label": "The red flag",
+      "body": "The trackers were stuck to hard-to-reach parts with duct tape.\n\nFresh tape on a dirty part of the car is worth a closer look."
+    },
+    {
+      "type": "steps",
+      "label": "Your 2-minute check",
+      "steps": [
+        "Torch out: check under the bumpers, wheel arches, sills and number plate.",
+        "Run a Bluetooth scan for tags. GPS trackers with a SIM won't show, so look too.",
+        "Phone alert about a tag? Don't swipe it away. Search the car."
+      ],
+      "note": "Found one? Photograph it, leave it in place, call 101 (999 in danger)."
+    },
+    {
+      "type": "close",
+      "line": "The full story and a step-by-step car check:",
+      "link": "valescan.app/news",
+      "small": "Android and iPhone. First month free with code XMAS, then £4.99 a month. Cancel any time."
+    }
+  ]
+}

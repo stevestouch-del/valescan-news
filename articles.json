@@ -1,6 +1,49 @@
 {
   "articles": [
     {
+      "slug": "trackers-duct-taped-to-cars-in-car-parks-london-theft-gang-jailed",
+      "date": "2026-12-23",
+      "title": "Trackers taped to cars in car parks: £2.6m London theft gang jailed",
+      "description": "Two men picked out cars in car parks, taped trackers underneath, followed them home and stole them overnight. What the Met says happened, and how to check your car.",
+      "kicker": "Car security",
+      "h1": "The gang that taped trackers to cars in car parks",
+      "intro": "Two men have been jailed for a combined 13 years and nine months over a car theft network worth at least £2.6 million. The Metropolitan Police says they picked out cars in car parks, hid trackers on them with duct tape, then took them from outside the owners' homes in the early hours.",
+      "paragraphs": [
+        "The Met announced the sentences on 22 December 2026. Youcef Zourdani, 29, was jailed for eight years, and Bilal Owaid, 23, for five years and nine months. Both had pleaded guilty at Isleworth Crown Court in July to conspiracy to steal vehicles, conspiracy to commit fraud by falsifying DVLA documents and conspiracy to handle stolen goods. Zourdani also admitted dangerous driving and possessing criminal property.",
+        "The method was simple. Police say the thieves visited car parks looking for desirable cars, especially newer Toyota and Lexus models. They stuck trackers to parts of the car that are hard to reach, using duct tape, and used them to find out where the owner lived. Then they came back in the early hours with relay devices, which let thieves open and start a keyless car without having the key.",
+        "The thefts took place outside homes across west London between February and September 2025. A detective on the case described hundreds of stolen cars, and officers believe the true loss could be higher than £2.6 million. The cars were broken up for parts or shipped whole in containers to the United Arab Emirates. One container held 49 stolen engines.",
+        "The pictures the Met released with the case include one labelled as an AirTag attached to the underside of a vehicle. That detail matters. An AirTag uses Bluetooth, so an iPhone or a recent Android phone can warn you when one that isn't yours keeps moving with you, and a Bluetooth scan can pick it up nearby. A GPS tracker with its own SIM card does neither, so it takes a proper look underneath to find one.",
+        "The order of events is worth remembering too. The tracker went on in the car park, and the theft came later, outside the owner's home. In between, there was a chance to find it."
+      ],
+      "takeaways": [
+        "After leaving your car in a busy car park, take two minutes with a torch. Look under both bumpers, inside the wheel arches, behind the number plate and along the sills. Fresh tape on a dirty part of the car is a warning sign.",
+        "If your phone says an unknown tag is moving with you, don't swipe it away. Play the sound if you can, then search the car by hand, because tape can muffle the speaker.",
+        "If your car has keyless entry, keep both keys in a signal-blocking pouch at home and test that it works. A steering lock also makes a quick overnight theft harder.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, scans for Bluetooth tags nearby and has a guided vehicle check that walks you round the car. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't see trackers that only use a SIM card, wired devices or anything switched off.",
+        "If you find a tracker, photograph it where it is, leave it in place if you can and call the police on 101. If you're in danger, call 999."
+      ],
+      "sources": [
+        {
+          "name": "Metropolitan Police: Men sentenced to 13 years for £2.6million stolen car network",
+          "url": "https://news.met.police.uk/news/men-sentenced-to-13-years-for-ps2-dot-6million-stolen-car-network-516432"
+        },
+        {
+          "name": "The National: Two men jailed in UK over £2.6m car theft network linked to UAE",
+          "url": "https://www.thenationalnews.com/news/uk/2026/12/23/two-men-jailed-in-uk-over-26m-car-theft-network-linked-to-uae/"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1746525657798-3b109337c490",
+        "alt": "Cars parked inside a dimly lit car park",
+        "credit": "Haberdoedas on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/cars-are-parked-inside-a-dimly-lit-parking-garage-yXrkwdMnREM"
+      }
+    },
+    {
       "slug": "airtag-hidden-on-hms-prince-of-wales-youtubers-claim-royal-navy",
       "date": "2026-12-22",
       "title": "YouTubers say they hid an AirTag on HMS Prince of Wales: what we know",
