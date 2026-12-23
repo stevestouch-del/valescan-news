@@ -5837,6 +5837,63 @@
         "credit": "Irene Kredenets on Unsplash",
         "creditUrl": "https://unsplash.com/photos/brown-leather-bag-pSVYyO-XlJk"
       }
+    },
+    {
+      "slug": "how-to-tell-if-your-car-has-a-hardwired-tracker",
+      "date": "2026-12-23",
+      "title": "How to tell if your car has a hardwired tracker: signs and checks",
+      "description": "Look for wiring that doesn't match the rest, an extra box under the dash or near the fuse box, and a battery that keeps going flat. A phone scan usually can't see a wired tracker.",
+      "kicker": "Car trackers",
+      "h1": "How can you tell if your car has a hardwired tracker?",
+      "intro": "Look for a small box or wiring that doesn't match the rest of the car, most often under the dashboard or near the fuse box or battery. Repeated flat batteries can be another clue, though there are plenty of ordinary causes. A phone scan usually won't show a wired tracker, so this is mainly a job for a torch, your eyes and, if you're still unsure, an auto electrician.",
+      "paragraphs": [
+        "What a hardwired tracker is. It's a small module that runs off the car's own electrics instead of its own battery, so it doesn't need charging or swapping. It works out where the car is and sends that over the mobile phone network. Many are there for a good reason. Insurers, employers with fleet vehicles, dealers and previous owners all fit them, so check your paperwork before you worry. If you bought the car used, ask the seller whether a tracker was fitted. Some security firms, including ScorpionTrack, have a form for new owners of a car that already has one of their units.",
+        "Where to look. Start under the dashboard on the driver's side, because motoring guide YourMechanic says that's where a wired device is most likely to be. Then check the diagnostic (OBD) port nearby, around the fuse box, under the seats, in the glovebox and boot, and around the battery. Trackers can also sit behind the dashboard or inside a door panel, where you won't see them without removing trim. Look for a box with no obvious job, wires that aren't wrapped neatly into the car's own bundles, fresh tape or cable ties, and trim that's loose, scuffed or not sitting flush. Only look at what you can see or reach easily. Don't pull panels off or unplug anything, and keep away from airbags.",
+        "Signs that help, and signs that don't. Some wired trackers keep drawing power when the engine is off, so a battery that keeps going flat after the car's been parked is worth looking into. An ageing battery, a faulty alternator or damaged wiring can do exactly the same, and a garage can test for something draining power with the car switched off. Extra wiring isn't proof either: alarms, dashcams, remote starters and central locking kits can all add some. A stronger clue is someone knowing where you've been when you haven't told them.",
+        "Doing the check in ValeScan. ValeScan, the tracker and camera check built by a counter-surveillance professional, can take you round the car in order. Park somewhere secure and away from traffic, switch off the engine, open Check my vehicle and choose Guided Search (10 to 20 minutes). When you reach Check inside your vehicle, there are five areas to work through. The three that matter most here are Visible wiring, for unusual or non-standard wiring; Diagnostics, USB and 12 V points, which covers the OBD port, USB sockets and power outlets; and Trim and compartments, which covers the glovebox, door pockets and centre console. Tap each one for guidance, use the Torch button, then choose Mark as checked or Flag for review. The External physical search that follows includes Engine bay boundaries, where you're looking for extra wiring, modules or non-standard parts. Run the Bluetooth Scan as well, because it can help you spot a separate tag such as an AirTag.",
+        "What a phone can't tell you. A wired tracker that only uses the mobile network doesn't need Bluetooth, so it won't set off the tracker alerts on an iPhone or Android phone, and it won't appear in ValeScan's Bluetooth Scan. The Magnetic Check isn't a reliable test for one either, because a dashboard is full of metal, speakers and electronics that change the reading. A scan that shows nothing doesn't rule out a wired tracker. ValeScan is honest about those limits, with no ads, no account and no weekly subscription trap. If you still have a reason to worry, ask an auto electrician or a garage you trust to inspect the wiring properly. Tell them what you're looking for, and ask them to show you anything they find before they touch it.",
+        "What to do if you find one. Photograph it where it is and note the date, time and any brand or serial number you can see. Don't cut wires or remove it: you could damage the car, lose evidence or let whoever fitted it know you've found it. If it belongs to an insurer, finance company or employer, contact them. If you can't explain it, get somewhere safe and report it to the police on 101. If you're worried about someone you know, don't confront them, and try not to drive the car to a place they don't know about, such as a friend's address where you're staying. The National Stalking Helpline is on 0808 802 0300. If you're in danger, call 999."
+      ],
+      "takeaways": [
+        "Check the paperwork first: insurance, finance, company-car and used-car documents may explain a fitted tracker.",
+        "With the engine off, use a torch to look under the driver's side of the dash, at the OBD port, around the fuse box and battery, and under the seats for a box or wiring that doesn't match.",
+        "Battery keeps going flat? Ask a garage to test for a power drain. It's often something ordinary, but it's worth knowing.",
+        "Don't rely on a phone scan alone. It can help you spot Bluetooth tags, but not a wired tracker that only uses the mobile network.",
+        "If you find one you can't explain, photograph it in place, don't remove it, get somewhere safe and call 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download."
+      ],
+      "sources": [
+        {
+          "name": "Motor1: How to tell if your car has a tracker",
+          "url": "https://motor1.com/features/815416/how-to-tell-if-your-car-has-a-tracker/"
+        },
+        {
+          "name": "YourMechanic: How to find a GPS tracker in your vehicle",
+          "url": "https://www.yourmechanic.com/article/how-to-find-a-tracker-hidden-in-your-car"
+        },
+        {
+          "name": "MotoWatchdog: How hardwired trackers work",
+          "url": "https://www.motowatchdog.com/blog/how-hardwired-trackers-work-en"
+        },
+        {
+          "name": "ScorpionTrack: New vehicle owner",
+          "url": "https://scorpiontrack.com/new-vehicle-owner"
+        },
+        {
+          "name": "Hampshire Police and Crime Commissioner: AirTags and Bluetooth trackers (PDF)",
+          "url": "https://www.hampshire-pcc.gov.uk/wp-content/uploads/2025/02/DASH-HO-01-AirTagsBluetoothTrackers-With-URLs.pdf"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1632656687740-c83b67a55854",
+        "alt": "A car dashboard with exposed wiring",
+        "credit": "Jade Narelle Kievits on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/the-dashboard-of-a-car-with-many-wires-and-wires-ns2-2QUCQ20"
+      }
     }
   ]
 }
