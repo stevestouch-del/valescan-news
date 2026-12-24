@@ -5894,6 +5894,61 @@
         "credit": "Jade Narelle Kievits on Unsplash",
         "creditUrl": "https://unsplash.com/photos/the-dashboard-of-a-car-with-many-wires-and-wires-ns2-2QUCQ20"
       }
+    },
+    {
+      "slug": "how-to-find-out-who-owns-an-airtag",
+      "date": "2026-12-24",
+      "title": "How to find out who owns an AirTag you've found: what you can see",
+      "description": "Hold a phone against the AirTag's white side to see its serial number and the last four digits of the owner's phone number. The full details are only for the police to request.",
+      "kicker": "AirTags",
+      "h1": "How do you find out who owns an AirTag?",
+      "intro": "Hold the top of an iPhone, or any phone with NFC, against the white side of the AirTag and tap the notification that appears. You'll see its serial number and the last four digits of the phone number it's registered to, plus a contact message if the owner has marked it as lost. You won't see a name. Apple can give the account details to the police, but it needs a valid legal request.",
+      "paragraphs": [
+        "How to read an AirTag, step by step. You need the tag itself, not just an alert about it. If it's hidden somewhere, such as under a car, photograph it exactly where it is before you touch it. Then hold the top of your phone close to the white side until a notification appears, and tap it. It opens a web page showing the serial number and the last four digits of the owner's phone number. Some may show a partly hidden email address instead. You don't need an iPhone or an app for this, just a phone with NFC, the same technology used for contactless payments. If nothing happens on Android, check that NFC is switched on in your settings. Take a screenshot of the page straight away.",
+        "What those details can tell you. Four digits won't identify a stranger, but they can be enough to recognise someone you know. Compare them with your contacts, including old numbers for family, an ex, a housemate or a colleague. If they match, it could still be innocent: a tag on borrowed keys, in a shared car or left in a second-hand bag. Apple says borrowed keys are one of the harmless reasons people get alerts. If they don't match anyone, that doesn't prove much either, because people change numbers and have more than one. If the page has a lost message, the owner is asking for it back, and you can use the contact details they've left.",
+        "What the serial number can and can't do. Apple says every AirTag has its own serial number, and that a paired one is linked to an Apple account. It also says it can provide those account details in response to a subpoena or a valid request from law enforcement. That makes the serial number useful to the police, but it won't get you a name yourself. Be wary of any website or service that says it can look up the owner for a fee. The number is also printed inside, under the battery, but if you think the tag was hidden on purpose, leave it closed and use the phone method. That means less handling of something that could be evidence.",
+        "Doing the check in ValeScan. If your phone has warned you about a tag but you can't find it, you'll need to track it down before you can read it. ValeScan, the tracker and camera check built by a counter-surveillance professional, can help you narrow down the spot. Move your own tags and earbuds away, then open Bluetooth Scan. Nearby devices are listed as known or unknown, and a possible tag can show as \"Apple Find My accessory\" with the label Tracker indicator. Tap it to see its signal strength, then choose Start Active Hunt and move slowly. The dial climbs as the signal gets stronger, and when you're very close it tells you to sweep the phone slowly over surfaces. If you can't find it this time, Add to watchlist can alert you if that device is seen again. ValeScan can't tell you who owns a tag. It also can't pick up a tag with a flat battery, a wired device or a GPS tracker that only uses mobile data. It's honest about those limits, with no ads, no account and no weekly subscription trap.",
+        "What to do if you don't recognise the owner. Get somewhere safe and public first if you're worried. Keep your photos, the screenshot of the owner page and a screenshot of any alert with its map, and note the date, time and place. Don't remove or disable the tag before you've thought about it. Disabling stops the owner getting location updates, which may tell them you've found it, and Google warns that some trackers are reset when they're turned off, so police can't find out who owns them. Don't confront anyone you suspect. Report it to the police on 101 and give them the serial number. The National Stalking Helpline is on 0808 802 0300 and can talk it through with you. If you're in danger, call 999."
+      ],
+      "takeaways": [
+        "Hold the top of an iPhone or NFC phone against the AirTag's white side, tap the notification and screenshot the page.",
+        "Compare the last four digits with your contacts, including old numbers. Think about shared cars, borrowed keys and second-hand bags too.",
+        "Don't pay anyone who says they can look up an owner from the serial number. Give the number to the police, who can ask Apple.",
+        "If you think it was hidden on purpose, photograph it in place, don't remove it, get somewhere safe and call 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download."
+      ],
+      "sources": [
+        {
+          "name": "Apple Support: What to do if you get an alert that an AirTag or other tracker is with you",
+          "url": "https://support.apple.com/en-us/119874"
+        },
+        {
+          "name": "Apple Support: How to find the model or serial number of an AirTag",
+          "url": "https://support.apple.com/en-au/102170"
+        },
+        {
+          "name": "Apple Personal Safety User Guide: AirTag and Find My accessory alerts",
+          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+        },
+        {
+          "name": "Apple Newsroom: An update on AirTag and unwanted tracking",
+          "url": "https://www.apple.com/newsroom/2022/02/an-update-on-airtag-and-unwanted-tracking/"
+        },
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1621850855048-bd71d9326223",
+        "alt": "A hand holding a small silver and white AirTag",
+        "credit": "Thai Nguyen on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/person-holding-silver-round-ornament-cA5t1Z39CfA"
+      }
     }
   ]
 }
