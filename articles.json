@@ -6245,6 +6245,59 @@
         "credit": "Raymond Kotewicz on Unsplash",
         "creditUrl": "https://unsplash.com/photos/residential-street-with-parked-cars-and-houses-at-sunset-6qhfio_qx8I"
       }
+    },
+    {
+      "slug": "how-to-test-a-tracker-or-hidden-camera-detector-app-before-you-pay",
+      "date": "2026-12-27",
+      "title": "How to test a tracker or hidden camera detector app before you pay",
+      "description": "Three fair tests you can do at home in ten minutes, one common test that gives the wrong answer, and what to check before you start a free trial.",
+      "kicker": "App checks",
+      "h1": "How to test a detector app before you pay for it",
+      "intro": "Plenty of people pay for a detector app and only then find out it misses the camera sitting on their own shelf. You can find that out for free. Use something you own, hide it, and see whether the app can lead you to it.",
+      "paragraphs": [
+        "Test one: something with Bluetooth. Ask a friend or someone at home to lend you a gadget that is switched on and not connected to a phone, such as a fitness band or wireless headphones in pairing mode. Run the app's Bluetooth scan and see if it appears. Then have them hide it in another room. A good app shows the signal getting stronger as you get closer. Expect it to jump about a bit, because walls and bodies get in the way.",
+        "Test two: a tag, such as an AirTag. Borrow one if you can, and leave its owner's phone out of the way. Look for it in a manual scan and don't wait for an automatic alert. Those alerts are designed for a tag that is away from its owner and moving with you over time, so silence after five minutes on the sofa doesn't mean the app has failed.",
+        "Test three: a Wi-Fi camera you own. A Wi-Fi baby monitor, video doorbell or indoor camera on your home Wi-Fi will do. Connect your phone to the same network and see if the app lists it as something worth a look. Do this on Android if you can. Apple limits what iPhone apps can see on a Wi-Fi network, so be wary of an iPhone app that promises to find every camera.",
+        "The test that catches people out. Many people open the camera on a tablet or a second phone and expect the detector to spot it. It usually won't, and that isn't a fair test. The tablet isn't sending its picture anywhere, so there is no camera signal to find. The same limit applies to a real hidden camera that only saves to a memory card. No phone app can pick that up by radio, so you still need to look with your own eyes and a torch.",
+        "Signs you should walk away. The app finds something alarming in every room, or gives a danger score with no explanation. It won't show you a single result until you pay. It never tells you what it can't find. In a 2026 study by University College London, people using detectors on sale to the public still missed 58.8% of the hidden devices. Tracker detection apps did better, missing 27.6%.",
+        "Before you start a free trial. Check the price after the trial and whether it is weekly, monthly or yearly. A small weekly price adds up quickly over a year. On an Apple device, cancel at least 24 hours before the trial ends or you may be charged. On Android, deleting the app doesn't cancel the subscription. You need to cancel it in Google Play.",
+        "Try it on ours. ValeScan is the tracker and camera check built by a counter-surveillance professional. Quick Sweep is free with full results, and so is Active Hunt, which guides you towards a Bluetooth device the sweep finds, so you can try tests one and two without paying. Wi-Fi camera checks are on Android only. It can't find a camera that never transmits, or a GPS tracker that only uses the mobile network. There are no ads and no account to create."
+      ],
+      "takeaways": [
+        "Test on something you own, hidden in another room, before you pay.",
+        "A phone or tablet with its camera open isn't a fair test, because it isn't transmitting.",
+        "Be wary of any app that finds danger everywhere or won't say what it can't find.",
+        "Check the price after the trial. Deleting an app doesn't cancel the subscription.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, with a free Quick Sweep, and you'll see every price in your own currency before you pay."
+      ],
+      "sources": [
+        {
+          "name": "UCL News: Spy device detectors fail users most reliant on them (August 2026)",
+          "url": "https://www.ucl.ac.uk/news/2026/aug/spy-device-detectors-fail-users-most-reliant-them"
+        },
+        {
+          "name": "Apple: Cancel a subscription",
+          "url": "https://support.apple.com/en-gb/118428"
+        },
+        {
+          "name": "Google Play: Cancel a subscription",
+          "url": "https://support.google.com/googleplay/answer/7018481"
+        },
+        {
+          "name": "Apple: Unwanted tracking alerts",
+          "url": "https://support.apple.com/en-gb/119874"
+        }
+      ],
+      "relatedGuides": [
+        "hidden-camera-detector",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1758691030826-86a149b6278b",
+        "alt": "An older man on a sofa looking at his phone",
+        "credit": "Vitaly Gariev on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/elderly-man-using-a-smartphone-on-a-couch-4M7HLn1r6ss"
+      }
     }
   ]
 }
