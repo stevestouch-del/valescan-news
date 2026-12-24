@@ -1532,6 +1532,44 @@
    "desc": "Look for wiring that doesn't match, an extra box under the dash or near the fuse box, and a battery that keeps going flat. A phone scan usually can't see a wired tracker.",
    "link": "https://valescan.app/news/how-to-tell-if-your-car-has-a-hardwired-tracker/",
    "photo": "https://images.unsplash.com/photo-1632656687740-c83b67a55854"
+  },
+  {
+   "id": "l49",
+   "type": "list",
+   "slug": "how-to-find-out-who-owns-an-airtag",
+   "kicker": "Found an AirTag?",
+   "headline": "How to find out who owns an AirTag",
+   "items": [
+    "Hold a phone's top against the AirTag's white side",
+    "Tap the alert: serial and last 4 digits of their number",
+    "Screenshot it, then check those digits against contacts",
+    "Never pay anyone offering an owner lookup",
+    "Hidden on purpose? Photograph it in place, call 101"
+   ],
+   "board": "AirTag & GPS Tracker Safety",
+   "title": "How to find out who owns an AirTag you've found",
+   "desc": "Hold a phone against the AirTag's white side to see its serial number and the last four digits of the owner's phone number. The full details are only for the police to request.",
+   "link": "https://valescan.app/news/how-to-find-out-who-owns-an-airtag/",
+   "photo": "https://images.unsplash.com/photo-1621850855048-bd71d9326223"
+  },
+  {
+   "id": "l50",
+   "type": "list",
+   "slug": "do-rental-cars-have-trackers-or-cameras-inside-us",
+   "kicker": "Rental car check",
+   "headline": "Trackers and cameras in rental cars: what's normal",
+   "items": [
+    "Built-in tracking is common: read the privacy notice",
+    "A lens by the wheel is often a driver-attention camera",
+    "A loose tag or taped box under the dash isn't normal",
+    "Found one? Photograph it and call the rental company",
+    "Unpair your phone and clear destinations on return"
+   ],
+   "board": "Travel Safety & Privacy",
+   "title": "Do rental cars have trackers or cameras inside?",
+   "desc": "Many US rental cars can report their location, and some have cameras that face the driver. What's normal, what isn't, and how to check before you drive off.",
+   "link": "https://valescan.app/news/do-rental-cars-have-trackers-or-cameras-inside-us/",
+   "photo": "https://images.unsplash.com/photo-1687039618665-9588be0d3fe4"
   }
  ]
 }
