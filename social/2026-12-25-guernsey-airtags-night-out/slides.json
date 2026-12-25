@@ -1,0 +1,39 @@
+{
+  "article": "https://valescan.app/news/airtags-found-in-womens-bags-coats-after-nights-out-guernsey-police/",
+  "photo": "https://images.unsplash.com/photo-1721201348095-894fff252c75?w=1080&h=1350&fit=crop&fm=jpg",
+  "photoCredit": "Alex Tyson on Unsplash",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "News · Guernsey",
+      "headline": "They came home with someone else's AirTag"
+    },
+    {
+      "type": "text",
+      "label": "What happened",
+      "body": "Several women in Guernsey found AirTags hidden in their bags and coats after nights out.\n\nPolice say they were put there without consent, and are trying to find out who did it.",
+      "note": "Source: BBC, Guernsey Police"
+    },
+    {
+      "type": "text",
+      "label": "The red flag",
+      "body": "A tag you don't recognise, in a pocket you didn't put it in.\n\nCoats in a pile and bags on the floor make it easy to do."
+    },
+    {
+      "type": "steps",
+      "label": "Your 2-minute check",
+      "steps": [
+        "Before you go home, feel through bag linings, coat pockets and hoods.",
+        "Run a Bluetooth scan for tags. SIM trackers won't show, so look too.",
+        "Phone alert about a tag? Stay with friends and play its sound."
+      ],
+      "note": "Found one? Photograph it, keep it, call 101 (999 in danger)."
+    },
+    {
+      "type": "close",
+      "line": "The full story and what to do if you find one:",
+      "link": "valescan.app/news",
+      "small": "Android and iPhone. Free to download. No ads, no account."
+    }
+  ]
+}

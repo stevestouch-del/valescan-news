@@ -1,6 +1,57 @@
 {
   "articles": [
     {
+      "slug": "airtags-found-in-womens-bags-coats-after-nights-out-guernsey-police",
+      "date": "2026-12-25",
+      "title": "AirTags found in women's bags and coats after nights out in Guernsey",
+      "description": "Guernsey Police are investigating after several women found AirTags hidden in their belongings after nights out. What's known, and a quick check before you go home.",
+      "kicker": "Bluetooth trackers",
+      "h1": "Women found AirTags hidden in their bags after nights out",
+      "intro": "Police in Guernsey have put out a festive warning after several women found Apple AirTags hidden in their bags, coats and other belongings after nights out. Officers say the tags were put there without the women's knowledge or consent, and they're trying to find out who did it and why.",
+      "paragraphs": [
+        "The warning was reported on Christmas Eve by the BBC, Bailiwick Express and Island FM. Guernsey Police haven't said how many women came forward, or exactly when it happened. They say no further offences linked to the tags have been reported. A spokesperson called it \"extremely concerning behaviour\" and said a detailed investigation is under way.",
+        "Police said the finds \"may be alarming, particularly for women who are planning to enjoy a night out over the festive period\". They've asked people to stay vigilant, and to get in touch as soon as they can if they find a tag they can't account for. Police haven't named a suspect, and the motive isn't known yet.",
+        "It's easy to see why a night out suits someone doing this. An AirTag is about the size of a large coin, coats end up in a pile and bags end up on the floor. The tag has no GPS of its own. It sends out a short-range Bluetooth signal, nearby Apple devices pick it up, and its owner sees a location on a map. In a busy town there are plenty of phones around to do that.",
+        "The same signal is what gives it away. iPhones and most Android phones can warn you when a tag that isn't yours keeps moving with you. Those warnings are useful, but they aren't instant, and they need notifications and Bluetooth switched on. So a quick look through your own things before you head home is still worth doing.",
+        "If you do find one, it can help the police. Island FM reports that each AirTag has its own serial number that can be matched to an Apple ID, and that Apple says it will work with police. That's a good reason to keep the tag and hand it over, not throw it in the nearest bin."
+      ],
+      "takeaways": [
+        "Before you leave the venue, take a minute. Feel along the lining and side pockets of your bag, then every coat pocket and the hood. You're looking for a smooth disc a bit bigger than a £2 coin.",
+        "Check your alerts work before you go out. On Android, look under Settings, Safety & emergency, Unknown tracker alerts. On iPhone, keep Bluetooth and Location Services on, and allow Tracking Notifications under Settings, Notifications.",
+        "If your phone warns you about a tag, don't go straight home. Stay with friends or go somewhere busy, then use the alert to play a sound and find it.",
+        "ValeScan, the tracker and camera check built by a counter-surveillance professional, scans for Bluetooth tags nearby, and its Tracker Watch flags one that keeps turning up where you are. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't see trackers that only use a SIM card, or anything switched off, so check by hand too.",
+        "Found a tag? Photograph it, keep it and tell the police: 101 in the UK, or 01481 222222 in Guernsey. If you're in danger, call 999. If you think someone is stalking you, the National Stalking Helpline is 0808 802 0300."
+      ],
+      "sources": [
+        {
+          "name": "BBC News via Yahoo: Women find tracking tags on bags after nights out",
+          "url": "https://www.yahoo.com/news/world/articles/women-tracking-tags-bags-nights-112242739.html"
+        },
+        {
+          "name": "Bailiwick Express: Women 'tracked' using Apple tags after nights out",
+          "url": "https://www.bailiwickexpress.com/news-ge/women-tracked-using-apple-tags-after-nights-out/"
+        },
+        {
+          "name": "Apple Support: What to do if you get an alert that an unknown AirTag is with you",
+          "url": "https://support.apple.com/en-in/HT212227"
+        },
+        {
+          "name": "Island FM: Guernsey Police investigate non consensual tagging",
+          "url": "https://www.islandfm.com/news/guernsey/guernsey-police-investigate-non-consensual-tagging/"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "tracker-alert"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1721201348095-894fff252c75",
+        "alt": "A coat and a handbag hanging on a wall",
+        "credit": "Alex Tyson on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/bxdbIhDUppQ"
+      }
+    },
+    {
       "slug": "trackers-duct-taped-to-cars-in-car-parks-london-theft-gang-jailed",
       "date": "2026-12-23",
       "title": "Trackers taped to cars in car parks: £2.6m London theft gang jailed",
