@@ -6,7 +6,7 @@
     {
       "type": "hook",
       "kicker": "News · Guernsey",
-      "headline": "They came home with someone else's AirTag"
+      "headline": "AirTags found hidden in women's bags after nights out"
     },
     {
       "type": "text",
@@ -17,6 +17,7 @@
     {
       "type": "text",
       "label": "The red flag",
+      "photo": "https://images.unsplash.com/photo-1633122482337-29de40979a10?w=1080&h=1350&fit=crop&fm=jpg",
       "body": "A tag you don't recognise, in a pocket you didn't put it in.\n\nCoats in a pile and bags on the floor make it easy to do."
     },
     {
