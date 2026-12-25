@@ -1,6 +1,59 @@
 {
   "articles": [
     {
+      "slug": "where-to-look-for-a-tracker-on-your-car-who-had-access",
+      "date": "2026-12-25",
+      "title": "Where would someone hide a tracker on your car? Start with who had access",
+      "description": "No access to your car usually means a magnetic tracker within arm's reach of the outside. Someone with your keys is different. Where to look, and what a phone can't find.",
+      "kicker": "Car trackers",
+      "h1": "Where to look for a tracker on your car, based on who could have put it there",
+      "intro": "Before you crawl around with a torch, ask one question: has anyone you're worried about had your keys, or time alone inside the car? If not, look for something stuck to the outside with a magnet, somewhere a person could reach in a few seconds. If they have, the search is harder, and a phone on its own isn't enough.",
+      "paragraphs": [
+        "If they've never had your keys, check the outside first. Someone without access to the inside has to work quickly, so a tracker is usually held on with a magnet and within arm's reach of the side of the car. At worst, it's as far in as someone could reach while lying on the ground beside it. Go round slowly with the engine off and the car parked somewhere safe. Feel inside each wheel arch, along the sills and behind both bumpers. Then get down at each side with a torch and look underneath, as far in as your own arm would go. Never get under a car that's held up on a jack.",
+        "What you're looking for. It will almost certainly be something bought off the shelf, not a homemade gadget. There are two main kinds. One is a small Bluetooth tag, such as an AirTag, often inside a magnetic case. The other is a GPS tracker with its own SIM card, usually a plain black box with a strong magnet. Your phone can help you find the first kind. The second usually has to be found by looking and feeling for it.",
+        "How long could it have been there? A GPS tracker sending frequent updates gets through its battery quickly. One maker, Logistimatics, quotes up to about 10 days for updates every 30 seconds on the move, or two to three weeks if it drops to hourly when parked. Set to check in only once or twice a day, some last many months. Bluetooth tags use far less power and can run for months on a coin battery, or years with a bigger battery pack. So one clear check doesn't cover you for good. If you're still worried, check again every week or so.",
+        "If they've had your keys, look inside too. An ex, a partner or anyone else who has borrowed the car has more options. Check under and behind the seats, the glovebox, the door pockets, the boot floor and the spare wheel well. Then look at the diagnostic (OBD) port, usually under the dashboard on the driver's side, and at the 12 V sockets. Some trackers plug straight into that port. Others clip on to the car's battery or wiring. Look for a box or a wire that doesn't match everything around it, but don't pull off trim or unplug anything.",
+        "Why wired trackers are harder to find. They run off the car, so nobody has to come back to charge them. Some only work when the ignition is on, so a radio frequency (RF) detector may show nothing while the car is parked. With the ignition on, a modern car's own mobile connection, Bluetooth and electronics can hide the signal you're looking for. Sorting one from the other takes specialist equipment and experience. No phone app can do that reliably, including ours. If someone technically minded has had your keys and you have a real reason to worry, ask an auto electrician you trust to check the wiring, or pay for a professional sweep.",
+        "What to use, and what each tool is for. Start with your eyes, your hands and a torch. ValeScan, the tracker and camera check built by a counter-surveillance professional, takes you round the car in order, looks for Bluetooth tags and uses your phone's magnetic sensor to show where to look closer. If you want to go further, three tools fill some of the gaps. An RF and EMF meter can pick up something that's transmitting or powered while you're testing. A small thermal camera can show a gadget that's warm when nothing should be switched on. A lens finder helps you spot hidden cameras, so it's one for hotel rooms and rentals, not cars. Bought together with the app's lifetime option, expect to spend roughly £300, though prices change. The ones we suggest are at valescan.app/kit, where the shop links are paid links. It's a good personal kit, but it doesn't replace a professional sweep.",
+        "If you find something, leave it where it is. Photograph it in place and note the time, date and any markings. Taking it off or switching it off can tell whoever fitted it that you've found it, and it can lose evidence. Get somewhere safe and call the police on 101, or 999 if you're in danger. If you think it's an ex or partner, get advice before you change anything, from a phone they've never had access to if you can. The National Stalking Helpline is on 0808 802 0300. Keep checking after the first find too, because there may be more than one."
+      ],
+      "takeaways": [
+        "Nobody else has had your keys? Check the outside first: wheel arches, sills, behind the bumpers and underneath, as far in as an arm can reach from the side.",
+        "Someone has had your keys? Check the cabin, boot, OBD port, 12 V sockets and any wiring that looks out of place as well.",
+        "A phone can help you find Bluetooth tags. It can't reliably find a wired tracker or one that only uses the mobile network.",
+        "Found one? Photograph it, leave it in place, get somewhere safe and call 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "Logistimatics: Magnetic GPS tracker battery life",
+          "url": "https://logistimatics.com/blogs/guides/magnetic-gps-tracker-battery-life"
+        },
+        {
+          "name": "Safety Net (NNEDV): Location tracking",
+          "url": "https://www.techsafety.org/location-tracking"
+        },
+        {
+          "name": "Metropolitan Police: Protection from online stalking and harassment",
+          "url": "https://www.met.police.uk/advice/advice-and-information/beta-stalking-and-harassment/protection-from-online-stalking-and-harassment/"
+        },
+        {
+          "name": "GOV.UK: Report a stalker",
+          "url": "https://www.gov.uk/report-stalker"
+        }
+      ],
+      "relatedGuides": [
+        "check-car-for-gps-tracker",
+        "airtag-tracker-detection"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1754398070628-426a644eb4a0",
+        "alt": "The front wheel and wheel arch of a small white car parked on a cobbled street",
+        "credit": "Haberdoedas on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-fiat-500-sits-near-a-white-building-fSN-xjDK7PA"
+      }
+    },
+    {
       "slug": "airtags-found-in-womens-bags-coats-after-nights-out-guernsey-police",
       "date": "2026-12-25",
       "title": "AirTags found in women's bags and coats after nights out in Guernsey",
