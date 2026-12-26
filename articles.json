@@ -6459,6 +6459,61 @@
         "credit": "Thai Nguyen on Unsplash",
         "creditUrl": "https://unsplash.com/photos/a-brown-leather-bag-with-a-keychain-hanging-from-it-Xh7uqG_lBUg"
       }
+    },
+    {
+      "slug": "how-to-disable-an-airtag-tracking-you",
+      "date": "2026-12-26",
+      "title": "How to disable an AirTag that's tracking you, and when to wait",
+      "description": "Press down on the AirTag's metal cover, turn it anticlockwise and take out the battery. The owner then stops getting its location, but they may realise you've found it.",
+      "kicker": "AirTags",
+      "h1": "How do you disable an AirTag that's tracking you?",
+      "intro": "Press down on the shiny metal cover, turn it anticlockwise until it stops, lift it off and take out the battery. The owner then stops getting location updates from it. If you think someone hid it on purpose, wait before you do that. Photograph it where it is, get somewhere safe and speak to the police first, because switching it off can tell the owner you've found it.",
+      "paragraphs": [
+        "What to do before you touch the battery. Photograph the tag exactly where you found it, if it's safe to, and note the date, time and place. If your phone has shown an alert, screenshot that and any map with it. Then hold the top of an iPhone, or any phone with NFC, near the white side of the AirTag and tap the notification. The page shows its serial number and the last four digits of the owner's phone number, so screenshot that too. Apple also says to save the item and owner information before you disable a tag. Police can use the serial number to ask Apple about the account it's linked to.",
+        "When it's better to leave it on. Advice published by Hampshire's Police and Crime Commissioner says the owner will know if an AirTag has been disabled, and that leaving it alone may be better if you still live with someone who is abusing you. Google gives similar advice about trackers in general: keep it on if turning it off could be unsafe. A working tag does carry on sharing its location, though. The Hampshire guidance says not to take it home, or to anywhere important to you that the person may not know about. If you're worried, go to a public place, such as a police station, and ask for advice there. If the tag has a harmless explanation, such as borrowed keys or a family car, talking to the owner may be all you need to do.",
+        "What switching it off does, and what it doesn't. Taking out the battery stops new location updates. It doesn't wipe what the owner has already seen, and Google says they may still see the tracker's last recorded location. Turning off Bluetooth or Location Services on your own phone, or using Airplane Mode, won't stop the tag. That only affects your phone, and it can stop you getting warnings. Taking the battery out doesn't make the AirTag yours either, as it has to be removed from the previous owner's Apple Account before anyone else can use it. Other brands open differently. If your phone's alert offers instructions to disable the tracker, follow those. Google warns that some trackers are reset when they're turned off, and police may then be unable to find out who owned them.",
+        "If you've had an alert but can't find the tag. On an iPhone, tap the alert, then Continue, then Play Sound. On Android, go to Settings, then Safety & emergency, then Unknown tracker alerts, and run a scan. If that doesn't lead you to it, ValeScan, the tracker and camera check built by a counter-surveillance professional, can help you narrow down the spot on Android or iPhone. Move your own tags and earbuds away, then open Bluetooth Scan. Nearby devices are listed as known or unknown, and a possible tag can show as \"Apple Find My accessory\" with the label Tracker indicator. Tap it, choose Start Active Hunt and move slowly. The dial climbs as the signal gets stronger, and when you're very close it tells you to sweep the phone slowly over surfaces. ValeScan can't switch off someone else's tag or tell you who owns it. It also can't pick up a tag with a flat battery, a wired device or a GPS tracker that only uses mobile data. It's honest about those limits, with no ads, no account and no weekly subscription trap.",
+        "What to do next if it was hidden on purpose. Get somewhere safe and public. Don't remove the tag, and don't contact the owner or confront anyone you suspect. Call the police on 101, give them the serial number and ask whether they want the tag left in place, brought in or switched off. If they tell you to take the battery out, keep the tag, cover and battery together, and well away from small children. Finding one tag doesn't rule out another, so check the rest of your bag, coat and car as well. The National Stalking Helpline is on 0808 802 0300 and can help you plan what to do. If you're in danger, call 999."
+      ],
+      "takeaways": [
+        "Before anything else, photograph the tag in place and screenshot any alert, the serial number and the owner page.",
+        "If you think it was hidden on purpose, don't remove it or switch it off yet. Get somewhere safe and call 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
+        "To switch an AirTag off, press down on the metal cover, turn it anticlockwise, lift it off and take out the battery.",
+        "Turning off Bluetooth or Location Services on your own phone doesn't stop the tag sharing its location.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download."
+      ],
+      "sources": [
+        {
+          "name": "Apple Support: What to do if you get an alert that an AirTag or other tracker is with you",
+          "url": "https://support.apple.com/en-us/119874"
+        },
+        {
+          "name": "Apple: How to disable an AirTag",
+          "url": "https://found.apple.com/airtag/disable"
+        },
+        {
+          "name": "Apple Personal Safety User Guide: Detect unwanted trackers",
+          "url": "https://support.apple.com/guide/personal-safety/detect-unwanted-trackers-ips139b15fd9/web"
+        },
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        },
+        {
+          "name": "Hampshire Police and Crime Commissioner: AirTags and Bluetooth trackers (PDF)",
+          "url": "https://www.hampshire-pcc.gov.uk/wp-content/uploads/2025/02/DASH-HO-01-AirTagsBluetoothTrackers-With-URLs.pdf"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "check-car-for-gps-tracker"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1640631826644-ff6a6337a7ff",
+        "alt": "An AirTag in a blue leather key ring holder, with its shiny metal cover showing",
+        "credit": "Auguras Pipiras on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-keychain-with-a-hole-in-the-middle-of-it-LkbMO84Weiw"
+      }
     }
   ]
 }
