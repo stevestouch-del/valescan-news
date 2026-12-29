@@ -2324,14 +2324,14 @@
       "h1": "AirGuard, Tracker Detect or ValeScan: the tracker apps compared",
       "intro": "If you're worried about an AirTag or other tracker, three names come up again and again: AirGuard, Apple's Tracker Detect and ValeScan. They do quite different jobs. Here's a fair comparison.",
       "paragraphs": [
-        "AirGuard is a free, open-source Android app from researchers at the Technical University of Darmstadt. It runs in the background and warns you about AirTags, Samsung SmartTags and Google Find My Device trackers that seem to follow you, by default once one has been seen in at least three places. No ads, no paid features. As a free background alarm on Android, it's very good.",
+        "AirGuard is a free, open-source app from researchers at the Technical University of Darmstadt, on Android and iPhone. The Android version runs in the background and warns you about AirTags, Samsung SmartTags and Google Find My Device trackers that seem to follow you, by default once one has been seen in at least three places. No ads, no paid features. As a free background alarm on Android, it's very good.",
         "Tracker Detect is Apple's own Android app. You open it and scan manually for AirTags and Find My accessories that are away from their owner. It doesn't run in the background and only covers Apple's network. Since 2024, Android's built-in unknown tracker alerts cover much of the same ground.",
         "ValeScan does more than raise an alarm. Its Bluetooth scan shows trackers and devices near you so you can walk round a car or bag and find the hiding place. Tracker Watch logs devices over time and flags one that keeps turning up, with a map and PDF report you can show the police. The magnetic search helps you find GPS trackers stuck under a car, which a Bluetooth app won't see if they use mobile data. And there are guided vehicle and room checks, plus a Wi-Fi camera check on Android.",
-        "On iPhone, AirGuard isn't available and Tracker Detect is Android-only. iPhones have Find My alerts built in. ValeScan runs on iPhone with its Bluetooth scan, Tracker Watch, magnetic search and guided checks.",
-        "Which should you use? If you only want a free background alarm on Android, install AirGuard. If you think someone may actually be tracking you, or you need to check a car, van, bag or room properly and keep a record, use ValeScan."
+        "On iPhone, AirGuard is free too. It looks for Samsung SmartTags, Tiles and Google-network tags, and leaves AirTags to the alerts built into your iPhone. Tracker Detect is Android-only. ValeScan runs on iPhone with its Bluetooth scan, Tracker Watch, magnetic search and guided checks.",
+        "Which should you use? If you only want a free background alarm, install AirGuard. On iPhone, keep Apple's own alerts on for AirTags. If you think someone may actually be tracking you, or you need to check a car, van, bag or room properly and keep a record, use ValeScan."
       ],
       "takeaways": [
-        "AirGuard: free, open-source background tracker alarm for Android.",
+        "AirGuard: free, open-source tracker alarm for Android and iPhone. On iPhone it leaves AirTags to Apple's own alerts.",
         "Tracker Detect: Apple's basic manual AirTag scanner for Android.",
         "ValeScan: Bluetooth scan to find the hiding place, Tracker Watch with map and PDF report, magnetic search for GPS units, guided checks, on Android and iPhone.",
         "If you find a tracker, photograph it, don't remove it, and report it to the police. National Stalking Helpline: 0808 802 0300.",
@@ -2341,6 +2341,10 @@
         {
           "name": "F-Droid: AirGuard - AirTag protection (TU Darmstadt)",
           "url": "https://f-droid.org/en/packages/de.seemoo.at_tracking_detection/"
+        },
+        {
+          "name": "App Store: AirGuard for iPhone (TU Darmstadt)",
+          "url": "https://apps.apple.com/gb/app/airguard-tracking-protection/id1659427454"
         },
         {
           "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
