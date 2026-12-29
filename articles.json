@@ -469,7 +469,8 @@
         }
       ],
       "relatedGuides": [
-        "check-car-for-gps-tracker"
+        "check-car-for-gps-tracker",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1727893380169-4dda123e19f7?w=1600&h=1000&fit=crop&crop=focalpoint&fp-x=0.35&fp-y=0.35&fp-z=1.5",
@@ -622,7 +623,8 @@
         }
       ],
       "relatedGuides": [
-        "bug-sweep"
+        "bug-sweep",
+        "bug-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1610056494249-5d7f111cf78f",
@@ -1373,7 +1375,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "airtag-tracker-detection",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1753183700294-a2dbeb81e168",
@@ -1521,7 +1524,8 @@
       ],
       "relatedGuides": [
         "bug-sweep",
-        "hidden-camera-detector"
+        "hidden-camera-detector",
+        "bug-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1552858725-2758b5fb1286",
@@ -1572,7 +1576,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "airtag-tracker-detection",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1613713568305-8da2fc04f168",
@@ -1671,7 +1676,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "airtag-tracker-detection",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1565043666747-69f6646db940",
@@ -1722,7 +1728,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "airtag-tracker-detection",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1789043550893-ac2142339a23",
@@ -1992,7 +1999,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "airtag-tracker-detection",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1653565217811-85b41bcd1edb",
@@ -2122,7 +2130,8 @@
       ],
       "relatedGuides": [
         "bug-sweep",
-        "check-car-for-gps-tracker"
+        "check-car-for-gps-tracker",
+        "bug-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1637665662134-db459c1bbb46",
@@ -2404,7 +2413,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "airtag-tracker-detection",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1651933701093-00325458fbd4",
@@ -2542,7 +2552,8 @@
       ],
       "relatedGuides": [
         "bug-sweep",
-        "hidden-camera-detector"
+        "hidden-camera-detector",
+        "bug-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1610056494071-9373f12bf769",
@@ -2728,7 +2739,8 @@
       ],
       "relatedGuides": [
         "bug-sweep",
-        "hidden-camera-detector"
+        "hidden-camera-detector",
+        "bug-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1771147372627-7fffe86cf00b",
@@ -2873,7 +2885,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "airtag-tracker-detection",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1776164020959-7a284d72db31",
@@ -3007,7 +3020,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "airtag-tracker-detection",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1777175013707-a0f238d65325",
@@ -3322,7 +3336,8 @@
       ],
       "relatedGuides": [
         "bug-sweep",
-        "hidden-camera-detector"
+        "hidden-camera-detector",
+        "bug-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1519558260268-cde7e03a0152",
@@ -4143,7 +4158,8 @@
       ],
       "relatedGuides": [
         "airtag-tracker-detection",
-        "check-car-for-gps-tracker"
+        "check-car-for-gps-tracker",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1694065464506-daad98ebcd2f",
@@ -4186,7 +4202,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "bug-sweep"
+        "bug-sweep",
+        "bug-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1584310881889-93bc9c4577ff",
@@ -4229,7 +4246,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "bug-sweep"
+        "bug-sweep",
+        "bug-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1761084785896-dd93f20dae5c",
@@ -4345,7 +4363,8 @@
         }
       ],
       "relatedGuides": [
-        "bug-sweep"
+        "bug-sweep",
+        "bug-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1761213949443-17464417dc8c",
@@ -4896,7 +4915,8 @@
       ],
       "relatedGuides": [
         "check-hotel-room-for-hidden-cameras",
-        "bug-sweep"
+        "bug-sweep",
+        "bug-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1777517486402-bc05a6dfa931",
@@ -5187,7 +5207,8 @@
       ],
       "relatedGuides": [
         "bug-sweep",
-        "hidden-camera-detector"
+        "hidden-camera-detector",
+        "bug-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1789391347944-19c96ae7a5bb",
@@ -5231,7 +5252,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "airtag-tracker-detection",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1495435229349-e86db7bfa013",
@@ -5805,7 +5827,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "airtag-tracker-detection",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1730461747788-ced66cb36434",
@@ -6023,7 +6046,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "airtag-tracker-detection",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1632656687740-c83b67a55854",
@@ -6269,7 +6293,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "airtag-tracker-detection",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1789608368296-b2d517a77f79",
@@ -6321,7 +6346,8 @@
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "airtag-tracker-detection",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1770319942638-a5989632f2ad",
@@ -6427,7 +6453,8 @@
       ],
       "relatedGuides": [
         "hidden-camera-detector",
-        "airtag-tracker-detection"
+        "airtag-tracker-detection",
+        "gps-tracker-detector-app"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1758691030826-86a149b6278b",
