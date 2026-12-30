@@ -6574,6 +6574,73 @@
         "credit": "Auguras Pipiras on Unsplash",
         "creditUrl": "https://unsplash.com/photos/a-keychain-with-a-hole-in-the-middle-of-it-LkbMO84Weiw"
       }
+    },
+    {
+      "slug": "unknown-bluetooth-device-near-me-what-is-it",
+      "date": "2026-12-30",
+      "title": "Unknown Bluetooth device near me? What it is, how to check",
+      "description": "A strange name in your Bluetooth list is usually a neighbour's TV, earbuds or LED lights. How to work out what it is, when it could be a tracker, and what to do.",
+      "kicker": "Bluetooth trackers",
+      "h1": "Unknown Bluetooth device near me: what is it?",
+      "intro": "It's almost always something ordinary nearby, such as a neighbour's TV, a passer-by's earbuds or a set of LED lights. Seeing it in your list only means it's in range, not that it's connected to your phone. What matters is whether it's still there when you go somewhere else.",
+      "paragraphs": [
+        "## What the strange name usually means",
+        "Phones, watches, earbuds, TVs, cars, printers, light strips and toothbrushes can all announce themselves over Bluetooth, and the signal goes through walls. Many use a model number or a factory name nobody bothered to change. The best-known example is ELK-BLEDOM. It has been rumoured to be a hidden camera, but it's a generic name used by cheap Bluetooth LED light strips. Try searching the exact name online first, as that often settles it. Just remember that a name isn't proof either way, because many devices let the owner change it.",
+        "## Why some have no name, or keep changing",
+        "A blank name or a string of letters and numbers looks sinister, but it's normal. Many devices don't share a name until you pair with them. Many also change the address they broadcast, so that strangers can't follow them around. The Bluetooth industry body gives 15 minutes as the usual default. So one pair of earbuds can look like several different devices over an evening, and a \"new\" unknown device may be the one you saw earlier.",
+        "## Is it connected to my phone?",
+        "Look at what the list says beside it. A device that's only listed as available isn't connected to your phone. If you get a pairing request you weren't expecting, decline it. If the stranger is in your saved devices, it was paired at some point: think of old speakers, hire cars and anyone who has borrowed your phone. If you still don't know it, remove it. On iPhone, open Settings, then Bluetooth, tap the info button beside the name and choose Forget This Device. On a Google Pixel, tap the gear beside the name and choose Forget. Other Android phones are similar.",
+        "## Could it be a tracker?",
+        "It could, but your Bluetooth settings are the wrong place to look. Trackers such as AirTags don't normally show up there by name, so not seeing one tells you nothing. Use the tracker alerts built into your phone instead. On Android, open Settings, then Safety & emergency, then Unknown tracker alerts, and tap Scan now. It takes about 10 seconds. On iPhone, check that Tracking Notifications are on under Settings, then Notifications, with Bluetooth and Location Services on and Airplane Mode off. If you've already had a warning, read [what to do about an \"AirTag Found Moving With You\" alert](/news/airtag-found-moving-with-you-what-to-do/) or [the Android version](/news/tracker-travelling-with-you-android-alert-what-to-do/).",
+        "## How to work out what it is",
+        "Start by ruling out your own things. Switch off your earbuds, watch, speaker and TV one at a time and see if the mystery device goes. Next, walk about: a neighbour's device gets weaker as you move away from the shared wall. Then do the test that matters most, and look again somewhere else, such as a quiet park or a friend's house. Something that belongs to next door stays next door. Something that turns up with you in two or three separate places needs finding.",
+        "## Checking with ValeScan",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional: honest about its limits, with no ads, no account and no weekly subscription trap. Open Quick Sweep, which is free on Android and iPhone, and keep the app open until it finishes. It sorts what it hears into groups, including trackers and Bluetooth devices named like a camera or recorder, and the \"What's normal\" box tells you how many everyday devices are around you. Tap anything you don't recognise. If it's yours, mark it as known. If not, open Active Hunt and move slowly: the dial climbs as the signal gets stronger. It's a relative reading, not a distance. There's more on that in [finding a tracker by its signal strength](/news/how-to-find-a-tracker-using-bluetooth-signal-strength/).",
+        "## What a Bluetooth scan can't tell you",
+        "A scan can't always name a device, and it can't tell you who owns it or why it's there. It also can't hear a GPS tracker that only uses the mobile network, a camera that only records to a memory card, or anything wired in without Bluetooth or switched off. So an empty list isn't an all-clear. If something else is making you uneasy, search by hand too: bag linings, coat pockets, under the car seats and inside the wheel arches.",
+        "## If you find something that isn't yours",
+        "Photograph it where it is and take a screenshot of what your phone shows. Don't remove it straight away, because that can tip off whoever put it there. Get somewhere safe, then report it to the police on 101. If you're in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
+      ],
+      "takeaways": [
+        "Search the exact name online. Most odd ones turn out to be TVs, earbuds or LED lights.",
+        "Being in the list doesn't mean it's connected. Decline any pairing request you didn't expect, and forget saved devices you don't know.",
+        "Look again somewhere else. A device that follows you to two or three places matters far more than one that stays at home.",
+        "Don't rely on Bluetooth settings to spot a tracker. Use your phone's own tracker alerts, or a tracker scan.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "Bluetooth SIG: How devices change their address for privacy",
+          "url": "https://www.bluetooth.com/blog/enhancing-device-privacy-and-energy-efficiency-with-bluetooth-randomized-rpa-updates/"
+        },
+        {
+          "name": "TT Hardware: What ELK-BLEDOM is and why it's in your Bluetooth list",
+          "url": "https://tt-hardware.com/en/smartphone/elk-bledom-and-why-does-it-appear-on-my-bluetooth-list"
+        },
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
+        },
+        {
+          "name": "Apple Support: What to do if you get an alert that an AirTag or other tracker is with you",
+          "url": "https://support.apple.com/en-us/119874"
+        },
+        {
+          "name": "Apple Support: Connect or unpair a Bluetooth accessory",
+          "url": "https://support.apple.com/en-us/105108"
+        }
+      ],
+      "relatedGuides": [
+        "airtag-tracker-detection",
+        "how-to-find-a-tracker-using-bluetooth-signal-strength",
+        "unknown-tracker-alert-innocent-reasons-how-to-tell"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1564286026068-768c72de7855",
+        "alt": "Wireless headphones lying beside a smartphone",
+        "credit": "I'M ZION on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/gray-and-black-headphones-beside-smartphone-Ww66l0QjKdA"
+      }
     }
   ]
 }
