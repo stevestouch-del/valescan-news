@@ -2024,23 +2024,32 @@
     {
       "slug": "hidden-camera-gym-changing-room-how-to-check",
       "date": "2026-12-11",
+      "updated": "2026-12-31",
       "title": "Hidden cameras in gym changing rooms: how to check",
-      "description": "A phone behind a ceiling tile in a Kent gym shower. A camera inside an air-con unit in a Teesside changing room. Where they hide, and a quick check before you change.",
+      "description": "A two-minute look before you change: ceiling tiles, vents, lockers, hooks and bags. What a phone can and can't tell you, and what to do if you spot something.",
       "kicker": "Hidden cameras",
-      "h1": "Is anyone filming the gym changing room? How to check before you change",
-      "intro": "Two recent UK court cases show how covert filming in changing rooms usually works: a device tucked into the ceiling or a fitting above head height, pointed at the showers or benches, and left running. Both were found by ordinary people who noticed something slightly out of place. Here's what to look for, and how a phone app can help.",
+      "h1": "How do you check a gym changing room for hidden cameras?",
+      "intro": "Look up first, then low, then at anything facing the shower or bench. You're after something out of place: a ceiling tile that's shifted, a dark hole in a vent, a phone propped in a bag. It takes two minutes, and your eyes will do more than any app, because a changing room is full of other people's phones.",
       "paragraphs": [
-        "In Kent, a cleaner at a Tonbridge gym hid his iPhone behind a ceiling tile in an area used by customers. A woman in the shower noticed the tile had been dislodged, saw the phone, photographed it and told a manager. A forensic download showed a camera app had been running while she was in the showers. He was jailed for four years and six months in 2025, after a trial at Maidstone Crown Court.",
-        "In Teesside, a man hid a camera inside an air conditioning unit in a changing room. A child found it, pulled it out and handed it to an adult, who gave it to police that night. Cleveland Police said he had been filming people for about six years and up to 35 devices were seized. He was jailed for three years in December 2025.",
-        "The pattern is the same as in most cases we see. Cameras go high, in ceilings, vents, air-con units, smoke alarms and light fittings, or low, in bags, bins and under benches, angled at the shower or changing area. In both cases the giveaway was physical: a tile out of line and a gadget where it shouldn't be.",
-        "A phone can help with some of the check. Many small spy cameras connect to Wi-Fi so their owner can watch live. ValeScan's Wi-Fi check lists the devices on the network you're joined to and flags anything that looks like a camera, and on Android it also checks nearby hotspots, because some cameras broadcast their own network. A Bluetooth scan picks up devices announcing themselves nearby, and the magnetic search can tell you when a vent or fitting has electronics behind it. A phone hidden by a person, like the Tonbridge case, won't show up as a camera on Wi-Fi, so your eyes matter most.",
-        "The two-minute check: look up first, at ceiling tiles, vents and the air-con unit, and look for anything out of line or with a small dark hole. Then check anything pointing at the showers or benches: hooks with gadgets on, bags left on shelves, phones propped up. If something looks wrong, don't change there, take a photo and tell staff or the police."
+        "## Look up",
+        "Ceiling tiles, air vents, air-con units, light fittings and smoke alarms. In a Kent case, a woman in a gym shower noticed a tile had been moved, and saw a phone behind it. She photographed it and told a manager. The cleaner who'd put it there was jailed for four and a half years.",
+        "In Teesside, a camera was found inside an air-con unit in a changing room. The man responsible was jailed for three years in December 2025.",
+        "## Look low",
+        "Bags left open and pointing at the benches, a phone standing up on a shelf, bins, gaps under cubicle walls, and the space on top of lockers. A phone in a bag isn't proof of anything, but if it's aimed at you, move.",
+        "## Look at what faces you",
+        "In the cubicle or shower, stand where you'd undress and look at every hook, screw, dispenser and shelf in front of you. A lens needs a clear view, so if you can't see a thing, it can't see you. Be careful with your own torch or camera around other people: keep it pointed at the wall or fitting, and only when you're alone.",
+        "## What your phone can tell you",
+        "Not a lot in here. A phone someone has hidden won't show up as a camera, and guest Wi-Fi often keeps devices apart. ValeScan is an Android and iPhone app that looks for Bluetooth trackers and checks the Wi-Fi you've joined for devices that look like cameras, then guides you through a search by hand. It's more use in a hotel room or rental than a busy changing room, and no app can find a camera that isn't connected to anything. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap.",
+        "## If you find something",
+        "Don't change there, and don't touch it. Take a photo of the device where it is, with nobody else in the picture. Stand by the door or ask someone to, so it can't be taken away, and get the manager. Call the police on 101, or 999 if the person is there now. Secretly filming people undressing is a crime. Staff may want to pull it down straight away, so ask them to leave it for the police.",
+        "## If you think you've been filmed",
+        "Tell the police what day and time you were there. The Revenge Porn Helpline can help with images that have been taken or shared without consent. Here's [what to do if you find a hidden camera](/news/found-a-hidden-camera-what-to-do-uk/)."
       ],
       "takeaways": [
-        "Look up: ceiling tiles out of line, vents, air-con units and smoke alarms near showers are the most common hiding places.",
-        "Look low: bags, bins and phones left on shelves or under benches, angled towards changing areas.",
-        "A ValeScan Wi-Fi check flags camera-like devices on the network and, on Android, nearby camera hotspots. Bluetooth and magnetic checks work on both Android and iPhone.",
-        "If you find something, photograph it, don't handle it more than you must, tell the manager and report it to the police. Voyeurism is a criminal offence.",
+        "Look up: tiles, vents, air-con, lights and smoke alarms. Then low: bags, shelves, bins and gaps.",
+        "If something in the cubicle has a clear view of you, look closely at it before you change.",
+        "An app isn't much help in a busy changing room. Your eyes are.",
+        "Found something? Don't touch it. Photograph it, get the manager, and call 101, or 999 if the person is there now.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
@@ -2051,11 +2060,20 @@
         {
           "name": "Cleveland Police: Jail for man who secretly filmed members of the public at venue",
           "url": "https://www.cleveland.police.uk/news/cleveland/news/2025/december/jail-for-man-who-secretly-filmed-members-of-the-public-at-venue/"
+        },
+        {
+          "name": "Revenge Porn Helpline: Voyeurism and upskirting",
+          "url": "https://revengepornhelpline.org.uk/information-and-advice/need-help-and-advice/voyeurism-and-upskirting/"
+        },
+        {
+          "name": "Electronic Frontier Foundation: We tested 20 apps that claim to find hidden cameras",
+          "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable"
         }
       ],
       "relatedGuides": [
         "hidden-camera-detector",
-        "bug-sweep"
+        "found-a-hidden-camera-what-to-do-uk",
+        "how-to-tell-if-a-mirror-is-two-way"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1766755418405-11af5786d328",
@@ -3619,42 +3637,55 @@
     {
       "slug": "putting-an-airtag-on-your-own-car-uk",
       "date": "2026-12-11",
-      "title": "Should you put an AirTag on your own car? Pros, cons and staying on the right side of the law",
-      "description": "Police have recovered stolen cars thanks to owners' AirTags. Thieves now check for them too. How to use one on your own car, and how to tell yours from someone else's.",
-      "kicker": "Bluetooth trackers",
-      "h1": "Using an AirTag to protect your own car",
-      "intro": "With car theft high and police stretched, plenty of UK drivers now hide an AirTag or SmartTag in their own car. It can work. But there are catches, and it's important to understand the difference between tracking your own property and tracking a person.",
+      "updated": "2026-12-31",
+      "title": "Should you hide an AirTag in your car? UK pros and cons",
+      "description": "An AirTag can help you find a stolen car for very little money, but it may also warn the thief. Is it worth it, is it legal, and what to do if the car goes.",
+      "kicker": "Car theft",
+      "h1": "Is it worth putting an AirTag in your car?",
+      "intro": "Yes, as a cheap backup. It costs little, lasts about a year on a battery, and stolen cars have been found that way. It isn't a proper theft tracker though: the thief's phone may warn them it's there, and it only updates when an Apple device is close by. Tell anyone else who drives the car.",
       "paragraphs": [
-        "The upside is real. The RAC has suggested drivers consider fitting their own tracking device, and there are many reports of stolen cars and bikes found through their owners' tags. A tag is cheap and the battery lasts around a year or more.",
-        "The catches. Thieves know about AirTags and some sweep cars for them. Because of anti-stalking features, a thief's iPhone or Android may warn them an unknown tag is travelling with them, and an AirTag separated from its owner for a while plays a sound. A tag is a cheap backup, not a replacement for a proper tracking system, locks and an alarm.",
-        "The law and ethics. Tracking your own property is fine. Using a tag to track another person is not: Apple says AirTag was designed to help people find their belongings, not to track people or another person's property. If you share the car with a partner or family member, tell them it's there. Hiding a tracker on a car someone else drives to follow them can form part of stalking or harassment.",
-        "Tell your tag from someone else's. If you get an unknown tracker alert in your own car, check it isn't your own tag or a family member's shared one. ValeScan's Bluetooth scan shows the trackers around your car, so you can find each one and match them against your own. Tracker Watch then flags any unfamiliar device that keeps turning up wherever you drive.",
-        "If you find a tag that isn't yours, hold your phone against it to see its serial number and part of the owner's details, photograph it in place, and report it. Apple says it can give the paired account details to police on a valid request."
+        "## The good bits",
+        "No subscription, no fitting, and it works anywhere there are iPhones around. In June 2025 a London couple found their stolen Jaguar on a nearby street because of an AirTag they'd hidden in it.",
+        "## The catches",
+        "AirTags are built to stop people being followed in secret, so an iPhone or Android phone belonging to a thief can get an alert that one is moving with them. It'll also play a sound after 8 to 24 hours away from you. That gives you a head start, not a guarantee. And a car hidden in a container or an underground car park may not show up at all.",
+        "## AirTag or a proper tracker?",
+        "If your insurer asks for an approved tracker, an AirTag won't count. For an expensive or keyless car, a fitted one with monitoring is worth the money. For anything else, a tag plus a good steering lock is a fair place to start. SmartTags and Google's tags do the same job if you use Android.",
+        "## Is it legal?",
+        "Tracking your own car is fine. Using it to follow a person isn't, and that includes a partner, an ex or anyone else who drives a car you own. Hiding it from them could be [part of stalking or coercive control](/news/is-it-illegal-to-put-a-tracker-on-someones-car-uk/). Just tell them it's there. Sharing the tag with them in Find My also stops their phone treating it as a stranger's.",
+        "## If your car's stolen",
+        "Ring 999 if it's happening now, or 101 if it's gone. Give the police the location and a screenshot. Don't go and get it yourself.",
+        "## Yours or somebody else's?",
+        "Give your tag a clear name so you know it when you see it. If you get an unknown tracker alert in your own car, it isn't yours, so look for it. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is a free way to see what tags are around the car."
       ],
       "takeaways": [
-        "An AirTag in your own car can help recover it, but thieves look for them. Use it as a backup.",
-        "Tracking your own property is fine. Tracking a person without consent is not.",
-        "Tell anyone who drives the car that there's a tracker in it.",
-        "Use ValeScan's Bluetooth scan to find every tag around your car and Tracker Watch to spot an unfamiliar one following you.",
+        "Worth it as a cheap backup, not as your only protection.",
+        "A thief may get an alert, so don't expect it to stay secret for long.",
+        "Your own car is fine to track. Tell everyone who drives it.",
+        "Car stolen? Give the police the location, and don't go after it yourself.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
+          "name": "MacRumors: AirTag guide",
+          "url": "https://www.macrumors.com/guide/airtags/"
+        },
+        {
+          "name": "Apple Support: What to do if you get an alert that an AirTag or tracker is with you",
+          "url": "https://support.apple.com/en-gb/119874"
+        },
+        {
+          "name": "9to5Mac: AirTag helps London couple recover stolen car",
+          "url": "https://9to5mac.com/2025/06/13/airtag-helps-london-couple-recover-stolen-car/"
+        },
+        {
           "name": "RAC: Car criminals using cheap tracking devices to target drivers",
           "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
-        },
-        {
-          "name": "Apple Newsroom: An update on AirTag and unwanted tracking",
-          "url": "https://www.apple.com/uk/newsroom/2022/02/an-update-on-airtag-and-unwanted-tracking"
-        },
-        {
-          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
-          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
         }
       ],
       "relatedGuides": [
-        "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "got-airtags-for-christmas-how-to-use-them-without-tracking-alerts",
+        "range-rover-tracker-check-thieves-airtag",
+        "check-car-for-gps-tracker"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1624204732809-9995dce9d77c",
@@ -3913,34 +3944,51 @@
     {
       "slug": "can-my-employer-track-my-work-van-or-film-me-uk",
       "date": "2026-12-11",
-      "title": "Can my employer track my work van or film me? UK rules",
-      "description": "Vehicle trackers and CCTV at work are common and usually legal if you're told. Hidden cameras in toilets and trackers on your own car are a different matter.",
-      "kicker": "Tracking devices",
-      "h1": "Workplace tracking and cameras: what's normal and what isn't",
-      "intro": "Telematics in work vans and CCTV in warehouses are part of working life for millions of people in the UK. But workers have rights, and there's a line between monitoring you've been told about and covert surveillance. Here's what the UK data watchdog says, and when to check for yourself. This is general information, not legal advice.",
+      "updated": "2026-12-31",
+      "title": "Can my employer track my work van? UK rules explained",
+      "description": "Usually yes, if you've been told and there's a good reason. What about evenings and weekends, your own car, and cameras at work? The UK rules in plain English.",
+      "kicker": "Work vehicles",
+      "h1": "Can my employer track my work van?",
+      "intro": "Usually yes, as long as they've told you, have a clear reason, and don't collect more than they need. They shouldn't be following you in your own time, and they have no business putting a tracker on your own car. This covers UK data protection rules in general terms and isn't legal advice.",
       "paragraphs": [
-        "In October 2023 the Information Commissioner's Office published guidance on monitoring workers. Employers must tell workers about the nature, extent and reasons for monitoring, have a clear purpose, use the least intrusive way to achieve it, and carry out a data protection impact assessment where the risk is high. Workers can ask for the data collected about them. In the ICO's survey, 19% of people believed they'd been monitored by an employer.",
-        "Work vehicles. A tracker in a company van or car is common and usually legitimate if your employer has told you. Some systems let you switch tracking off outside working hours. A tracker on your own car, put there without your knowledge, is not normal workplace monitoring.",
-        "Cameras. CCTV in a warehouse, shop floor or car park is normal if it's signposted. Cameras in toilets, changing rooms or showers are not acceptable, and secretly filming someone there can be voyeurism, a criminal offence. We've covered UK cases where staff toilets and changing areas were targeted, including a hospital staff toilet in Belfast.",
-        "If you think you're being covertly watched: check your own car with ValeScan's Bluetooth scan, magnetic search and guided vehicle check, and use Tracker Watch to spot a device that follows you. In a changing area, look up at ceiling tiles, vents and smoke alarms, and run the Wi-Fi check to flag camera-like devices. Then raise it with HR, your union or the police, depending on what you find.",
-        "You can also make a subject access request to your employer for the monitoring data they hold about you."
+        "## What they have to tell you",
+        "The Information Commissioner's Office says employers must tell workers what monitoring they do, how much and why. They should have a clear purpose, use the least intrusive way of doing it, and assess the risks first where those are high. So the tracker in your van should be in your contract, your handbook or a policy you can read.",
+        "## Evenings and weekends",
+        "If you're allowed to use the van privately, tracking your private journeys is hard to justify, and guidance for fleet managers says not to do it. Many systems can be switched off for private trips. Ask how yours works, and get the answer in writing.",
+        "## Can they do it in secret?",
+        "Only in rare cases, such as a real suspicion of crime or serious misconduct, and only for a limited time. Lawyers who've looked at the ICO's guidance say employers should still mention in their policies that it could happen.",
+        "## Your own car",
+        "A tracker you don't know about on your own car isn't normal workplace monitoring. It might not be your employer at all. Search it with our [step-by-step car check](/news/how-to-find-a-tracker-on-your-car-step-by-step/). ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is a free look for Bluetooth tags. SIM trackers are trickier. The magnet check can help, but look by hand too.",
+        "## Cameras at work",
+        "CCTV on a shop floor or in a yard is normal if there are signs. A camera in a toilet, shower or changing room is not. If you find one, don't touch it: photograph it, keep other people out, and call the police on 101 before you tell your manager. Secretly filming someone undressing can be a crime.",
+        "## What you can do",
+        "Ask for the monitoring policy. You can also ask for a copy of the data they hold about you, including location records, with a subject access request, which is free. If you're not happy with the answer, speak to your union, Acas or the ICO. Don't unplug a company tracker yourself, because that could land you in trouble."
       ],
       "takeaways": [
-        "Employers must tell you about monitoring, have a clear purpose and use the least intrusive method (ICO guidance, October 2023).",
-        "A tracker on a company vehicle you've been told about is normal. One on your own car isn't.",
-        "Cameras in toilets, changing rooms or showers are never acceptable. Report them.",
-        "Check your car and changing areas with ValeScan, then go to HR, your union or the police.",
+        "A tracker in a company van is usually fine if you've been told about it and why it's there.",
+        "Tracking you in your own time, or on your own car, is a different matter.",
+        "You can ask to see the location data your employer holds about you, for free.",
+        "A camera in a toilet or changing room is never normal. Photograph it and call 101.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
           "name": "ICO: ICO publishes guidance to ensure lawful monitoring in the workplace",
           "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2023/10/ico-publishes-guidance-to-ensure-lawful-monitoring-in-the-workplace"
+        },
+        {
+          "name": "Pinsent Masons: UK's data regulator issues new guidance on monitoring workers",
+          "url": "https://www.pinsentmasons.com/out-law/news/uks-data-regulator-issues-new-guidance-on-monitoring-workers"
+        },
+        {
+          "name": "Expert Market: UK law on vehicle tracking devices",
+          "url": "https://www.expertmarket.com/uk/vehicle-tracking/uk-law-vehicle-tracking-devices"
         }
       ],
       "relatedGuides": [
-        "check-car-for-gps-tracker",
-        "hidden-camera-detector"
+        "check-campervan-motorhome-van-for-trackers",
+        "does-my-car-have-a-built-in-tracker",
+        "check-car-for-gps-tracker"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1768400554801-2002b63e0591",
@@ -4006,23 +4054,31 @@
     {
       "slug": "airtag-slipped-in-bag-night-out-date-what-to-do",
       "date": "2026-12-11",
-      "title": "Night out or first date: what to do if someone slips a tracker in your bag",
-      "description": "A woman in Philadelphia got an AirTag alert after a night out in a bar. How tags get slipped into bags and coats, how to find one, and how to get home safely.",
-      "kicker": "Bluetooth trackers",
-      "h1": "Tracker alert after a night out? What to do",
-      "intro": "It's the Christmas party season, which means crowded bars, coats piled on chairs and bags on the floor. That's exactly when a tracker can be slipped in unnoticed. Here's what to do if your phone warns you, or if something just doesn't feel right.",
+      "updated": "2026-12-31",
+      "title": "Tracker in your bag after a night out? What to do",
+      "description": "Your phone says a tracker is moving with you after a night out or a date. Don't go straight home. What to do in the next ten minutes, and where tags get slipped in.",
+      "kicker": "Nights out",
+      "h1": "What if someone slips a tracker in your bag on a night out?",
+      "intro": "Don't go straight home. Stay somewhere busy, tell a friend or the staff, and screenshot the alert. Then make the tracker play a sound and go through your bag and coat. If someone's following you or you feel in danger, call 999.",
       "paragraphs": [
-        "In January 2022, a woman in Philadelphia got an iPhone alert during a night out with friends in a bar: an unknown AirTag was moving with her and its owner could see her location. She later saw on a map where it had followed her. It seemed to fall off before she got home, she never found it, and her police report went nowhere. It's a common pattern.",
-        "If you get an alert: don't go straight home. Go somewhere busy and safe, or stay with friends. On iPhone, tap the alert and use Play Sound or Find Nearby to locate it. On Android, open the alert or run Scan now under Safety & emergency, then play a sound. Check your bag's outer pockets and lining, coat pockets and hood, and any shopping bags.",
-        "If you find it: hold your phone against an AirTag to see its serial number and part of the owner's phone number or email, and screenshot it. Apple says it can give the paired account details to police on a valid request. Then report it, on 999 if you feel in danger or 101 otherwise.",
-        "Alerts take time to fire, and in a crowded bar your phone is surrounded by other people's tags. ValeScan's Tracker Watch takes short Bluetooth snapshots while you're out and flags a device that keeps turning up in different places, with a map you can show police. Run it on the way home after a night out or a first date. ValeScan's Bluetooth scan also helps you find the tag by watching the signal get stronger as you get closer.",
-        "Simple habits help: keep your bag zipped and on your lap or between your feet, and don't leave coats in a pile."
+        "## In the next ten minutes",
+        "Stay with people. Bar staff, door staff, a hotel reception or an all-night shop will all do. If you're already in a taxi, ask to be dropped somewhere busy and not at your door. Text a friend your location and tell them why.",
+        "## Find it",
+        "Tap the alert and choose Play Sound. It's hard to hear in a bar, so try a toilet or a quiet lobby. iPhones may offer Find Nearby, which points you to an AirTag. Then empty your bag: outside pockets first, then the lining, make-up bag, coat pockets, hood and cuffs, and any shopping bags.",
+        "## No alert, but something feels off?",
+        "Alerts take time, and a tag has to have travelled with you. On Android, use Scan now under Unknown tracker alerts in Settings. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is free and works on iPhone and Android. In a packed bar you'll see other people's tags, so do it once you've moved somewhere quieter, then again further on. One that's still there is the one to look for.",
+        "## When you find it",
+        "Photograph it where it was. Hold an AirTag against your phone for its serial number and the last four digits of the owner's number, and screenshot that. Then think who it could belong to before you panic: a friend who dropped their keys in your bag is the happy version. If you can't explain it, keep it with you somewhere public and ring the police on 101, or 999 if you're in danger. Ask them before you switch it off.",
+        "## If you can't find it",
+        "In a case in Philadelphia, a woman's phone warned her about an AirTag on a night out, and it seemed to drop off before she got home. She never found it. That happens. Keep the screenshots, report it, and check your bag and coat again in daylight.",
+        "## Next time",
+        "Keep your bag zipped and on your lap, not on the back of a chair, and don't leave your coat in a pile. Switch tracker alerts on before you go out, and share your location with one friend for the evening."
       ],
       "takeaways": [
-        "Got an alert? Don't go straight home. Go somewhere safe and busy, or stay with friends.",
-        "Use Play Sound or Find Nearby, and check bag pockets, linings, coats and hoods.",
-        "Tap a found AirTag to see its serial number, screenshot it, and report it: 999 in danger, 101 otherwise.",
-        "Run ValeScan Tracker Watch on the way home to spot a tag that follows you.",
+        "Got an alert? Stay somewhere busy and don't go straight home.",
+        "Screenshot it, play the sound, then empty your bag and coat completely.",
+        "Scan once you're away from the crowd, then again further on.",
+        "999 if you're in danger, or 101 to report it. National Stalking Helpline: 0808 802 0300.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
@@ -4031,12 +4087,8 @@
           "url": "https://6abc.com/apple-airtag-tracking-followed-airtage-police/11485178/"
         },
         {
-          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
-          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
-        },
-        {
-          "name": "Apple Newsroom: An update on AirTag and unwanted tracking",
-          "url": "https://www.apple.com/uk/newsroom/2022/02/an-update-on-airtag-and-unwanted-tracking"
+          "name": "Apple Support: What to do if you get an alert that an AirTag or tracker is with you",
+          "url": "https://support.apple.com/en-gb/119874"
         },
         {
           "name": "Google Android Help: Find unknown trackers",
@@ -4044,8 +4096,9 @@
         }
       ],
       "relatedGuides": [
-        "airtag-tracker-detection",
-        "bug-sweep"
+        "tracker-alert",
+        "airtag-found-moving-with-you-what-to-do",
+        "how-to-find-a-hidden-airtag-car-bag-coat"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1647071012620-1f30c06e32a0",
@@ -4118,42 +4171,53 @@
     {
       "slug": "how-do-airtags-track-you-how-far-explained",
       "date": "2026-12-11",
-      "title": "How do AirTags track you, and how far can they reach? Explained simply",
-      "description": "An AirTag has no GPS and no SIM, yet it can show a location almost anywhere. How the Find My network works, what that means for stalking, and how to find one.",
-      "kicker": "Bluetooth trackers",
-      "h1": "How AirTags actually track people",
-      "intro": "An AirTag is a small disc with a battery, a speaker and a Bluetooth chip. It has no GPS and no mobile connection. So how can someone see where it is from the other side of the country? The answer explains both why they're so effective and how you can find one.",
+      "updated": "2026-12-31",
+      "title": "How far can an AirTag track you? Range explained",
+      "description": "An AirTag has no GPS, but it can report from almost anywhere there's an iPhone nearby. How it works, how often it updates, and what that means if one's on you.",
+      "kicker": "AirTags explained",
+      "h1": "How far away can an AirTag be tracked?",
+      "intro": "There's no set limit. An AirTag's own Bluetooth signal only reaches nearby phones, but any passing iPhone can pass its location on to the owner. So in a town it can be followed from the other side of the world, and in an empty valley it may not update for hours.",
       "paragraphs": [
-        "AirTags use Apple's Find My network. The tag sends out a short Bluetooth signal. Any nearby Apple device that's part of the network picks it up, adds its own location and passes that on, encrypted, to the tag's owner. With hundreds of millions of Apple devices around, an AirTag in a busy town updates its location often. In a remote area with few iPhones nearby, it may not update for a long time.",
-        "Bluetooth range is short, typically tens of metres at most, but that doesn't matter: the 'range' of an AirTag is anywhere there's an Apple device nearby. Samsung SmartTags and Google-network tags work in a similar way using their own phones.",
-        "That's what makes them easy to misuse. They're cheap, the battery lasts around a year, and they need no subscription. Apple says AirTag was designed to help people locate their belongings, not to track people, and has added anti-stalking features: unknown tracker alerts, a sound when a tag has been away from its owner for a while, and the ability to see a tag's serial number by holding a phone near it.",
-        "The same Bluetooth signal that lets the tag report its location is what lets you find it. ValeScan's Bluetooth scan shows AirTags and other tags near you, and the signal strength rises as you get closer, which helps you find one hidden in a car or bag. Tracker Watch flags a tag that keeps turning up wherever you go, on Android and iPhone.",
-        "GPS trackers are different. They have their own GPS and a SIM card and report over mobile data, so they don't appear in Bluetooth scans. Those need a hands-on and magnetic search."
+        "## How it works",
+        "An AirTag has no GPS and no SIM card. It gives out a small Bluetooth signal. Apple devices nearby hear it, add their own location and send that to the owner through the Find My network, encrypted so that Apple can't read it. Those devices belong to strangers who never know they've helped.",
+        "## Is it live tracking?",
+        "Not quite. The owner sees where it was last picked up. On a busy street that could be a moment ago. On a quiet road at night it could be hours old. It shows roughly where a car is parked overnight very well, which is the part that matters if somebody's following you.",
+        "## Can you block it by switching your phone off?",
+        "No. It doesn't need your phone. Turning off your Bluetooth or location only stops your own phone warning you. The way to stop an AirTag is to find it and take the battery out, and it's worth [reading this first](/news/how-to-disable-an-airtag-tracking-you/).",
+        "## How long does it last?",
+        "About a year on one coin battery, which anyone can swap. So a tag hidden last winter could still be working.",
+        "## Will it warn you?",
+        "Often. iPhones and Android phones can both alert you to an AirTag that's away from its owner and moving with you. The tag also plays a sound after somewhere between 8 and 24 hours apart from its owner, though it's easy to miss under a car, and some people take out the speaker. If the owner is with you a lot, you may get no warning at all.",
+        "## How to find one",
+        "The same signal that gives your location away also gives the tag away. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is free and looks for AirTags, SmartTags and Tiles near you, and Active Hunt climbs as you get closer. Then use your hands: [where to look in a car, bag or coat](/news/how-to-find-a-hidden-airtag-car-bag-coat/).",
+        "## AirTag or GPS tracker?",
+        "A GPS tracker has its own satellite receiver and SIM card, so it doesn't rely on passing phones and can report every few seconds. It also won't show up in a Bluetooth scan. [Which one can your phone detect?](/news/gps-tracker-vs-airtag-which-can-your-phone-find/)"
       ],
       "takeaways": [
-        "AirTags have no GPS. They report through nearby Apple devices on the Find My network.",
-        "Their effective range is anywhere there are Apple devices around.",
-        "Their Bluetooth signal is also how you find them: use ValeScan's Bluetooth scan and Tracker Watch.",
-        "GPS trackers with SIM cards are different and need a physical and magnetic search.",
+        "No fixed range: an AirTag reports wherever there's an Apple device close by.",
+        "It shows the last place it was picked up, not a live dot.",
+        "Switching off your own phone or Bluetooth doesn't stop it.",
+        "Found one? Photograph it, leave it in place and get somewhere safe. Call 101, or 999 if you're in danger. National Stalking Helpline: 0808 802 0300.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
+          "name": "MacRumors: AirTag guide",
+          "url": "https://www.macrumors.com/guide/airtags/"
+        },
+        {
+          "name": "Apple Support: What to do if you get an alert that an AirTag or tracker is with you",
+          "url": "https://support.apple.com/en-gb/119874"
+        },
+        {
           "name": "Apple Newsroom: An update on AirTag and unwanted tracking",
           "url": "https://www.apple.com/uk/newsroom/2022/02/an-update-on-airtag-and-unwanted-tracking"
-        },
-        {
-          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
-          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
-        },
-        {
-          "name": "Apple Newsroom: Apple and Google deliver support for unwanted tracking alerts in iOS and Android",
-          "url": "https://www.apple.com/uk/newsroom/2024/05/apple-and-google-deliver-support-for-unwanted-tracking-alerts-in-ios-and-android/"
         }
       ],
       "relatedGuides": [
         "airtag-tracker-detection",
-        "check-car-for-gps-tracker"
+        "how-to-find-a-hidden-airtag-car-bag-coat",
+        "how-to-disable-an-airtag-tracking-you"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1620376148637-760cb55602d8",
@@ -4691,42 +4755,51 @@
     {
       "slug": "airport-parking-christmas-check-car-for-tracker",
       "date": "2026-12-15",
-      "title": "Flying over Christmas? Check your car for a tracker when you collect it from airport parking",
-      "description": "Your car sits for days in a place you don't control, and some 'meet and greet' firms have been caught misusing cars. A five-minute check when you get it back.",
-      "kicker": "GPS trackers",
-      "h1": "Airport parking: a five-minute check when you get your car back",
-      "intro": "Millions of people leave their cars at airports over Christmas. Almost always the car comes back exactly as it left. But a car left for days in a place you don't control is a car someone else could tag, and it's worth a quick look before you drive home.",
+      "updated": "2026-12-31",
+      "title": "Airport parking: check your car when you get it back",
+      "description": "What to photograph before you hand over the keys, and a five-minute check of the mileage, dashcam and outside of the car when you pick it up again.",
+      "kicker": "Airport parking",
+      "h1": "What should you check after airport parking?",
+      "intro": "Check the mileage, the dashcam and the bodywork before you leave the car park, then have a quick feel round the outside for anything stuck on. Most cars come back just as they were left. But you've handed your keys to strangers for a week or two, so five minutes is well spent.",
       "paragraphs": [
-        "Trading Standards has warned about rogue 'meet and greet' airport parking firms that promised secure compounds but left customers' cars in fields, on residential streets or in pub car parks. Even with a reputable firm, your car and its keys are out of your hands while you're away.",
-        "Thieves interested in high-value cars use cheap trackers to find out where cars are kept. The RAC has reported gangs hiding small tags in wheel arches, behind fuel caps, in roof linings and storage areas. A car that's been away from you for a week and then driven straight home could lead someone to your driveway.",
-        "The five-minute check: walk round the car with ValeScan's Bluetooth scan open and see if a tag appears or gets stronger near one spot. Look in the wheel arches, under the bumpers, behind the number plate and in the boot. Check the OBD port under the dashboard for anything plugged in. ValeScan's guided vehicle check walks you through it, and the magnetic search helps you find a magnetic GPS box that wouldn't show on Bluetooth.",
-        "On the drive home, let Tracker Watch run. It takes short Bluetooth snapshots and flags a device that keeps turning up in different places as you move. Your phone's own unknown tracker alerts may also warn you, though they can take a while.",
-        "Trackers can work for you too. A London couple whose Jaguar was stolen from outside their home in 2025 found it on a nearby street using an AirTag they'd hidden inside it. If you leave a tag in your own car, you'll know where it is, and you can tell it apart from any you didn't put there."
+        "## Before you hand over the keys",
+        "Photograph the mileage, the fuel gauge and all four sides of the car, with the date showing if you can. Take your house keys off the ring. Clear out anything with your address on it, and remove your home address from the sat nav or log out of your profile. Leave the dashcam running if it has a parking mode.",
+        "## Why the mileage matters",
+        "In a case reported in December 2026, a man came back to a car park near Stansted to find more than 22 extra miles on his Mercedes. He'd photographed the mileage, so he checked his dashcam. It showed the car being used to ferry other passengers to a hotel.",
+        "When Which? put GPS trackers on cars left with meet and greet firms at Heathrow and Gatwick in 2024, one was driven at nearly 70mph in a 50 limit and left in the garden of an abandoned rectory. Loose change went missing from all three.",
+        "## When you pick it up",
+        "Compare the mileage and photos before you drive away, and report anything wrong there and then, in writing. Then walk round the car once. Feel inside the wheel arches, behind the bumpers and number plates, and by the tow bar. Look at the diagnostic port under the dash and check nothing's been left in the boot or under the seats.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is free and takes a minute, though other people's tags will show up in a busy car park, so do it again once you've stopped somewhere quieter. SIM trackers are trickier. The magnet check can help, but look by hand too.",
+        "## If you find a tracker",
+        "Don't drive it home. Photograph it, leave it in place and call the police on 101, or 999 if you're in danger. Tell the parking firm afterwards.",
+        "## Choosing where to park",
+        "Book through the airport or a firm you've checked. Ask where the car will actually be kept, whether they insure it while it's with them, and check any accreditation badge with the scheme that issues it. Park and ride, where you keep your own keys, avoids most of this."
       ],
       "takeaways": [
-        "Book airport parking through the airport's own site or an accredited firm. Pay by credit card.",
-        "When you collect the car, walk round it with a Bluetooth scan and check arches, bumpers, number plate, boot and OBD port.",
-        "Run ValeScan Tracker Watch on the drive home.",
-        "Found something? Photograph it, leave it in place and call the police before you drive it home.",
+        "Before: photograph the mileage and all four sides, and take your house keys and home address with you.",
+        "After: check mileage, dashcam and bodywork before you leave, then feel round the outside.",
+        "Park and ride lets you keep your keys.",
+        "Found a tracker? Don't drive it home. Photograph it and call 101, or 999 if you're in danger.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
+          "name": "Which?: Airport parking cowboys",
+          "url": "https://www.which.co.uk/news/article/airport-parking-cowboys-asa7C9w2MKO8"
+        },
+        {
+          "name": "Dexerto: Man discovers airport parking firm used his car as a taxi while he was away",
+          "url": "https://www.dexerto.com/entertainment/man-discovers-airport-parking-firm-used-his-car-as-a-taxi-while-he-was-on-vacation-3437278/"
+        },
+        {
           "name": "Trading Standards: Warwickshire Trading Standards advises holidaymakers to check where their cars are stored",
           "url": "https://www.tradingstandards.uk/news-policy-campaigns/news-room/2019/warwickshire-trading-standards-advises-holidaymakers-to-check-where-their-cars-are-stored/"
-        },
-        {
-          "name": "RAC: Car criminals using cheap tracking devices to target drivers",
-          "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
-        },
-        {
-          "name": "9to5Mac: AirTag helps London couple recover stolen car",
-          "url": "https://9to5mac.com/2025/06/13/airtag-helps-london-couple-recover-stolen-car/"
         }
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "how-to-find-a-tracker-on-your-car-step-by-step",
+        "hire-car-rental-car-tracker-check"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1760163288073-74799d2275c4",
@@ -4738,29 +4811,37 @@
     {
       "slug": "unknown-tracker-alert-innocent-reasons-how-to-tell",
       "date": "2026-12-16",
-      "title": "Got an unknown tracker alert? The innocent explanations, and how to tell if it's not",
-      "description": "A family member's AirTag, a borrowed car, someone on the same bus. Common harmless reasons for tracker alerts, and the signs that mean you should take it seriously.",
-      "kicker": "Bluetooth trackers",
-      "h1": "Unknown tracker alert: harmless or not?",
-      "intro": "An 'unknown tracker found moving with you' alert is frightening. Sometimes there's a simple explanation. Sometimes there isn't. Here's how to work out which, calmly and quickly.",
+      "updated": "2026-12-31",
+      "title": "Unknown tracker alert: innocent reasons and red flags",
+      "description": "Family keys, a borrowed car, a second-hand bag or someone on your train can all set off a tracker alert. How to tell a harmless one from one that matters.",
+      "kicker": "Tracker alerts",
+      "h1": "Is an unknown tracker alert always something bad?",
+      "intro": "No. It often turns out to be a family member's keys, a borrowed car, a second-hand bag or the person beside you on a long train journey. The question is whether the same tag is still with you once you've left them behind. If it is, and you can't explain it, take it seriously.",
       "paragraphs": [
-        "Common innocent reasons. A family member's or partner's tag on shared keys or in a shared bag, if it isn't set up in Family Sharing. A borrowed or hired car with the owner's tag in it. A bag, coat or item you bought second-hand with the previous owner's tag still inside. A long journey beside the same person, on a train, coach or plane, whose tag keeps pace with you.",
-        "Signs to take it seriously. The alert keeps coming back after you've left the person or vehicle it could belong to. You can't find the tag when you play a sound, or it's somewhere odd: taped under the car, sewn into a lining, hidden in a child's toy. Someone you're worried about seems to know where you've been. Or the alert came after time with an ex or someone you've had trouble with.",
-        "Find it. On iPhone, tap the alert, then Play Sound or Find Nearby. On Android, tap the alert or run Scan now under Settings, then Safety & emergency, then Unknown tracker alerts. ValeScan's Bluetooth scan shows the tags around you with signal strength, so you can walk towards the strongest and find where it's hidden, on Android or iPhone.",
-        "Identify it. Hold an iPhone or NFC Android phone against an AirTag to see its serial number and part of the owner's phone number or email. If you recognise it, that's your answer. If you don't, screenshot it.",
-        "Watch for a pattern. ValeScan's Tracker Watch logs Bluetooth devices over time and flags one that keeps turning up in different places, with a map and PDF report. A tag that follows you across several days and places is not a coincidence. Report it to the police on 101, or 999 if you're in danger."
+        "## The usual innocent reasons",
+        "A partner's or housemate's keys are in your bag or car. You've borrowed or hired a car with a tag in it. You bought a bag, coat or bike second-hand and the old owner's tag is still inside. You sat near the same person on a long journey. Somebody left their AirPods in your car, which can set off a similar alert.",
+        "## A quick test",
+        "Ask the people you've been with today. Then go somewhere else, on your own, without the bag, car or person you suspect. Is the tag still there when you scan again? If it's gone, it was probably theirs. If it's still with you, it's on you or in something you're carrying.",
+        "## Red flags",
+        "The alert keeps coming back on different days. The tag is somewhere it couldn't have fallen: taped under a bumper, inside a lining, behind a panel. Someone seems to know where you've been. It started after a break-up, a row, or time with someone who worries you. Any one of those is enough to report it.",
+        "## Find it and see whose it is",
+        "Tap the alert and play the sound. If that doesn't work, scan for it. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep shows the tags around you, and Active Hunt climbs as you get closer. Both are free. Hold an AirTag to your phone to see the last four digits of the owner's phone number, and compare them with the people you know. That settles most cases in a minute.",
+        "## If it's a family member's tag",
+        "Ask them to share it with you in Find My, so your phone stops warning you. If they hadn't told you it was in your bag or car, it's fair to ask why.",
+        "## If you can't explain it",
+        "Don't go straight home. Go somewhere public, screenshot the alert, photograph the tag where it is and ring 101, or 999 if you're in danger. Ask the police before you switch it off. Our [tracker alert page](/tracker-alert/) goes through it step by step."
       ],
       "takeaways": [
-        "Innocent causes: shared family tags, borrowed or hired cars, second-hand items, long journeys beside the same person.",
-        "Warning signs: alerts that keep returning, a hidden tag you can't find easily, or someone knowing where you've been.",
-        "Find it with Play Sound, Find Nearby or ValeScan's Bluetooth scan. Tap an AirTag to see its serial number.",
-        "Use Tracker Watch to see whether it follows you over days. Report it: 101, or 999 in danger.",
+        "Most often it's family keys, a borrowed or hired car, something second-hand, or a fellow passenger.",
+        "Move away from the likely owner and scan again. Is it still with you?",
+        "Hidden on purpose, or back on different days? Treat it as serious.",
+        "Found one? Photograph it, leave it in place and get somewhere safe. Call 101, or 999 if you're in danger. National Stalking Helpline: 0808 802 0300.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
-          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+          "name": "Apple Support: What to do if you get an alert that an AirTag or tracker is with you",
+          "url": "https://support.apple.com/en-gb/119874"
         },
         {
           "name": "Google Android Help: Find unknown trackers",
@@ -4773,8 +4854,8 @@
       ],
       "relatedGuides": [
         "tracker-alert",
-        "airtag-tracker-detection",
-        "check-car-for-gps-tracker"
+        "airtag-found-moving-with-you-what-to-do",
+        "tracker-travelling-with-you-android-alert-what-to-do"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1630993094890-f7d47e9dcf56",
@@ -4933,39 +5014,50 @@
     {
       "slug": "can-someone-listen-to-me-in-my-car-trackers-with-microphones",
       "date": "2026-12-19",
+      "updated": "2026-12-31",
       "title": "Can someone listen to me in my car? How to check",
-      "description": "Some cheap GPS trackers can record or stream sound, and connected-car apps can share more than location. How people spy through cars, and how to check yours.",
+      "description": "Some GPS trackers have a microphone and can be rung up to listen in. Where they have to sit to hear you, other ways your car can give you away, and how to check.",
       "kicker": "Listening devices",
-      "h1": "Is my car bugged? Trackers with microphones and other ways in",
-      "intro": "If someone seems to know what you've said in the car, as well as where you've been, there are several possible explanations. Some are high-tech, but most are cheap and easy to buy. Here's what to look for.",
+      "h1": "Can someone listen to you in your car?",
+      "intro": "Yes. Some GPS trackers have a microphone and a SIM card, so the owner can ring them and hear what's being said, with no light or sound in the car. To hear you clearly they need to be inside and close to the seats, so that's where to look first.",
       "paragraphs": [
-        "GPS trackers with audio. Many cheap GPS trackers sold online include a microphone and a SIM card, so the owner can call the device and listen, or have it record. They are often small black boxes held on with a magnet, or plugged into the car's power, such as the OBD port under the dashboard or a USB socket, so they never run flat. Domestic abuse charities have warned that trackers recording sound are being hidden in victims' cars.",
-        "Car apps and dealer access. Connected cars can share their location with whoever has the car's app or account. Someone involved in buying, servicing or paying for the car may have access. Some newer cars also have cameras that can be viewed remotely. Check who's linked to the car's app and ask the dealer who has access.",
-        "Dashcams and phones. Some dashcams record inside the cabin, with sound, and upload to the cloud. A phone left in the car, or a second phone tucked under a seat, can be used to listen too.",
-        "How to check: look in the places with power first: the OBD port, USB and 12V sockets, behind the dashboard trim and under the seats. Then the usual tracker spots: wheel arches, bumpers, number plate, boot and spare wheel well. ValeScan's magnetic search helps you find magnet-mounted boxes and the guided vehicle check takes you through each spot. Its Bluetooth scan picks up tags and some devices announcing themselves, and Tracker Watch flags anything that keeps following you. A SIM-based tracker doesn't use Bluetooth, so the hands-on search matters most.",
-        "If you find a device, photograph it in place and don't remove it yet. Get advice and report it to the police. Keep a log of what the other person has known and when."
+        "## Where to look",
+        "One maker says its tracker's microphone picks up speech from about 3 to 5 feet. So look within reach of the front seats: under and between them, up behind the dash, in the centre console, the seat-back pockets, and round the headlining and sun visors. Then the 12V and USB sockets and the diagnostic port, where something could be plugged in and never need charging.",
+        "You're looking for a small dark box, often with a magnet, or a USB plug or adaptor you don't recognise. The Cyber Helpline lists USB car chargers among the everyday items these can be hidden in.",
+        "## How long could it have been there?",
+        "The same maker quotes up to 10 days on a battery for location alone, and much less when somebody's listening. So a battery one needs regular visits. If it's powered by the car, it can stay for as long as it likes. Who has had your keys more than once?",
+        "## It might not be a bug",
+        "Check the simple things too. A dashcam may record sound inside the car and save it online. The car's own app may still be linked to an ex. A phone on a hands-free call, or an old phone left under a seat, can do the same job. If they only know where you've been, and not what you said, read [how to tell if your car is being tracked](/news/signs-your-car-is-being-tracked/) instead.",
+        "## What your phone can do",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The guided car check takes you round the seats, sockets and diagnostic port in order, and Quick Sweep looks for Bluetooth tags. Neither can hear a listening device that uses a SIM card. SIM trackers are trickier. The magnet check can help, but look by hand too.",
+        "## If you find one",
+        "Don't say anything about it in the car, and don't unplug it. Photograph it, get out, and ring the police from somewhere else: 101, or 999 if you're in danger. Until it's sorted, have private conversations away from the car, and don't plan anything sensitive in it. The National Stalking Helpline is 0808 802 0300."
       ],
       "takeaways": [
-        "Some cheap GPS trackers have microphones and SIM cards so the owner can listen in.",
-        "Check powered spots first: OBD port, USB and 12V sockets, behind trim and under seats.",
-        "Check who's linked to your car's app and ask your dealer who has access.",
-        "Use ValeScan's magnetic search and guided vehicle check, plus the Bluetooth scan and Tracker Watch.",
+        "A tracker with a microphone needs to be inside and near the seats to hear you well.",
+        "Check under the seats, dash, console, headlining, USB and 12V sockets, and the diagnostic port.",
+        "Rule out dashcams, the car's app and old phones too.",
+        "Found one? Say nothing in the car. Photograph it, get out, and call 101, or 999 if you're in danger.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "DomesticShelters.org: Abusers are monitoring and spying on victims through their cars",
-          "url": "https://www.domesticshelters.org/articles/identifying-abuse/abusers-are-monitoring-and-spying-on-victims-through-their-cars"
+          "name": "Logistimatics: GPS tracker listening device, what you hear",
+          "url": "https://logistimatics.com/blogs/guides/gps-tracker-listening-device"
         },
         {
-          "name": "RAC: Car criminals using cheap tracking devices to target drivers",
-          "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
+          "name": "The Cyber Helpline: Audio bugs, surveillance cameras and location trackers",
+          "url": "https://thecyberhelpline.com/guides/bugs-cameras-trackers"
+        },
+        {
+          "name": "DomesticShelters.org: Abusers are monitoring and spying on victims through their cars",
+          "url": "https://www.domesticshelters.org/articles/identifying-abuse/abusers-are-monitoring-and-spying-on-victims-through-their-cars"
         }
       ],
       "relatedGuides": [
-        "check-car-for-gps-tracker",
-        "bug-sweep",
-        "bug-detector-app"
+        "how-to-find-a-tracker-on-your-car-step-by-step",
+        "how-to-check-your-home-for-listening-devices-bugs",
+        "check-car-for-gps-tracker"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1584310881889-93bc9c4577ff",
@@ -4977,39 +5069,49 @@
     {
       "slug": "phone-magnetic-sensor-find-hidden-devices-how-it-works",
       "date": "2026-12-20",
-      "title": "How your phone's magnetic sensor helps find hidden trackers and cameras",
-      "description": "Every smartphone has a magnetometer for its compass. Used the right way it can point you to magnets and electronics hidden in a car or room. How to use it without false alarms.",
-      "kicker": "Surveillance",
-      "h1": "Using your phone's magnetometer like a sweeper",
-      "intro": "Your phone has a magnetic sensor, the magnetometer, that powers its compass. Plenty of 'bug detector' apps simply show its reading on a dial. On its own that's a recipe for false alarms. Used with a method, it's genuinely useful.",
+      "updated": "2026-12-31",
+      "title": "Can your phone's magnetic sensor find hidden trackers?",
+      "description": "Your phone's compass sensor can point you towards a magnet stuck to a car. How to use it without false alarms, and why it's a poor way to look for cameras.",
+      "kicker": "How it works",
+      "h1": "Can a phone's magnetic sensor find a hidden tracker?",
+      "intro": "Sometimes. Many car trackers are held on with a strong magnet, and the compass sensor in your phone can react to one from a few centimetres away. It also reacts to steel, speakers and the car itself. So use it to decide where to look closer, never as proof either way.",
       "paragraphs": [
-        "What it detects. The sensor measures magnetic fields around the phone. Magnets, steel and some electronics change that field. Many GPS trackers are fixed to cars with strong magnets, which the sensor picks up clearly at close range. Speakers, motors and some circuit boards also show up. Bike thieves, for example, use small magnetic GPS loggers on frames and subframes.",
-        "What causes false alarms. Anything metal: car body panels, radiators, steel furniture, light switches, the phone's own case magnets. A high reading next to a car's steel wheel arch means nothing on its own.",
-        "The method: compare like with like. Take a baseline reading on a similar spot you trust, such as the front left wheel arch, then compare the other three. Compare one smoke alarm with another, one plug socket with the next. A spot that reads very differently from its twin is worth a closer look. Move slowly and keep the phone at the same angle, because orientation changes the reading.",
-        "ValeScan's magnetic search is built around this approach: it shows you normal versus elevated readings as you sweep, and the guided vehicle and room checks tell you which pairs of places to compare. It works on Android and iPhone. Combine it with a Bluetooth scan for tags, and the Wi-Fi check for cameras.",
-        "Then use your hands and eyes. The sensor tells you where to look; a torch and a careful search tell you what's there."
+        "## What it's good for",
+        "It suits a magnetic box in a spot you can reach but can't see: the top of a wheel arch, the back of a bumper, behind a number plate, under a seat. Hold the phone close, move slowly and watch for a sharp jump over a small area.",
+        "## How to cut down false alarms",
+        "Compare like with like. Try the front left wheel arch, then the front right at the same height. A car is built much the same on both sides, so a spot that reads very differently from its twin is worth a feel with your hand. Take off a magnetic phone case or mount first, because it'll swamp the reading. Turn the phone as little as you can, since that changes the number too.",
+        "## What it's no good for",
+        "Cameras. When the Electronic Frontier Foundation tested 20 camera detector apps in December 2026, the magnetic check didn't find a hidden camera in any of them. For a room, [look by hand and check the Wi-Fi](/check-hotel-room-for-hidden-cameras/) instead. It won't help much with an AirTag either, which is better found by its Bluetooth signal.",
+        "## How ValeScan uses it",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. In the guided car check, the magnetic check shows a normal reading or an elevated one as you move round the outside, and tells you to look closer when it's elevated. It's there to back up your hands and eyes. It needs your phone to have the sensor, which most do. If yours has no compass, it won't work.",
+        "## So is it worth doing?",
+        "On a car, yes, as one step out of several. Do the Bluetooth scan for tags, search by hand, and use the magnet check for the places you can't see into. A normal reading doesn't mean there's nothing there. Our [step-by-step car check](/news/how-to-find-a-tracker-on-your-car-step-by-step/) puts them in order."
       ],
       "takeaways": [
-        "Your phone's magnetometer detects magnets, steel and some electronics, including magnet-mounted GPS trackers.",
-        "Metal causes false alarms, so compare similar spots rather than trusting one reading.",
-        "Move slowly and keep the phone at the same angle.",
-        "ValeScan's magnetic search and guided checks are built around comparing pairs of places, on Android and iPhone.",
+        "It can point to a magnet at very close range, so it's useful round the outside of a car.",
+        "Compare matching spots on each side, and take off a magnetic case first.",
+        "Don't rely on it for hidden cameras. Testing by the EFF found it didn't work.",
+        "Found one? Photograph it, leave it in place and get somewhere safe. Call 101, or 999 if you're in danger. National Stalking Helpline: 0808 802 0300.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
+        {
+          "name": "Electronic Frontier Foundation: We tested 20 apps that claim to find hidden cameras",
+          "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable"
+        },
         {
           "name": "Biker and Bike: Thieves are bugging bikes and following them home",
           "url": "https://www.bikerandbike.co.uk/thieves-are-bugging-bikes-and-following-them-home/"
         },
         {
-          "name": "RAC: Car criminals using cheap tracking devices to target drivers",
-          "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
+          "name": "YourMechanic: How to find a tracker hidden in your car",
+          "url": "https://www.yourmechanic.com/article/how-to-find-a-tracker-hidden-in-your-car"
         }
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "bug-sweep",
-        "bug-detector-app"
+        "how-to-find-a-tracker-on-your-car-step-by-step",
+        "do-bug-detector-apps-work-honest-answer"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1761084785896-dd93f20dae5c",
