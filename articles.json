@@ -191,7 +191,7 @@
         "Before you leave the venue, take a minute. Feel along the lining and side pockets of your bag, then every coat pocket and the hood. You're looking for a smooth disc a bit bigger than a £2 coin.",
         "Check your alerts work before you go out. On Android, look under Settings, Safety & emergency, Unknown tracker alerts. On iPhone, keep Bluetooth and Location Services on, and allow Tracking Notifications under Settings, Notifications.",
         "If your phone warns you about a tag, don't go straight home. Stay with friends or go somewhere busy, then use the alert to play a sound and find it.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, scans for Bluetooth tags nearby, and its Tracker Watch flags one that keeps turning up where you are. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't see trackers that only use a SIM card, or anything switched off, so check by hand too.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and Active Hunt gets warmer as you move closer to one. Keep your phone's own unknown tracker alerts switched on as well.",
         "Found a tag? Photograph it, keep it and tell the police: 101 in the UK, or 01481 222222 in Guernsey. If you're in danger, call 999. If you think someone is stalking you, the National Stalking Helpline is 0808 802 0300."
       ],
       "sources": [
@@ -413,7 +413,7 @@
       "takeaways": [
         "If your phone says an unknown AirTag or tracker is moving with you, don't dismiss it. Play a sound from the alert and look for the tag, especially around your car.",
         "Check the car where a tag can be pushed in quickly: under the bumpers, inside the wheel arches, behind the number plate, under the seats, in the boot lining and the glovebox.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, has a Bluetooth scan that helps you spot a tag nearby and walk towards the strongest signal, a guided vehicle check, and Tracker Watch to see whether one device keeps turning up with you. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't see GPS trackers that only use a SIM, or anything switched off.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find a tracker, photograph it where it is and leave it in place if you can. In the UK, report it to the police on 101, and call 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300."
       ],
       "sources": [
@@ -450,7 +450,7 @@
       "takeaways": [
         "In shared bathrooms, changing rooms and halls of residence, look at anything facing the shower, toilet or changing area: pens, hooks, chargers, air fresheners and smoke alarms. An object that is oddly thick, sits in a strange place or has a tiny hole facing you deserves a closer look.",
         "Turn the lights down and shine your phone torch across objects and small holes. A camera lens often throws back a small glint.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, gives you a guided room check and a magnetometer close-up check that can help flag hidden electronics in objects you can reach. It's honest about its limits, with no ads, no account and no weekly subscription trap. A camera that only records to a memory card won't appear in a Wi-Fi check, and nothing switched off will show up on a scan, so the look-and-touch check matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If you find something, don't remove it or look through what it recorded. Photograph it where it is, leave the room, tell the site staff and report it to the police: in the UK call 101, or 999 if you're in danger."
       ],
       "sources": [
@@ -740,7 +740,7 @@
       "takeaways": [
         "Be wary of chargers, adapters and other plug-in gadgets given to you by someone you have reason to distrust. If in doubt, swap them for ones you bought yourself.",
         "Look closely at anything plugged in that you didn’t buy: an unusually heavy or warm charger, a tiny hole, a light that stays on, or a brand you don’t recognise.",
-        "ValeScan can help you check: its Bluetooth scan helps you spot unfamiliar devices nearby, the Wi-Fi camera check lists devices on your home network, and the magnetometer close-up check can help flag electronics inside an object. It can’t find devices that only use mobile data, record to a memory card, or are switched off.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It lists Bluetooth devices nearby and devices on the Wi-Fi you've joined, so you can look into anything you don't recognise. A bug that uses a SIM card, or one that's switched off, won't show up, so check sockets, chargers and adapters by hand too.",
         "If you find something, photograph it in place, don’t remove it, get somewhere safe and report it to the police on 101. If you’re in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
       ],
       "sources": [
@@ -835,7 +835,7 @@
       "takeaways": [
         "In shared toilets, changing rooms and rest rooms at work, notice anything new or out of place: a small box, cube, pen, hook, air freshener or charger, especially one facing the toilet, shower or where people change.",
         "Look for a tiny hole, a lens glint when you shine your phone torch at it, or a slot for a memory card. Many hidden cameras look like nothing at all.",
-        "ValeScan’s magnetometer close-up check can give an extra clue that an object has electronics inside, and its Wi-Fi check can help you spot camera-like devices on a network. A Wi-Fi check won’t find a camera that only records to a memory card, and no scan is a guarantee, so trust your eyes too.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If you find something, photograph it where it is and don’t remove it if you can avoid it. Tell a manager you trust and report it to the police on 101, or 999 if you’re in danger."
       ],
       "sources": [
@@ -871,7 +871,7 @@
       ],
       "takeaways": [
         "If someone keeps turning up where you are, don't put it down to coincidence. Check the things that go everywhere with you: coat linings and pockets, bags, purses, gym kit and your car.",
-        "Take any unexpected beep or “unknown tracker” alert seriously. ValeScan's Bluetooth scan and Tracker Watch can help you spot a tag that keeps turning up with you, as an extra check alongside your phone's own alerts.",
+        "Take any unexpected beep or \"unknown tracker\" alert seriously. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and Active Hunt gets warmer as you move closer to one. Keep your phone's own unknown tracker alerts switched on as well.",
         "Be realistic about the limits: a Bluetooth scan won't pick up a tracker that is switched off, out of range, or a GPS unit that only uses mobile data.",
         "If you find something, photograph it where it is, don't remove or switch it off yourself, get somewhere safe and report it to the police on 101. The National Stalking Helpline is on 0808 802 0300. If you're in danger, call 999."
       ],
@@ -913,7 +913,7 @@
       "takeaways": [
         "In bedrooms and bathrooms, look for anything new or slightly odd: a USB stick or plug adapter left in a socket, a pen or bottle that never moves, or anything angled towards the bed, shower or toilet.",
         "Pick items up and check for a tiny lens or pinhole. Shining a torch across the room can help you spot the glint of a lens.",
-        "ValeScan's magnetometer close-up check and guided room check give you an extra way to check suspicious objects, and its Wi-Fi camera check helps you spot cameras on the network. Be realistic: cameras that only record to a memory card, like many disguised gadgets, won't show up on a Wi-Fi or Bluetooth scan, so the hands-on check matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If you find something, photograph it where it is, don't remove or switch it off, get somewhere safe and report it to the police on 101. If you're in danger, call 999."
       ],
       "sources": [
@@ -954,7 +954,7 @@
       "takeaways": [
         "When you stay in a room someone else controls, such as a lodging, a shared house or a friend of a friend's spare room, take a few minutes to look round the bedroom and bathroom. Check anything pointing at the bed, shower or toilet, and anything new or that doesn't quite fit.",
         "Look closely at clocks, chargers, plug adapters, smoke alarms and ornaments for a tiny lens or pinhole, and shine a torch across the room to catch the glint of a lens.",
-        "ValeScan helps you check: its guided room check and magnetometer close-up check give you an extra way to examine suspicious objects, and its Wi-Fi camera check helps you spot cameras on the network. It can't find cameras that only record to a memory card, wired devices or anything switched off, so the hands-on look still matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "Before handing a phone or laptop in for repair, back it up, remove anything private you can, and use a repair business you trust.",
         "If you find something, photograph it where it is, don't remove or switch it off, get somewhere safe and report it to the police on 101. If you're in danger, call 999."
       ],
@@ -997,7 +997,7 @@
       "takeaways": [
         "If someone seems to know where you've been, or turns up where you park, check your car. Look under the bumpers and wheel arches, behind the number plates, under the seats and in the boot, glovebox and door pockets.",
         "Look for anything that doesn't belong: a small box, a puck-shaped tag, something held on by a magnet or tape, or loose wiring you don't recognise.",
-        "ValeScan helps you check: its Bluetooth scan and Tracker Watch help you spot tags such as AirTags, SmartTags and Tiles that keep turning up with you, and its guided vehicle check walks you round the car. It can't find GPS trackers that only use mobile data, wired devices or anything switched off, so the hands-on look still matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find something, photograph it where it is, don't remove it, drive somewhere safe and report it to the police on 101. If you're in danger, call 999. For stalking advice and support, call the National Stalking Helpline on 0808 802 0300."
       ],
       "sources": [
@@ -1035,7 +1035,7 @@
       "takeaways": [
         "Check your hotel room when you arrive, and look again if anyone else has been in it, including colleagues or friends. Pay most attention to the bathroom and the area around the bed.",
         "Look for anything that doesn't belong or is pointing at the toilet, shower or bed: an object under a towel, a small box or gadget on a shelf or countertop, or a tiny lens or light.",
-        "ValeScan helps you check: its guided room check walks you through the likely spots, the magnetometer check helps you look closer at a suspicious object, and the Wi-Fi camera check helps you spot cameras on the network. It can't find cameras that only record to a memory card or anything switched off, so the hands-on look still matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If you find something, photograph it where it is, don't remove it, go somewhere safe and tell hotel security and the police. Abroad, use the local police number; in the UK, call 101, or 999 if you're in danger."
       ],
       "sources": [
@@ -1077,7 +1077,7 @@
       "takeaways": [
         "Take it seriously if someone keeps knowing where you've been or repeating things you said in private. Write down when it happens; a record helps the police.",
         "Check your car: look around the bumpers, wheel arches, under the seats and in the boot for a small box or tag that doesn't belong. A garage can help you look underneath. At home or work, look for plugs, adaptors or sockets that are new, out of place or slightly different from the rest.",
-        "ValeScan helps you check: its Bluetooth scan and Tracker Watch help you spot tags such as AirTags that keep turning up with you, and the guided vehicle and room checks walk you through likely spots. It can't find GPS trackers that only use mobile data, wired devices or anything switched off, so the hands-on look still matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The guided checks take you round the room and the car, the free Quick Sweep looks for Bluetooth tags such as AirTags, and the Wi-Fi check looks for camera-like devices on the network you've joined. It can't see a camera that only records to a memory card. SIM trackers are trickier too, so look by hand as well.",
         "If you find something, photograph it where it is, don't remove it, get somewhere safe and report it to the police on 101. If you're in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
       ],
       "sources": [
@@ -1116,7 +1116,7 @@
       "takeaways": [
         "Before you change in a studio, salon, fitting room or rented space, take a few seconds to look at anything facing where you'll undress. Ask yourself whether each object makes sense there: a bedside-style alarm clock in a changing room is a reason to look closer.",
         "Check clocks, chargers, plug adapters, smoke alarms and ornaments for a tiny lens or pinhole. A torch shone across the room can catch the glint of a lens.",
-        "ValeScan helps you check: its guided room check walks you through the usual hiding spots, its magnetometer close-up check gives you an extra way to examine a suspicious object, and its Wi-Fi camera check helps you spot cameras on the network. It can't find cameras that only record to a memory card, like the one in this case, or anything wired or switched off, so the hands-on look still matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If you're uneasy, you can ask to change somewhere else or turn the object to face the wall. You don't have to explain why.",
         "If you find something, photograph it where it is, don't remove or switch it off, get somewhere safe and report it to the police on 101. If you're in danger, call 999."
       ],
@@ -1159,7 +1159,7 @@
       "takeaways": [
         "Don't ignore an unknown tracker alert on your phone. Open it, use the option to play a sound if one is offered, and look for the tag.",
         "If you find one tracker, keep looking. Check the boot and spare wheel well, under the seats, the glovebox, door pockets, wheel arches and bumpers, and your bags and coats. A trusted garage can help look at places that are hard to reach.",
-        "ValeScan helps you check: its Bluetooth scan helps you spot trackers nearby, Tracker Watch flags a tag that keeps turning up with you, and its guided vehicle check walks you through the usual hiding spots. It can't find GPS trackers that use mobile data only, wired devices or anything switched off, so the hands-on search still matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find something, photograph it where it is, don't remove it, get somewhere safe and report it to the police on 101. If you're in danger, call 999.",
         "For confidential advice, call the National Stalking Helpline on 0808 802 0300."
       ],
@@ -1198,7 +1198,7 @@
       "takeaways": [
         "If you work in other people's homes, or stay over as a guest, take a moment to look at anything pointing at a toilet, shower or bed. Air fresheners, chargers, clocks and smoke alarms in odd places are worth a closer look, especially if you can see a tiny hole or lens.",
         "Shine a phone torch across anything suspicious and look for a small reflection that could be a lens.",
-        "ValeScan helps you check: its magnetometer close-up check helps you spot electronics inside an everyday object, its Bluetooth scan lists nearby devices, and its Wi-Fi camera check looks for cameras on the network you're connected to. Cameras that only record to a memory card, like the ones in this case, won't show up on a network scan, so the close-up check and your own eyes matter most.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If you find something, don't touch or remove it. Photograph it where it is, leave the room calmly and report it to the police on 101, or 999 if you feel in danger."
       ],
       "sources": [
@@ -1236,7 +1236,7 @@
       "takeaways": [
         "If you see someone crouching by or under your parked car for no clear reason, take it seriously. Note the time and place and check the car as soon as it's safe to do so.",
         "Use a torch to look underneath: the rear axle, wheel arches, bumpers and towbar area are common spots for small magnetic boxes. Look for anything that doesn't match the rest of the car, such as a clean box on a dirty underside.",
-        "ValeScan's guided vehicle check walks you round the car, its magnetometer close-up check helps you spot hidden electronics, and its Bluetooth scan and Tracker Watch help you spot tags that keep turning up with you. GPS trackers that only use mobile data, or devices that are switched off, won't show up in a scan, so your own eyes under the car still matter.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find something, don't remove it. Photograph it in place, move somewhere safe, and report it to the police on 101, or 999 if you feel in danger."
       ],
       "sources": [
@@ -1279,7 +1279,7 @@
         "After a break-up, or if someone seems to know things they shouldn't, check the high places in your home: tops of cupboards and wardrobes, shelves, and anything pointing at where you sit or sleep. Look behind the TV for plugs, adaptors or small boxes you don't recognise.",
         "Check your car too: wheel arches, behind the wheels, the bumpers, under the seats and in the boot. A garage can help you look underneath.",
         "Change your passwords, turn on two-step verification and check which devices are signed in to your email, social media and router. Smart cameras and plugs on your Wi-Fi should all be ones you set up yourself.",
-        "ValeScan helps you check: its Wi-Fi camera check helps you spot camera-like devices on the network you're connected to, the Bluetooth scan and Tracker Watch help you spot tags such as AirTags, and the guided room and vehicle checks walk you through likely spots. It can't find cameras that only record to a memory card, wired devices, GPS trackers using mobile data only, or anything switched off.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The guided checks take you round the room and the car, the free Quick Sweep looks for Bluetooth tags such as AirTags, and the Wi-Fi check looks for camera-like devices on the network you've joined. It can't see a camera that only records to a memory card. SIM trackers are trickier too, so look by hand as well.",
         "If you find something, photograph it where it is, don't remove it, get somewhere safe and report it to the police on 101. If you're in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
       ],
       "sources": [
@@ -1355,7 +1355,7 @@
       "takeaways": [
         "If someone seems to know where you've been, or calls as soon as you drive off, check the car. Look under the bumpers, inside the wheel arches, under the sills and behind the number plate with a torch, and check under the seats, the boot and the OBD port below the dashboard.",
         "Check where your email and social media accounts are logged in, sign out of any device you don't recognise, change your passwords and turn on two-step verification.",
-        "ValeScan's Bluetooth scan and Tracker Watch can help you spot an AirTag, SmartTag or Tile that keeps turning up with you, and the magnetometer close-up check can help when you sweep a suspect spot. They can't find GPS trackers that only use mobile data or anything switched off, so do the hands-on check too.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find something, photograph it in place and don't remove it yourself. Get somewhere safe and report it to the police on 101. If you're in danger, call 999.",
         "For advice and support, call the National Stalking Helpline on 0808 802 0300."
       ],
@@ -1393,7 +1393,7 @@
       "takeaways": [
         "If someone keeps appearing wherever you are, check your vehicle. With a torch, look behind the front grille, under the bumpers, inside the wheel arches and behind the number plate, then check the cab, under the seats and the load area.",
         "Look out for anything that doesn't belong: odd wires, tape, cable ties or a small round tag you don't recognise.",
-        "ValeScan's Bluetooth scan and Tracker Watch can help you spot an AirTag, SmartTag or Tile that keeps turning up with you, and the magnetometer close-up check can help when you sweep a suspect spot. They can't find GPS trackers that only use mobile data or anything switched off, so do the hands-on check too.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find something, photograph it in place and don't remove it yourself. Get somewhere safe and report it to the police on 101. If you're in danger, call 999.",
         "For advice and support, call the National Stalking Helpline on 0808 802 0300."
       ],
@@ -4882,7 +4882,7 @@
       "takeaways": [
         "When you arrive somewhere new, look at anything that points towards the bed, the shower or where you'll be changing. Clocks, chargers, air fresheners and tissue boxes in odd spots deserve a closer look.",
         "If something seems out of place, search its make or model online. Shine your phone torch across it and look for a tiny reflection that could be a lens.",
-        "ValeScan helps you check: its Bluetooth scan lists nearby devices, its magnetometer close-up check helps you spot electronics inside an everyday object, and the Wi-Fi camera check looks for cameras on the network you're connected to. A camera controlled from a phone may show up on a scan, but one that only records to a memory card, or is switched off, won't, so use your eyes too.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If you find something, don't touch or remove it. Photograph it where it is, leave calmly and report it to the police on 101, or call 999 if you're in danger."
       ],
       "sources": [
@@ -5137,7 +5137,7 @@
       "takeaways": [
         "If you think you might be followed, check the car with a torch: under the front and rear bumpers, inside the wheel arches, along the sills, behind the number plates, under the seats, in the boot and around the OBD port below the dashboard.",
         "Ask your garage to look for anything that doesn't belong when the car is on the lift for a service or MOT. They see the underside far better than you can on a driveway.",
-        "ValeScan's guided vehicle check walks you through those spots, and its magnetometer close-up check can help when you sweep a suspect area, as many trackers are held on with magnets. Its Bluetooth scan and Tracker Watch help you spot an AirTag, SmartTag or Tile that keeps turning up with you. It can't find GPS trackers that only use mobile data, or anything switched off, so the hands-on look still counts.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find something, photograph it in place and don't remove it yourself. Get somewhere safe and report it to the police on 101. If you're in danger, call 999.",
         "For advice and support, call the National Stalking Helpline on 0808 802 0300."
       ],
@@ -5175,7 +5175,7 @@
       "takeaways": [
         "If an iPhone or Android phone warns you about an unknown AirTag or tracker moving with you, take it seriously. Use the alert to play a sound on the tag and help you find it.",
         "Check the car with a torch: under the seats, seat pockets, glovebox, door pockets, boot and spare wheel well, under the bumpers and inside the wheel arches.",
-        "ValeScan's Bluetooth scan and Tracker Watch help you spot an AirTag, SmartTag or Tile that keeps turning up with you, and its guided vehicle check walks you through the usual hiding spots. It can't find GPS trackers that only use mobile data, or anything switched off, so the hands-on look still matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find something, photograph it in place and don't remove it yourself. Get somewhere safe and report it to the police on 101. If you're in danger, call 999.",
         "For advice and support, call the National Stalking Helpline on 0808 802 0300."
       ],
@@ -5213,7 +5213,7 @@
       "takeaways": [
         "If someone keeps repeating things said in private at home, write down what they knew and when. A pattern like that is worth reporting.",
         "Walk round your sockets, switches and plug-in gadgets in a darkened room and compare them with each other. Look for lights, tiny holes, loose or newer-looking faceplates, or screws that look disturbed. Don't open mains sockets yourself; ask the police or a qualified electrician.",
-        "ValeScan can give you an extra check: the magnetometer close-up check can help flag a socket or gadget that reads differently from the matching ones next to it, and the Bluetooth scan and Wi-Fi camera check help you spot unfamiliar devices nearby. Bugs that use only a SIM card and the mobile network won't show up in a Bluetooth or Wi-Fi scan, and nothing finds a device that's switched off.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It lists Bluetooth devices nearby and devices on the Wi-Fi you've joined, so you can look into anything you don't recognise. A bug that uses a SIM card, or one that's switched off, won't show up, so check sockets, chargers and adapters by hand too.",
         "If you find something, photograph it in place, don't remove it, get somewhere safe and report it to the police on 101. If you're in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
       ],
       "sources": [
@@ -5254,7 +5254,7 @@
       "takeaways": [
         "In work toilets, showers and changing areas, look for everyday objects that don't belong there: pens, USB sticks, chargers, clocks, air fresheners or boxes pointed at the toilet, shower or where people undress.",
         "Check spots that give a clear view: shelves, ledges, behind bins or boxes, and anything left at head height. If an object has a tiny hole or dark lens where you wouldn't expect one, treat it as suspicious.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, can give you an extra check: the magnetometer close-up check can help flag electronics hidden inside an ordinary-looking object, and the Wi-Fi camera check helps you spot cameras on the same network. It's honest about its limits, with no ads, no account and no weekly subscription trap. A camera that only records to a memory card won't show up on a Wi-Fi or Bluetooth scan, and nothing finds a device that's switched off.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If you find something, photograph it in place, don't remove it or wipe it, and leave the room. Tell a manager you trust and report it to the police on 101. If you're in danger, call 999."
       ],
       "sources": [
@@ -5296,7 +5296,7 @@
       "takeaways": [
         "After a long stay in a busy car park, walk round the car with a torch and look under the front and rear bumpers, inside the wheel arches, behind the tow bar, around the fuel cap and along the sills. Anything stuck on with a magnet that you don't recognise deserves a closer look.",
         "Ask your garage to check the underside for anything that doesn't belong next time the car is on a lift.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, helps you check: its Bluetooth scan and Tracker Watch help you spot an AirTag, SmartTag or Tile that keeps turning up with you, and the guided vehicle check walks you round the usual spots. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't find a GPS tracker that only uses mobile data, or anything switched off, so the hands-on look still counts.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "Park in a garage rather than on the drive where you can and use a steering wheel lock.",
         "If you find something, photograph it in place and don't remove it yourself. Report it to the police on 101, or call 999 if you're in danger."
       ],
@@ -5339,7 +5339,7 @@
       "takeaways": [
         "Don't swipe away a message about an unknown AirTag or other tracker \"found moving with you\". Open it, play a sound if offered, and look for the tag.",
         "Check the car with a torch: under the front and rear bumpers, inside the wheel arches, around the number plates and tow bar, and under the seats and in the boot. Anything glued, taped or stuck on that you don't recognise deserves a closer look.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, helps you check: its Bluetooth scan and Tracker Watch help you spot an AirTag, SmartTag or Tile that keeps turning up with you. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't find a GPS tracker that only uses mobile data, or anything switched off.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find something, photograph it in place and don't remove it yourself, as it may be evidence. Get somewhere safe and report it to the police on 101. If you're in danger, call 999.",
         "For confidential advice on stalking, call the National Stalking Helpline on 0808 802 0300."
       ],
@@ -5385,7 +5385,7 @@
       "takeaways": [
         "If someone always seems to know where your car is, check it slowly with a torch: inside each wheel arch and behind the liners and panel guards you can reach, under both bumpers, along the sills, behind the number plates, under the seats, in the boot and around the OBD port below the dashboard.",
         "If a first check finds nothing but the signs carry on, check again, or ask a garage you trust to put the car on a ramp and look underneath.",
-        "ValeScan is the tracker and camera check built by a counter-surveillance professional: honest about its limits, with no ads, no account and no weekly subscription trap. Its Bluetooth scan and Tracker Watch help you spot AirTags, SmartTags and Tiles that travel with you, and the magnetometer close-up check is an extra check on suspect spots. It can't detect GPS trackers that only use mobile data, like this one, or anything switched off, so the hands-on check matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find something, photograph it in place and don't remove it yourself. Get somewhere safe and report it to the police on 101. If you're in danger, call 999.",
         "For advice and support in the UK, call the National Stalking Helpline on 0808 802 0300."
       ],
@@ -5423,7 +5423,7 @@
       "takeaways": [
         "When you check in, stand by the bed and the bathroom and look at everything pointing at them: air vents, smoke alarms, wall fittings, clocks, chargers and TV units. Shine your phone torch into vent grilles and small holes and look for the glint of a lens.",
         "Anything that looks newly fitted, slightly out of line, or has a tiny dark hole where you wouldn't expect one deserves a closer look. If something worries you and you can't check it, ask to change rooms.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, can give you an extra check: the magnetometer close-up check helps flag electronics inside fittings you can reach, and the Wi-Fi camera check helps you spot cameras on the same network as you. It's honest about its limits, with no ads, no account and no weekly subscription trap. A camera on a separate network, one that only records to a memory card, or one that's switched off won't show up on a scan.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If you find something, photograph it in place, don't remove or unplug it, and leave the room. Tell hotel management and report it to the police: in the UK call 101, or 999 if you're in danger. Abroad, contact the local police (or the local emergency number if you're in danger) and the nearest British embassy or consulate."
       ],
       "sources": [
@@ -5464,7 +5464,7 @@
       "takeaways": [
         "In a bathroom or bedroom you share or rent, look under shelves, sinks and cabinets, and at anything that faces the shower, toilet or bed. Shine your phone torch at small holes and look for the glint of a lens.",
         "Treat odd bits of electronics as a question: a power bank, charger, cable or small box in a place nobody would normally leave one, especially if it's taped or stuck down.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, gives you an extra check: the magnetometer close-up check helps flag hidden electronics in places you can reach, such as under a shelf, and the Wi-Fi camera check helps you spot cameras on the network. It's honest about its limits, with no ads, no account and no weekly subscription trap. A camera that only records to a memory card won't appear in a Wi-Fi check, and nothing switched off will show up on a scan.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If you find something, photograph it where it is, don't remove it or look through what it recorded, and leave the room. Report it to the police: in the UK call 101, or 999 if you're in danger."
       ],
       "sources": [
@@ -5501,7 +5501,7 @@
       "takeaways": [
         "Trust the pattern. If someone keeps turning up at places they shouldn't know you'd be, write down each time and place, and tell the police.",
         "Check your car properly, or ask a garage to put it on a ramp: look under the rear and front bumpers, around the exhaust, inside the wheel arches, under the seats and in the boot. Trackers are often small black boxes held on by magnets or tape.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, gives you an extra check: the Bluetooth scan and Tracker Watch help you spot an AirTag, SmartTag or Tile that keeps travelling with you, and the magnetometer close-up check helps flag hidden electronics in spots you can reach. It's honest about its limits, with no ads, no account and no weekly subscription trap. A GPS tracker that only uses mobile data, or anything switched off, won't show up on a phone scan, so a physical check still matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find something, photograph it where it is and don't remove it. Drive somewhere safe and report it to the police (101 in the UK, or 999 if you're in danger). For advice, call the National Stalking Helpline on 0808 802 0300. If you're in danger, call 999."
       ],
       "sources": [
@@ -5538,7 +5538,7 @@
       "takeaways": [
         "When you move into a rented room, press the test button on every smoke and carbon monoxide alarm. A real one beeps or flashes. If it stays silent, or has a wire running from it to a router or socket, look more closely.",
         "Look at anything that faces the bed, shower or changing area: alarms, clocks, chargers and plug adaptors. Turn the lights down and shine your phone torch across small holes, as a camera lens often throws back a glint.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, can help you spot camera-like devices on the Wi-Fi you're connected to and walks you through a guided room check, with a magnetometer close-up check for objects you can reach. It's honest about its limits, with no ads, no account and no weekly subscription trap: it can't see cameras on a network you're not on, ones that only record to a memory card, wired devices or anything switched off.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If you find something, don't remove it or go through what it recorded. Photograph it where it is, leave the room and report it to the police: in the UK call 101, or 999 if you're in danger."
       ],
       "sources": [
@@ -5576,7 +5576,7 @@
       "takeaways": [
         "Read your tenancy agreement and house rules for any mention of cameras, and ask the landlord in writing where each camera is, what it points at, whether it records sound and who can watch the footage.",
         "Check the rooms you use, especially your bedroom and the bathroom: look closely at smoke alarms, clocks, chargers, plugs and anything facing the bed or shower for a tiny lens or a light that shouldn't be there.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, gives you an extra check: its Wi-Fi camera check helps you spot cameras on the network you're connected to, and the guided room check and magnetometer close-up check help with the spots you can reach. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't find a camera that only records to a memory card, a wired device, or anything switched off, so a careful look still matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If you find a camera in a private space, photograph it where it is and don't remove it. Go somewhere you feel safe and report it to the police (101 in the UK, or 999 if you're in danger). For problems with your tenancy, Citizens Advice or Shelter can help."
       ],
       "sources": [
@@ -5614,7 +5614,7 @@
       "takeaways": [
         "Every so often, and especially if your car is a model thieves like, take a few minutes with a torch to look under the bumpers, inside the wheel arches and along the underside. Magnetic trackers are usually small boxes stuck to metal, and often look cleaner than the parts around them.",
         "Pay extra attention after the car has been parked somewhere public for a long time, or if someone has been seen near it for no clear reason.",
-        "ValeScan is the tracker and camera check built by a counter-surveillance professional: honest about its limits, with no ads, no account and no weekly subscription trap. Its guided vehicle check walks you round the car, and its magnetometer close-up check helps you spot hidden electronics near the surface you're checking.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "Be clear about what a phone can't do. A tracker that reports its location by text or mobile data, like the ones in this case, won't show up in a Bluetooth scan, so a careful look under the car still matters. A scan is an extra check, not a guarantee.",
         "If you find something, don't remove it. Photograph it in place, move somewhere safe, and report it to the police on 101, or 999 if you feel in danger."
       ],
@@ -5853,7 +5853,7 @@
       "takeaways": [
         "Before you undress in a treatment, massage or beauty room, take a quick look at anything facing the couch or changing area: clocks, chargers, smoke alarms, shelves, plants and boxes. Something oddly placed, newly added or with a tiny hole facing you deserves a closer look.",
         "Dim the lights if you can and shine your phone torch across objects and small holes. A camera lens often throws back a small glint.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, gives you a guided room check, a Bluetooth scan and a magnetometer close-up check that can help you spot hidden electronics. It's honest about its limits, with no ads, no account and no weekly subscription trap. The Wi-Fi check covers the network you've joined, and cameras that only record to a memory card, wired devices and anything switched off won't show up on a scan, so the look-around still matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If something feels wrong, you can ask to change somewhere private or bring someone with you. If you find a device, don't touch or remove it: photograph it in place, leave the room, and report it to the police on 101, or 999 if you're in danger."
       ],
       "sources": [
@@ -5891,7 +5891,7 @@
       "takeaways": [
         "If your phone says an unknown AirTag or tracker is moving with you, take it seriously. Use the alert to play a sound, then listen around the car, especially the bumpers and wheel arches.",
         "Look for anything that doesn't belong: a packet, a pouch, tape or fresh glue under the bumpers, behind the number plate, inside the wheel arches, under the seats and in the boot lining. A tag can be wrapped in something that looks like litter.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, has a Bluetooth scan that helps you spot a tag nearby and follow the signal, a guided vehicle check, and Tracker Watch to see whether one device keeps turning up with you. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't see GPS trackers that only use a SIM, or anything switched off.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find a tracker, photograph it where it is and leave it in place if you can. Get somewhere safe, then report it to the police on 101. If you're in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
       ],
       "sources": [
@@ -5929,7 +5929,7 @@
       "takeaways": [
         "If your phone warns that an unknown AirTag or tracker is moving with you, take it seriously. If you think you're being followed, don't lead them home: drive somewhere busy and well lit, or to a police station, and call 999.",
         "When you check the car, include the inside. Lift the boot floor, look around the spare wheel or tyre kit, check side pockets in the boot, under the seats and seat pockets, as well as the bumpers and wheel arches.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, has a Bluetooth scan that helps you spot a tag nearby and follow the signal, a guided vehicle check, and Tracker Watch to see if one device keeps turning up with you. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't see GPS trackers that only use a SIM, wired devices, or anything switched off.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find a tracker, photograph it where it is and leave it in place if you can. Get somewhere safe, then report it to the police on 101. If you're in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
       ],
       "sources": [
@@ -5971,7 +5971,7 @@
       "takeaways": [
         "When you arrive, look at anything plugged in or with a power lead that faces the bed, the shower or the sofa: routers, chargers, adapters, clocks and smoke alarms. Ask yourself why it is there and why it points that way.",
         "Turn the lights off and sweep the room slowly with your phone torch. A small lens often gives a tiny glint from a hole or a dark patch on an otherwise plain device.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, helps you spot possible cameras on the rental's Wi-Fi, scan for Bluetooth devices nearby, and do a close-up magnetometer check of a suspect gadget, with a guided room check to follow. It's honest about its limits, with no ads, no account and no weekly subscription trap. It can't see a camera that only records to a memory card, a wired device, or anything switched off, so your own eyes still matter.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If you find something, photograph it where it is and don't remove or unplug it. Leave the room, get somewhere safe, and report it to the police on 101, or 999 if you're in danger. Then tell the booking platform."
       ],
       "sources": [
@@ -6278,7 +6278,7 @@
       "takeaways": [
         "Don't rule yourself out. If you notice the same person or car turning up near you, or get an alert about an unknown tag travelling with you, take it seriously even if you can't think of a reason. Note the dates, times and places.",
         "Check your car with a torch: under the front and rear bumpers, inside the wheel arches, around the tow bar and exhaust, under the seats, in the boot and spare-tyre well, and near the OBD port under the dashboard. If you're unsure, ask a garage to look while it's on a ramp.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, gives you an extra check: the Bluetooth scan and Tracker Watch help you spot an AirTag, SmartTag or Tile that keeps travelling with you, and the guided vehicle check and magnetometer close-up help you go over the spots you can reach. It's honest about its limits, with no ads, no account and no weekly subscription trap. A GPS tracker that only uses mobile data, a wired device, or anything switched off won't show up on a phone scan, so a physical look still matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find something, photograph it where it is and don't remove it. Get somewhere safe and report it to the police on 101. For advice, call the National Stalking Helpline on 0808 802 0300. If you're in danger, call 999."
       ],
       "sources": [
@@ -6315,7 +6315,7 @@
       "takeaways": [
         "Take ten seconds when you use a shared bathroom or changing area: look at anything pointing towards the toilet, shower or where people change, especially air fresheners, clocks, chargers, hooks and smoke alarms. Look for a tiny hole or glint of glass, a small light, or something that seems newer or oddly placed.",
         "If something looks off, shine your phone torch at it from a few angles. Camera lenses often reflect a small, sharp point of light. Don't take it apart.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, gives you an extra check: the magnetometer close-up helps you check a suspicious object, the Bluetooth scan helps you spot nearby devices, and the Wi-Fi camera check helps you spot cameras on the same network. It's honest about its limits, with no ads, no account and no weekly subscription trap. A camera that only records to a memory card, a wired device, or anything switched off may not show up on a phone scan, so a careful look still matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, and the guided room check takes you round the usual spots. A camera that only records to a memory card won't show up, so look by hand too. To check a room properly you want a lens finder and a thermal camera as well: the kit we recommend is at valescan.app/kit (paid links).",
         "If you run a club, yard or venue, make checking shared toilets and changing rooms part of your routine, and make it easy for people to raise a concern.",
         "If you find something, photograph it where it is and don't remove or touch it. Leave the room, tell someone you trust and report it to the police on 101. If you're in danger, call 999."
       ],
@@ -6353,7 +6353,7 @@
       "takeaways": [
         "Don't swipe away an unknown-tracker alert. If your phone warns you that a tag or device is travelling with you, note when and where it happened and check the car properly before you dismiss it.",
         "After a garage visit, valet, car wash or hire, take a few minutes with a torch inside the car: under and between the seats, seat pockets, the glovebox, door pockets, the boot and spare-tyre well, and around the OBD port under the dashboard. Then look under the bumpers and inside the wheel arches.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, helps you check: its Bluetooth scan and Tracker Watch help you spot an AirTag, SmartTag or Tile that keeps turning up with you, and the guided vehicle check and magnetometer close-up help you go over the spots you can reach. It's honest about its limits, with no ads, no account and no weekly subscription trap. A GPS tracker that only uses mobile data, a wired device, or anything switched off won't show up on a phone scan, so a physical look still matters.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you find something, photograph it where it is and don't remove it. Get somewhere safe and report it to the police on 101. For advice, call the National Stalking Helpline on 0808 802 0300. If you're in danger, call 999."
       ],
       "sources": [
@@ -6393,7 +6393,7 @@
       ],
       "takeaways": [
         "Notice the pattern: if an ex or someone else keeps turning up where you are, or knows where you've been without being told, treat it as a reason to check your car, your home and your phone, not as coincidence.",
-        "Use your phone first. iPhone and Android both give unknown-tracker alerts, and ValeScan, the tracker and camera check built by a counter-surveillance professional, adds a Bluetooth scan, Tracker Watch for a tag that keeps turning up with you, and a magnetometer close-up check. It's honest about its limits, with no ads, no account and no weekly subscription trap. A tracker wired into the car that only uses mobile data, a wired listening device, or anything switched off may not show up on any phone scan.",
+        "Use your phone as well. iPhone and Android both give unknown-tracker alerts. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers, and ones wired into the car like this one, are trickier. The magnet check can help, but look by hand too.",
         "If you're still worried after a scan, ask a garage or auto electrician you trust to look over the car's wiring, fuse box area and anything that doesn't belong to the car. At home, look for chargers, plugs, adaptors or gadgets you don't remember buying.",
         "If you find something, photograph it where it is and don't remove it, as it may be evidence. Get somewhere safe, then report it to the police on 101. If you're in danger, call 999.",
         "For support with stalking, call the National Stalking Helpline on 0808 802 0300."
@@ -6437,7 +6437,7 @@
       ],
       "takeaways": [
         "Every so often, look behind your number plates, inside the wheel arches, under the bumpers and around any tow bar, using a torch. Check the bags and coat pockets you carry every day too.",
-        "Use your phone as well. iPhone and Android both give unknown-tracker alerts, and ValeScan, the tracker and camera check built by a counter-surveillance professional, helps you check with a Bluetooth scan, Tracker Watch for a tag that keeps turning up with you, and a magnetometer close-up check. It's honest about its limits, with no ads, no account and no weekly subscription trap. A GPS tracker that only uses mobile data, or anything switched off, may not show up on any phone scan.",
+        "Use your phone as well. iPhone and Android both give unknown-tracker alerts. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The free Quick Sweep looks for Bluetooth tags such as AirTags, SmartTags and Tiles, and the guided car check walks you round the usual spots. SIM trackers are trickier. The magnet check can help, but look by hand too.",
         "If you spot something while you're out driving, don't stop on a quiet road. Pull over somewhere safe, well lit and busy first.",
         "If you find something, photograph it where it is and don't remove or switch it off, as it may hold evidence. Note when and where you found it, get somewhere safe, then report it to the police on 101. If you're in danger, call 999.",
         "If you think someone is tracking you, the National Stalking Helpline can help on 0808 802 0300."
