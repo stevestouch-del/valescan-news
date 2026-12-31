@@ -57,36 +57,37 @@
       "slug": "bluetooth-trackers-phone-alerts-may-miss-how-to-check",
       "date": "2026-12-31",
       "title": "Trackers your phone may not warn you about: how to check",
-      "description": "Phone alerts and AirGuard look for known tracker tags. An unbranded tag or another Bluetooth gadget may not count as one. How to look for those yourself.",
+      "description": "Your phone's alerts and AirGuard do a great job on tracker tags. How to do a further check for unbranded tags and other Bluetooth gadgets they aren't built to look for.",
       "kicker": "Bluetooth trackers",
       "h1": "Which trackers won't your phone warn you about?",
-      "intro": "The ones it doesn't recognise. iPhone and Android alerts, and free apps like AirGuard, look for known kinds of tag, such as AirTags. An unbranded tag may not identify itself that way, and a different Bluetooth gadget won't be counted as a tracker at all. To find those, look at everything that's sending Bluetooth near you, then check again somewhere else.",
+      "intro": "The ones that don't identify themselves as trackers. Your phone's own alerts and free apps like AirGuard do a great job on known tags such as AirTags, so start with those. An unbranded tag, or some other Bluetooth gadget, may not count as one. For those, look at everything that's sending Bluetooth near you, then check again somewhere else.",
       "paragraphs": [
-        "## What the free alerts do well",
+        "## Start with the free ones, because they're good",
         "Keep them switched on. Your iPhone looks for AirTags, Find My items and other tags that follow the shared industry rules. Android looks for AirTags, tags on Google's Find Hub network and some earbuds. They cost nothing, and they cover the tags most people will ever come across.",
-        "AirGuard is very good too. It's free, has no ads and comes from the Technical University of Darmstadt in Germany. Its Android app looks for AirTags and other Find My items, AirPods, Samsung's tags, Tile, Chipolo, Pebblebee and Google's network, and warns you when one has been with you in at least three places. If that's all you want, use it.",
+        "For tracker tags, we'd recommend AirGuard as well. It's free, with no ads, from researchers at the Technical University of Darmstadt in Germany. They put it out at a time when Android had no protection like this built in, and it's helped a lot of people: in the team's own survey, it had found a planted tracker for 222 of those who replied.",
+        "On Android it watches for AirTags, SmartTags, Google's tags and other well-known makes, and warns you when one has been with you in at least three places. There's an iPhone version too, which leaves AirTags to Apple's own alerts.",
         "What about an AirTag with its speaker disabled? It still sends Bluetooth, so your phone and AirGuard should both be able to pick it up.",
-        "## Where they can stay quiet",
-        "They work by recognising the type of tag. That's sensible, or your phone would warn you about every pair of headphones on the train. But it leaves gaps.",
+        "## What they aren't built to look for",
+        "They work by recognising known kinds of tag, and that's the right way to do it. Otherwise your phone would warn you about every pair of headphones on the train. It just means a few other things need a different sort of look.",
         "Off-brand tags: some may not follow the shared rules, so an alert may never come. There are lots of cheap ones on sites such as Temu and AliExpress. Many do work with Apple's or Google's network, and we haven't tested them all, so don't assume either way.",
         "Other gadgets: a Bluetooth device that isn't sold as a tracker isn't on the list. Neither is something on the Wi-Fi in a rental, such as a camera or a smart speaker.",
         "No Bluetooth at all: a GPS tracker with a SIM card doesn't need it, so none of these alerts will see it.",
-        "## How to look for the rest",
+        "## A further check for everything else",
         "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is free. Its normal view shows possible trackers, cameras and recorders. For this job, switch it to Advanced view, which also lists the other Bluetooth gadgets it can hear, whether or not they say they're a tracker.",
         "Do it at home first. Switch off or mark your own things, such as your earbuds, watch and TV, so you know what's yours. A long list is normal. Phones, toothbrushes and next door's telly are all in there, and plenty have [no name or a strange one](/news/unknown-bluetooth-device-near-me-what-is-it/).",
         "Then go somewhere else, away from other people, and sweep again. What belongs to your neighbour stays with your neighbour. Something you don't recognise that turns up in both places is worth finding. Some gadgets change their Bluetooth ID, so this can miss things.",
         "## Walk to it",
         "Tap the one you don't know and start Active Hunt, which is free as well. The reading climbs as you get closer. Go one step at a time, wait, and compare. When it stops climbing, search by hand: bag linings, coat pockets, under the seats, the boot, the glovebox. More on [following the signal](/news/how-to-find-a-tracker-using-bluetooth-signal-strength/).",
         "## Look at the Wi-Fi too",
-        "In a rental, or at home, Quick Sweep also checks the Wi-Fi you've joined. It lists cameras and smart speakers it recognises, which a tracker app isn't built to do. Seeing a speaker there doesn't mean anybody's listening. It tells you it's there, so you can ask about it or unplug it.",
+        "In a rental, or at home, Quick Sweep also checks the Wi-Fi you've joined. It lists cameras and smart speakers it recognises. Seeing a speaker there doesn't mean anybody's listening. It tells you it's there, so you can ask about it or unplug it.",
         "## What this won't find",
         "Anything switched off, wired in or not sending. ValeScan won't sound an alarm because an ordinary gadget is travelling with you, so you do have to look at the list. SIM trackers are trickier. The magnet check can help, but look by hand too. Here's the [step-by-step car check](/news/how-to-find-a-tracker-on-your-car-step-by-step/).",
         "## If you find something",
         "It may be innocent: a lost earbud, or a key finder somebody dropped. If you can't explain it, photograph it, leave it where it is and don't go straight home. Call the police on 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300."
       ],
       "takeaways": [
-        "Keep your phone's alerts on. They're good at spotting known tags, and so is AirGuard.",
-        "An unbranded tag, or a gadget that isn't sold as a tracker, may never set them off.",
+        "Start with your phone's own alerts and AirGuard. They're free, and they're good at finding tracker tags.",
+        "An unbranded tag, or a gadget that isn't sold as a tracker, may need a further check.",
         "Use Quick Sweep in Advanced view to see other Bluetooth gadgets, then sweep again somewhere else.",
         "Can't explain one that's in both places? Find it, photograph it, leave it, and call 101, or 999 in danger.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, and Quick Sweep, Active Hunt and Tracker Watch are free to use."
@@ -97,16 +98,16 @@
           "url": "https://support.google.com/android/answer/13658562?hl=en"
         },
         {
-          "name": "Apple Support: What to do if you get an alert that an AirTag or tracker is with you",
-          "url": "https://support.apple.com/en-gb/119874"
-        },
-        {
           "name": "F-Droid: AirGuard for Android (TU Darmstadt)",
           "url": "https://f-droid.org/en/packages/de.seemoo.at_tracking_detection/"
         },
         {
-          "name": "AirGuard's public code: the devices it looks for",
-          "url": "https://github.com/seemoo-lab/AirGuard/blob/main/app/src/main/java/de/seemoo/at_tracking_detection/database/models/device/DeviceManager.kt"
+          "name": "TU Darmstadt: AirGuard, protecting Android users from stalking (2022)",
+          "url": "https://arxiv.org/pdf/2202.11813v1"
+        },
+        {
+          "name": "TU Darmstadt: Please Unstalk Me, a study of AirGuard users (2024)",
+          "url": "https://petsymposium.org/popets/2024/popets-2024-0082.pdf"
         },
         {
           "name": "Internet Pros: Bluetooth trackers and unwanted tracking alerts in 2026",
