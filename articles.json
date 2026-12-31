@@ -2555,37 +2555,44 @@
     {
       "slug": "festival-tracker-safety-airtag-phone-theft",
       "date": "2026-12-11",
-      "title": "Festivals and trackers: protect your phone, and check nobody has tagged you",
-      "description": "Stolen festival phones traced to one London address. A family tracked round a theme park by an AirTag they never found. How to use trackers safely at big events.",
+      "updated": "2026-12-31",
+      "title": "Festival phone theft and trackers: what to do before you go",
+      "description": "Set your phone up so a thief can't use it, tag your own bag, and check nobody has slipped a tracker into yours. A quick list for festivals and gigs.",
       "kicker": "Bluetooth trackers",
-      "h1": "Festival season: trackers can help you and be used against you",
-      "intro": "Big crowds are where Bluetooth trackers show both sides. Festival-goers use Find My to chase stolen phones, and the same networks can be used to follow someone home. Here's how to make trackers work for you at events, and how to check one isn't working against you.",
+      "h1": "Festivals: protect your phone and check for trackers",
+      "intro": "Before you go, switch on your phone's theft protection, write down its IMEI number and put a tag in your own bag. On the way home, check your pockets and bag for a tag that isn't yours. Crowds make both jobs easy for somebody else: taking your phone, or dropping something in your hood.",
       "paragraphs": [
-        "After Creamfields North in Warrington in August 2025, several attendees whose phones were stolen used Apple's Find My and found them all pinging at the same address in London. Cheshire Police said it worked with colleagues in Manchester and London, but some victims were told their phones were unlikely to come back. Tracking helps you find your stuff; it doesn't always get it back.",
-        "The other side: in 2022 a family at Disney World said the daughter's iPhone warned that an unknown AirTag had been moving with them for hours, with a map of where they'd been. They searched their bags and never found it. Crowded events make it easy to drop a tag into a bag or pocket unnoticed.",
-        "Your phone's built-in alerts are your first defence. iPhones warn about unknown AirTags and, from iOS 17.5, compatible tags from other makers. Android 6.0 and later has unknown tracker alerts, and you can run a manual Scan now from Safety & emergency. Alerts can take a while to fire, and at a festival you're surrounded by other people's tags, which is where a dedicated scan helps.",
-        "ValeScan's Tracker Watch takes short Bluetooth snapshots every few minutes while you're out and flags a device that keeps turning up in different places, with a map of where your phone saw it. In a field full of strangers' AirTags, that is how you tell the one following you from the hundreds you walk past. If you're worried, run it on the journey home too.",
-        "Check your own kit before you leave: bag pockets and linings, bum bags, the hood of your coat and inside your tent bag. A coin-sized lump that isn't yours is worth a closer look."
+        "## Before you go: five minutes on your phone",
+        "The Met Police suggests turning on Stolen Device Protection on iPhone or Theft Detection Lock on Android, using your face or fingerprint instead of a short PIN, and turning off message previews. Dial *#06# to get your IMEI number and leave it with somebody at home. Back up your photos, and hide your banking apps or leave them off the phone.",
+        "## Tag your own things",
+        "Put your own tag deep inside your bag and check it shows up in the app before you leave. It'll help you find a tent bag or a rucksack. Don't expect too much with a stolen phone: after Creamfields North in August 2025, several people traced theirs to the same address in London, and many were told the phones couldn't be recovered. Don't go after it yourself.",
+        "## If your phone goes",
+        "Borrow one and put yours in Lost Mode on iPhone, or use Remote Lock on Android. Ring your bank and your network, then change your email password first. Report it on 101 with the IMEI, or 999 if you've been hurt or it's just happened.",
+        "## Check nobody has tagged you",
+        "Wait until you're away from the crowd, because in a field everybody's tags are around you. Then empty your bag, and feel your coat hood, pockets and linings for something the size of a coin.",
+        "Your phone may warn you as well. iPhones do it from iOS 14.5 for AirTags, and iOS 17.5 for other makes. On Android 6 or later, go to Settings, Safety & emergency, Unknown tracker alerts, and tap Scan now. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is free, and it's worth running again when you get off the train: a tag that's still there has come with you. On iPhone, Tracker Watch covers SmartTags, Tiles and other makes, and leaves AirTags to Apple's own alerts, so keep those switched on.",
+        "## If you find one",
+        "It could be a friend's, so ask. If nobody owns up, photograph it, screenshot any alert, and don't go straight home. Tell festival security or the police. If you feel in danger, go somewhere public and call 999. Otherwise it's 101, or the National Stalking Helpline on 0808 802 0300."
       ],
       "takeaways": [
-        "Put your own AirTag or SmartTag in your bag and make sure Find My or Find My Device is set up before you go.",
-        "Keep unknown tracker alerts on. After the event, run a manual scan on Android.",
-        "Use ValeScan Tracker Watch on the way home to spot a tag that keeps following you.",
-        "Found a tag that isn't yours? Photograph it, screenshot the serial number by tapping it with your phone, and tell festival security or the police.",
+        "Turn on Stolen Device Protection (iPhone) or Theft Detection Lock (Android), and note your IMEI.",
+        "Put your own tag in your bag, but don't chase a stolen phone yourself.",
+        "Check for a stranger's tag once you're away from the crowd, then again nearer home.",
+        "Found one you can't explain? Photograph it, don't go straight home, and call 101, or 999 in danger.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
+        {
+          "name": "Metropolitan Police: Mobile phone advice",
+          "url": "https://www.met.police.uk/cp/crime-prevention/personal-safety-how-to-stay-safe/mobile-phone-advice/"
+        },
         {
           "name": "Mixmag: Police appeal for leads as phones stolen at Creamfields appear at same address in London",
           "url": "https://mixmag.net/read/police-phones-stolen-creamfields-north-warrington-cheshire-festival-apple-theft-news"
         },
         {
-          "name": "9to5Mac: Family at Disney World gets AirTag tracking alert",
-          "url": "https://9to5mac.com/2022/05/02/airtag-alert-disney-world/"
-        },
-        {
-          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
-          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+          "name": "Apple Support: What to do if you get an alert that an AirTag or tracker is with you",
+          "url": "https://support.apple.com/en-gb/119874"
         },
         {
           "name": "Google Android Help: Find unknown trackers",
@@ -2593,8 +2600,9 @@
         }
       ],
       "relatedGuides": [
+        "airtag-slipped-in-bag-night-out-date-what-to-do",
         "airtag-tracker-detection",
-        "bug-sweep"
+        "unknown-tracker-alert-innocent-reasons-how-to-tell"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1769542300531-2f9bf965260c",
@@ -3224,39 +3232,52 @@
     {
       "slug": "check-office-meeting-room-for-bugs-before-sensitive-meeting",
       "date": "2026-12-11",
-      "title": "Checking a meeting room for bugs before a sensitive meeting: a practical guide",
-      "description": "Deal talks, a disciplinary, a legal dispute. What a quick pre-meeting check can and can't find, from a counter-surveillance professional.",
+      "updated": "2026-12-31",
+      "title": "How to check a meeting room for bugs before a meeting",
+      "description": "A ten-minute check for an office or meeting room, what a phone can and can't find, and what the UK's own experts say to do if you're suspicious.",
       "kicker": "Surveillance",
       "h1": "How to check an office or meeting room for bugs",
-      "intro": "Business surveillance usually isn't James Bond. It's a cheap recorder left in a meeting room, a phone in a bag, a smart speaker nobody switched off, or a Wi-Fi camera put in 'for security'. A pre-meeting check takes ten minutes and catches a lot of it.",
+      "intro": "Clear the room of anything electrical you can't account for, get the phones out, then go round the sockets, table, screens and ceiling by hand. That deals with most of the realistic risks in ten minutes. A phone app can help with the wireless ones. If the meeting really matters, get a professional sweep.",
       "paragraphs": [
-        "ValeScan was built by a counter-surveillance specialist with over 20 years in military and policing. In practice, most corporate leaks come from people and devices already in the room rather than exotic kit, so a pre-meeting check starts with the obvious.",
-        "Clear the room. Ask who has had access since it was last used. Remove or switch off anything you didn't put there: smart speakers, conference phones you're not using, chargers, plug adapters and gifts left on the table. Look under the table, behind screens and in ceiling tiles and vents.",
-        "Then the electronic checks. ValeScan's Bluetooth scan lists devices announcing themselves nearby, which will pick up some recorders, trackers and phones. The Wi-Fi check lists the devices on the network you're joined to and flags cameras and unknown devices, and on Android it also checks nearby hotspots for devices broadcasting their own network. The magnetic search helps you check a table edge, lamp or charger for hidden electronics. Each check is logged, so you have a record of what was done.",
-        "Be clear about the limits. A phone can't detect a switched-off recorder, a device that only records to memory, or a professional bug designed to stay quiet. A proper technical surveillance countermeasures (TSCM) sweep uses specialist equipment and takes hours. UK quotes vary enormously: one mystery-shopping exercise found £600 to £3,400 for the same job, so ask exactly what kit and time you're paying for.",
-        "For routine meetings, a guided phone check plus good habits (phones out of the room, no gifts on the table, a room booked at short notice) goes a long way. For mergers, litigation or anything that would hurt if it leaked, bring in a professional."
+        "## Start with what's already in there",
+        "Smart speakers, conference units, a forgotten phone, somebody's laptop with the call still running: these are far more likely than a planted bug. Unplug what you don't need and take phones and watches out of the room.",
+        "## Go round by hand",
+        "Work clockwise from the door. Check plug adapters, USB chargers and extension leads, because they've got their own power. Then under the table and chairs, behind screens, around the clock, the smoke alarm and the plants, and along the top of cupboards. Ask about anything new, such as gifts and gadgets left by visitors.",
+        "UK NACE, the government's technical security authority, gives similar advice: be careful about bringing innocent-looking electrical items into rooms used for confidential conversations, look for pinholes, and control who can get into those rooms.",
+        "## Then use your phone and your Wi-Fi",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Its Bluetooth scan lists devices near you, and the Wi-Fi check lists what's on the network you've joined and points out anything that looks like a camera. Get permission before you scan a company network. UK NACE also suggests having somebody from IT log in to the router and see what's connected.",
+        "## What a phone won't find",
+        "A recorder that saves to its own memory, a bug that uses a SIM card, anything wired in, and anything switched off. Finding nothing on a phone doesn't mean the room has nothing in it. If you're after a camera as well, use a lens finder and a thermal camera. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links.",
+        "## If you're genuinely suspicious",
+        "Don't talk about it in the room, not even as a joke, and don't use the phones or computers you think are affected. UK NACE's advice is to stop the sensitive conversations but otherwise act normally, tell your security team in person somewhere else, and write down what made you suspicious. If you find something, don't touch it. For a private home or business, it says to ring the police on 101.",
+        "## When to pay for a proper sweep",
+        "Mergers, legal disputes, or anything that would really hurt if it got out. A mystery-shopping exercise in 2016 had quotes from £600 to £3,400 for the same job, and most firms expected to be there for between three hours and a full day. Ask what equipment they'll bring and how long they'll stay. More on [what a sweep costs](/news/professional-bug-sweep-cost-uk-vs-app/)."
       ],
       "takeaways": [
-        "Most business leaks come from people, phones and devices already in the room. Clear it first.",
-        "Check under tables, behind screens, in ceiling tiles and vents, and remove chargers, speakers and gifts.",
-        "Use ValeScan's Bluetooth scan, Wi-Fi check and magnetic search, and keep the log.",
-        "For high-stakes meetings, book a professional TSCM sweep and ask what equipment and time you're getting.",
+        "Phones, watches and smart speakers out first. They're the likeliest leak.",
+        "Then sockets, chargers, under the table, behind screens, clocks and smoke alarms.",
+        "A phone can list wireless devices. It can't find a recorder, a SIM bug or anything switched off.",
+        "Suspicious? Don't discuss it in the room and don't touch what you find. Report it from somewhere else.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "Verrimus: Mystery shopping for TSCM service providers in the UK",
-          "url": "https://www.verrimus.com/tscm-service-providers-in-the-uk/"
+          "name": "UK NACE (FCDO Services): What to do if you suspect technical surveillance",
+          "url": "https://www.fcdoservices.gov.uk/what-to-do-if-you-suspect-your-organisation-is-being-targeted-by-technical-surveillance/"
         },
         {
-          "name": "BBC News: Iranian man denies spying on UK Foreign Office staff",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo"
+          "name": "UK NACE (FCDO Services): Detecting hidden cameras at work",
+          "url": "https://www.fcdoservices.gov.uk/detecting-hidden-cameras-at-work/"
+        },
+        {
+          "name": "Verrimus: Mystery shopping for TSCM service providers in the UK",
+          "url": "https://www.verrimus.com/tscm-service-providers-in-the-uk/"
         }
       ],
       "relatedGuides": [
         "bug-sweep",
-        "hidden-camera-detector",
-        "bug-detector-app"
+        "professional-bug-sweep-cost-uk-vs-app",
+        "how-to-check-your-home-for-listening-devices-bugs"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1771147372627-7fffe86cf00b",
@@ -3400,25 +3421,40 @@
     {
       "slug": "motorbike-tracker-check-thieves-gps",
       "date": "2026-12-11",
-      "title": "Is there a tracker on your motorbike? Where to check",
-      "description": "Thieves fit small magnetic GPS units to bikes parked in the same spot every day, then come back for them at night. Where they hide them and how to check your bike.",
+      "updated": "2026-12-31",
+      "title": "Tracker on your motorbike? Where to look and what to do",
+      "description": "Thieves have hidden small trackers on parked bikes to find out where they're kept. Where to look, how to use your phone, and how to make the bike harder to take.",
       "kicker": "GPS trackers",
-      "h1": "Is there a tracker on my motorbike? How to check",
-      "intro": "Bikers have been warned for several years about a simple theft method: tag a high-value bike parked in the same place every day, find out where it sleeps, then steal it from there. Here's how it works and how to check.",
+      "h1": "Is there a tracker on my motorbike?",
+      "intro": "It's possible. Riders and motorcycle press have warned that thieves hide a small tracker on a parked bike, let you ride it home, then come back for it. Run your hand under the seat, along the rear frame and round the headstock, check your luggage, then use your phone to look for Bluetooth tags.",
       "paragraphs": [
-        "A warning shared among Ducati owners, citing the Metropolitan Police, described thieves fitting small magnetic GPS trackers to bikes parked regularly in central London. Small loggers record where the bike goes and are collected a few days later, revealing where it's kept overnight. The RAC has reported the same tactic with cheap Bluetooth tags on cars.",
-        "Where they go on a bike: under the seat, the rear subframe, the undertray, exposed frame rails further forward, around the headstock, and inside panniers and saddlebags. Anywhere a magnet will grab and a hand can reach in a few seconds.",
-        "How to check: when you take your disc lock off, run your hand under the seat and round the rear frame. Every so often, do a proper check with the seat off. ValeScan's Bluetooth scan picks up AirTags, SmartTags and Tiles near the bike, and Tracker Watch flags a tag that keeps turning up wherever you ride. Magnetic GPS loggers don't use Bluetooth, so use ValeScan's magnetic search to sweep the frame and panniers for magnets in odd places. If you have your own tracker fitted, note where it is so it doesn't confuse you.",
-        "Reduce the risk: vary where you park in town, use a rear disc lock and a ground anchor at home, and don't post photos that show where the bike is kept."
+        "## How the trick works",
+        "Motor Cycle News reported bike crime expert Ken German's warning that thieves in London were hiding battery-powered trackers on bikes parked in public, so they didn't have to follow the rider home. A London rider in an owners' club described finding one about an inch square, held on by a magnet. Cheap Bluetooth tags can do the same job, and the RAC has warned about thieves using them on cars.",
+        "## Where to look",
+        "Think about where a hand can reach in a few seconds: under the seat and tail, the rear subframe, the undertray, the frame rails, round the headstock and behind the number plate. Then empty your panniers, top box and tank bag, and feel along the linings.",
+        "Look for something clean on a dirty bike, or fresh tape or cable ties. Lots of bikes have an insurance tracker, so if you bought yours used, ask the seller before you worry about a wired-in box.",
+        "## Use your phone",
+        "Park away from other bikes if you can. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep looks for AirTags, SmartTags and Tiles near the bike, and Active Hunt gets warmer as you move closer to one. Both are free. On iPhone, Tracker Watch covers SmartTags, Tiles and other makes, and leaves AirTags to Apple's own alerts, so keep those switched on.",
+        "SIM trackers are trickier. The magnet check can help, but look by hand too. A steel frame will set it off, so compare one side of the bike with the other.",
+        "## A habit that takes ten seconds",
+        "If you park in the same place every day, feel under the tail each time you take the lock off. Do it before you ride home, not after, because by then the tracker has done its job.",
+        "## Make the bike harder to take",
+        "The Met Police suggests a chain through the back wheel, pulled tight to a ground anchor or something that won't move, plus a disc lock or grip lock and the steering lock. Use a cover too, so nobody can see what's under it. At home, a locked garage or shed is best. Vary where you park in town, and don't post photos that show where the bike lives.",
+        "## If you find one",
+        "Photograph it where it is and don't ride home. Park somewhere busy and well lit, and call the police on 101, or 999 if somebody's there or you're in danger. Leave it in place until they tell you what to do. If you think it's about you and not the bike, the National Stalking Helpline is on 0808 802 0300."
       ],
       "takeaways": [
-        "Thieves tag bikes parked in the same place every day to find where they live.",
-        "Check under the seat, rear subframe, undertray, frame rails, headstock and panniers.",
-        "Use ValeScan's Bluetooth scan and Tracker Watch for tags, and the magnetic search for magnetic GPS loggers.",
-        "Found one? Photograph it, leave it in place and call the police.",
+        "Check under the seat and tail, the rear subframe, undertray, headstock and number plate, then your luggage.",
+        "Do it before you ride home, especially if you park in the same place every day.",
+        "Your phone can pick up Bluetooth tags. A SIM tracker needs a hand search.",
+        "Found one? Photograph it, leave it in place, don't ride home, and call 101, or 999 in danger.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
+        {
+          "name": "Motor Cycle News: New theft threat",
+          "url": "https://motorcyclenews.com/news/2015/november/new-theft-threat"
+        },
         {
           "name": "Biker and Bike: Thieves are bugging bikes and following them home",
           "url": "https://www.bikerandbike.co.uk/thieves-are-bugging-bikes-and-following-them-home/"
@@ -3426,12 +3462,16 @@
         {
           "name": "RAC: Car criminals using cheap tracking devices to target drivers",
           "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
+        },
+        {
+          "name": "Metropolitan Police: Protect your motorcycle or scooter from theft",
+          "url": "https://www.met.police.uk/cp/crime-prevention/theft-of-a-vehicle/theft-motorcycles-scooters/"
         }
       ],
       "relatedGuides": [
-        "check-car-for-gps-tracker",
-        "airtag-tracker-detection",
-        "gps-tracker-detector-app"
+        "found-a-tracker-on-my-car-what-to-do-uk",
+        "gps-tracker-vs-airtag-which-can-your-phone-find",
+        "how-to-find-a-tracker-using-bluetooth-signal-strength"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1776164020959-7a284d72db31",
@@ -4966,43 +5006,50 @@
     {
       "slug": "how-to-find-a-tracker-using-bluetooth-signal-strength",
       "date": "2026-12-18",
-      "title": "How to find a hidden tracker using Bluetooth signal strength: a sweeper's technique",
-      "description": "Your phone can tell you when you're getting closer to an AirTag or tag. How to use signal strength to find a tracker hidden in a car or bag, step by step.",
+      "updated": "2026-12-31",
+      "title": "Find a hidden tracker by Bluetooth signal strength",
+      "description": "Play hot and cold with your phone: how to follow a tag's Bluetooth signal to the right seat, pocket or wheel arch, and why the reading jumps about.",
       "kicker": "Bluetooth trackers",
-      "h1": "Hot and cold: finding a tracker by signal strength",
-      "intro": "Knowing a tracker is near you is one thing. Finding it in a car full of nooks, or a bag full of pockets, is another. Professionals use signal strength, a game of hot and cold, to narrow it down. Your phone can do the same.",
+      "h1": "How to find a tracker using signal strength",
+      "intro": "Your phone can measure how strong a tag's Bluetooth signal is, and it gets stronger as you get closer. So you walk slowly, watch the number climb, and search by hand where it peaks. It works for AirTags, SmartTags and Tiles. It won't find a GPS tracker that uses a SIM card.",
       "paragraphs": [
-        "Bluetooth tags such as AirTags, SmartTags and Tiles send out short radio signals several times a second. Your phone can measure how strong each signal is when it arrives. The closer you are, the stronger it usually gets. It isn't precise, because metal, bodies and car panels block and reflect signals, but it's very good at telling you 'warmer' or 'colder'.",
-        "Step one: get away from other tags. Move the bag or car away from busy streets and other cars if you can, and switch off or move away any tags you own, so you aren't chasing the wrong one.",
-        "Step two: walk slowly and watch. Open ValeScan's Bluetooth scan and walk slowly round the car or bag, holding the phone at the same height. Note where the signal for an unknown tag is strongest. Pause for a few seconds at each spot, because readings jump around.",
-        "Step three: go closer. Once you've found the warmest corner, such as the rear passenger wheel arch, bring the phone right up to each likely hiding place: arch liner, bumper edge, under the seat, inside the spare wheel well. The strongest reading points you to the right spot. For AirTags, iPhone's Find Nearby can then help, and playing a sound often finishes the job.",
-        "Bluetooth only finds Bluetooth. A GPS tracker that reports over mobile data won't appear at all. For those, use ValeScan's magnetic search and the guided vehicle check, because most are held on by strong magnets. Then use Tracker Watch over the next few days to make sure nothing else follows you."
+        "## Get the tag on its own first",
+        "Move away from other people and parked cars. Put your own tags, earbuds and watch somewhere else, or you'll end up tracking those. If it's a bag, take it into a quiet room and put it on the floor.",
+        "## Try the easy ways",
+        "If your phone has given you an alert, use that first. On iPhone, tap Continue, then Play Sound. Newer iPhones may also offer Find Nearby, which shows distance and direction to an AirTag. On Android, go to Settings, Safety & emergency, Unknown tracker alerts, and tap Scan now. It takes about ten seconds, and it can play a sound on the tag.",
+        "## Follow the signal",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Run Quick Sweep, tap the tag you want, and start Active Hunt. Both are free. Then:",
+        "Stand still for a few seconds and note the reading. Move one big step, stop, and wait again. If it drops, go back. Walk right round the car, or move the phone slowly along the bag. Hold the phone the same way throughout, because your hand and body block some of the signal.",
+        "## Close in on the strongest spot",
+        "Once one corner is clearly warmer, hold the phone near each hiding place there in turn: under the seat, the door pocket, the wheel arch, the bumper edge. When the readings are all high and stop changing much, put the phone down and use your fingers. You're within arm's reach.",
+        "## Why the reading jumps about",
+        "Metal reflects and blocks Bluetooth, so a tag behind a bumper can look weak from one side and strong from the other. That's why you wait at each spot and compare, and why no app can honestly give you an exact distance from signal strength alone.",
+        "## If nothing shows up",
+        "The tag may be out of range, switched off, or not a Bluetooth tag at all. SIM trackers are trickier. The magnet check can help, but look by hand too. Our [step-by-step car check](/news/how-to-find-a-tracker-on-your-car-step-by-step/) shows you where.",
+        "## When you find it",
+        "Photograph it and leave it where it is if you don't know whose it is. If you feel in danger, go somewhere public and call 999. Otherwise it's 101, or the National Stalking Helpline on 0808 802 0300."
       ],
       "takeaways": [
-        "Move away from other tags first, and set aside any tags you own.",
-        "Walk slowly round the car or bag with ValeScan's Bluetooth scan open, pausing at each spot.",
-        "Once you find the warmest area, bring the phone right up to each hiding place. Play a sound to finish.",
-        "GPS trackers don't show on Bluetooth: use the magnetic search and guided vehicle check too.",
+        "Get away from other tags and cars, and put your own tags and earbuds elsewhere.",
+        "Move one step, wait a few seconds, compare. Go towards the stronger reading.",
+        "When it stops climbing, search by hand. You're close.",
+        "Signal strength only works for Bluetooth tags. A SIM tracker needs a hand search.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
-        {
-          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
-          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
-        },
         {
           "name": "Google Android Help: Find unknown trackers",
           "url": "https://support.google.com/android/answer/13658562?hl=en"
         },
         {
-          "name": "RAC: Car criminals using cheap tracking devices to target drivers",
-          "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
+          "name": "Apple Support: What to do if you get an alert that an AirTag or tracker is with you",
+          "url": "https://support.apple.com/en-gb/119874"
         }
       ],
       "relatedGuides": [
         "airtag-tracker-detection",
-        "check-car-for-gps-tracker",
-        "gps-tracker-detector-app"
+        "how-to-find-a-hidden-airtag-car-bag-coat",
+        "gps-tracker-vs-airtag-which-can-your-phone-find"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1694065464506-daad98ebcd2f",
@@ -5697,37 +5744,50 @@
     {
       "slug": "airbnb-camera-rules-what-hosts-can-and-cant-do",
       "date": "2026-12-30",
-      "title": "Airbnb camera rules: what hosts can and can't have in 2027",
-      "description": "Indoor cameras have been banned in every Airbnb since April 2024. What hosts are still allowed (doorbell cameras, noise monitors), what isn't, and what to do if you find one.",
+      "updated": "2026-12-31",
+      "title": "Airbnb camera rules: what hosts can and can't have",
+      "description": "No cameras inside, even switched off. What Airbnb still allows outside, the rules on noise monitors and smart speakers, and what to do if you find a camera.",
       "kicker": "Hidden cameras",
-      "h1": "Airbnb's camera rules, in plain English",
-      "intro": "If you're booking a short let for a January break, it helps to know exactly what the host is and isn't allowed to have. Airbnb tightened its rules in 2024, and the short version is simple: no cameras inside, ever.",
+      "h1": "What cameras are allowed in an Airbnb?",
+      "intro": "None inside. Airbnb has banned indoor cameras in every listing since 30 April 2024, even if they're switched off, unplugged or mentioned in the listing. Outdoor cameras and video doorbells are allowed if the host tells you about them before you book. Hidden cameras are always banned.",
       "paragraphs": [
-        "Airbnb announced on 11 March 2024 that it was banning indoor security cameras in all listings worldwide, with the ban taking effect on 30 April 2024. Before that, cameras were allowed in common areas such as living rooms if they were disclosed and visible. Now they are not allowed inside a listing at all, whatever their purpose and even if the host tells you about them. Airbnb's help pages add that this applies even if a camera is switched off or disconnected, and that hidden cameras are always prohibited.",
-        "Outdoor cameras and doorbell cameras are still allowed, but the host must disclose them, and their general location, before you book. They must not be used to watch inside the property, and they are not allowed over places where you'd expect more privacy, such as an enclosed outdoor shower or a sauna. Noise decibel monitors are allowed in common spaces if they're disclosed; they measure how loud it is and must not record or transmit sound. Smart speakers such as Alexa or Nest are allowed, and hosts are encouraged to let guests unplug them.",
-        "The exception is hotel listings on Airbnb, which can have cameras in indoor common areas such as lobbies, hallways and restaurants, the same as any hotel. Your room or apartment is never one of those areas. Other booking sites have their own policies, so read the listing if you book elsewhere.",
-        "Rules don't stop someone determined to break them. A Glasgow doctor hid cameras in air fresheners in an Airbnb, and a Whitby holiday cottage owner hid one in a bedside alarm clock. So it's still worth a quick look when you arrive: bedrooms and bathrooms first, then anything with a clear view of the bed or shower, such as smoke alarms, clocks, chargers, plug adapters and air fresheners. Lights off, torch on, look for a small glint.",
-        "ValeScan is the tracker and camera check built by a counter-surveillance professional: honest about its limits, with no ads, no account and no weekly subscription trap. Its Wi-Fi check lists the devices on the listing's network and flags camera-like ones. On any phone, the magnetic search helps you compare similar objects and find hidden electronics, and the guided room check takes you through the rest in order. If you find a camera inside, don't touch it: photograph it, leave, report it to Airbnb and the police."
+        "## Inside the property",
+        "No cameras in any room, including the hallway, the living room and the shared areas when you've only booked a room. Baby monitors with a camera count too. The one exception is some homes in Japan with a hotel licence, which may have to have a camera on the entrance. It must be disclosed, and it can't record sound.",
+        "## Outside",
+        "Video doorbells and outdoor cameras are fine if the listing says where they are. They can't look into the property, or cover somewhere you'd expect privacy, such as an enclosed outdoor shower or a sauna.",
+        "## Noise monitors and smart speakers",
+        "A noise monitor can measure how loud it is, but it can't record sound. It must be disclosed, and it can't be in a bedroom, bathroom or anywhere people sleep. Smart speakers are allowed, and hosts are only encouraged to mention them. Unplug it if you'd rather. More on [speakers and noise monitors](/news/smart-speakers-noise-monitors-rental-listening-check/).",
+        "## Booked somewhere else?",
+        "These are Airbnb's rules, not the law. Vrbo has its own, and so does every other site, so read the listing and message the host if it isn't clear. A plain question works: \"Are there any cameras or recording devices, inside or out?\" Keep the answer.",
+        "## Check when you arrive",
+        "Rules don't stop somebody who's prepared to break them. A Glasgow doctor was jailed for hiding cameras in air fresheners and a smoke alarm in his Airbnb. Look at whatever faces the bed, the shower and the toilet, then unplug or turn round anything you don't like.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. The Wi-Fi check looks for camera-like devices on the network you've joined, and the guided room check takes you round in order. It can't see a camera that only saves to a memory card. If there really is a camera, you need a lens finder and a thermal camera. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links.",
+        "## If you find one",
+        "Photograph it, don't touch it, and leave the room. Then call the local police and report it to Airbnb through the app. Here's [what to do step by step](/news/found-a-hidden-camera-what-to-do-uk/)."
       ],
       "takeaways": [
-        "Since 30 April 2024, any indoor camera in an Airbnb breaks the rules, disclosed or not.",
-        "Outdoor and doorbell cameras must be disclosed before you book and must not look inside or over private areas like an outdoor shower.",
-        "Noise monitors are allowed only if disclosed, and they must not record sound.",
-        "Found a camera inside? Don't touch it. Photograph it, leave, report it to Airbnb and the police.",
+        "No indoor cameras in any Airbnb, even if they're switched off or disclosed.",
+        "Outdoor cameras and doorbells must be in the listing, and can't look inside or over private areas.",
+        "Noise monitors must be disclosed, can't record sound, and can't be in bedrooms or bathrooms.",
+        "Found a camera inside? Photograph it, leave it alone, get out, and tell the police and Airbnb.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
-        {
-          "name": "Airbnb Newsroom: An update on our policy on security cameras",
-          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
-        },
         {
           "name": "Airbnb Help Centre: Use of cameras and recording devices",
           "url": "https://www.airbnb.com/help/article/3061"
         },
         {
-          "name": "NPR: How to detect hidden cameras in vacation rentals and hotel rooms",
-          "url": "https://www.npr.org/2022/06/19/1106125421/how-to-detect-hidden-cameras-in-vacation-rentals-and-hotel-rooms"
+          "name": "Vrbo (Expedia Group): Surveillance devices policy",
+          "url": "https://expediagroup.com/en-us/marketplace-policies/use-of-surveillance-policy"
+        },
+        {
+          "name": "STV News: Doctor spied on people with secret cameras hidden in Airbnb",
+          "url": "https://news.stv.tv/west-central/doctor-spied-on-people-with-secret-cameras-hidden-in-airbnb"
+        },
+        {
+          "name": "Airbnb Newsroom: An update on our policy on security cameras",
+          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
         }
       ],
       "relatedGuides": [
@@ -6566,37 +6626,46 @@
     {
       "slug": "unknown-accessory-detected-near-you-iphone-meaning",
       "date": "2026-12-19",
+      "updated": "2026-12-31",
       "title": "\"Unknown Accessory Detected\" on iPhone: what it means",
-      "description": "iPhone says an unknown accessory is near you. What this alert is, how it differs from the AirTag alert, and how to check whether you're being tracked.",
+      "description": "It's usually AirPods or another tag your iPhone couldn't identify, and Apple says it's never an AirTag. What to check, and when to take it seriously.",
       "kicker": "Tracker alerts",
-      "h1": "\"Unknown Accessory Detected\": what it means",
-      "intro": "\"Unknown Accessory Detected\" is one of the more confusing iPhone alerts. It isn't always an AirTag, and it isn't always sinister. Here's what it means and how to check.",
+      "h1": "What does \"Unknown Accessory Detected\" mean?",
+      "intro": "Your iPhone has noticed something nearby that works with Find My, but couldn't connect to it to find out what it is. It's usually somebody's AirPods or a tag from another maker. Apple says this alert is never for an AirTag. Often it's just a friend's earbuds, but check your bag and car if it comes back.",
       "paragraphs": [
-        "Which alert have you got? Apple uses different wording for different items. \"AirTag Found Moving With You\" means an AirTag. \"AirPods Detected\" (or Pro or Max) means someone's AirPods. A product name followed by \"Found Moving With You\" means another Find My accessory or a compatible Bluetooth tracker, such as some Tile or Chipolo tags.",
-        "\"Unknown Accessory Detected\" is the vaguer one. Apple says it appears for AirPods or other accessories, not AirTags, when the Find My app has trouble connecting to the item or to Apple's servers. So your phone knows something is moving with you, but can't say exactly what.",
-        "Try to make it play a sound. Tap the alert, tap Continue, then Play Sound if it's offered. If it isn't, the item may have moved away, be near its owner, or have changed its identity.",
-        "Scan for it. Because the alert gives so little detail, a Bluetooth scan helps. ValeScan lists the Bluetooth devices around you with signal strength, so you can see what's nearby and walk towards anything you don't recognise. Run it again in a different place: something that's still there after you've moved is worth looking for.",
-        "Check the usual hiding places. Bags you rarely empty, coat linings, a child's car seat, the car boot, under the seats and around the wheel arches and bumpers.",
-        "If it keeps happening, take it seriously. Repeated alerts after you've left the people and places it could belong to are a warning sign. Screenshot each alert, and if you feel unsafe call 101, or 999 in danger."
+        "## Why your iPhone can't tell you more",
+        "Apple says the alert appears when Find My has spotted AirPods, a Find My accessory or a compatible tracker, but couldn't connect to it, or to Apple's server, at that moment. So it's a missing detail, not a different kind of threat.",
+        "## How it differs from the other alerts",
+        "\"AirTag Found Moving With You\" means [an AirTag that isn't yours](/news/airtag-found-moving-with-you-what-to-do/). \"AirPods Detected\" means [somebody's AirPods](/news/airpods-detected-moving-with-you-not-mine/). If you see a product name followed by \"Found Moving With You\", it's a tag from another maker that your iPhone did recognise.",
+        "## What to do now",
+        "Screenshot the alert, then tap it, tap Continue, and tap Play Sound if it's there. If it isn't, the thing may have gone, may be back near its owner, or may have changed its ID overnight. You can go back to it later in Find My: tap Items, scroll to the bottom and look for the unknown items detected with you.",
+        "Then ask around. Have you borrowed any earbuds, a bag or a car? Did somebody leave AirPods on your back seat?",
+        "## Still no idea what it is?",
+        "Move away from other people and look again, because on a train or in a café it could be anybody's. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is free and looks for tags near you, and Active Hunt gets warmer as you move closer to one. It may not list ordinary earbuds, so check by hand too: bag linings and pockets, coat hood, under the car seats, the boot, the wheel arches and behind the bumpers.",
+        "## When to take it seriously",
+        "One alert that never comes back is rarely anything. Alerts on different days, in different places, when you're on your own are another matter. Screenshot each one with the time. If you find something you can't explain, photograph it and leave it where it is. If you feel in danger, go somewhere public and call 999. Otherwise it's 101, or the National Stalking Helpline on 0808 802 0300."
       ],
       "takeaways": [
-        "\"Unknown Accessory Detected\" usually means AirPods or another accessory Find My can't fully identify, not an AirTag.",
-        "Tap the alert, then Continue, then Play Sound if it's offered.",
-        "A Bluetooth scan with signal strength helps when the alert gives no detail. Rescan somewhere else to see if it follows you.",
-        "Check bags, coat linings, car seats, the boot, under seats and wheel arches.",
-        "Repeated alerts are a warning sign. Screenshot them and call 101, or 999 in danger.",
+        "It usually means AirPods or another maker's tag that your iPhone couldn't identify. Apple says it's not used for AirTags.",
+        "Screenshot it, then try Continue and Play Sound. No sound option doesn't mean nothing's there.",
+        "Ask who's been in your car or lent you something, then look again somewhere quiet.",
+        "Repeated alerts in different places are worth taking seriously. Keep the screenshots, and call 101, or 999 in danger.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "Apple Support: What to do if you get an alert that an AirTag, set of AirPods or Find My network accessory is with you",
-          "url": "https://support.apple.com/en-in/HT212227"
+          "name": "Apple Support: What to do if you get an alert that an AirTag or tracker is with you",
+          "url": "https://support.apple.com/en-gb/119874"
+        },
+        {
+          "name": "Apple Personal Safety User Guide: AirTag and Find My alerts",
+          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
         }
       ],
       "relatedGuides": [
         "tracker-alert",
-        "unknown-tracker-alert-innocent-reasons-how-to-tell",
-        "found-a-tracker-on-my-car-what-to-do-uk"
+        "airpods-detected-moving-with-you-not-mine",
+        "unknown-tracker-alert-innocent-reasons-how-to-tell"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1644794472051-36d154dfe487",
