@@ -2390,23 +2390,36 @@
     {
       "slug": "valescan-vs-fing-hidden-camera-detector",
       "date": "2026-12-11",
-      "title": "ValeScan vs Fing for finding hidden cameras: which should you use?",
-      "description": "Fing is a respected network scanner with a hidden camera tool. ValeScan is a guided counter-surveillance check. How they compare for hotels, Airbnbs and rented rooms.",
+      "title": "ValeScan vs Fing: which is better for hidden cameras?",
+      "description": "Fing shows more detail about a Wi-Fi network. ValeScan guides you through the whole room and looks for trackers too. What each does, what both miss, and which to pick.",
       "kicker": "Hidden cameras",
-      "h1": "ValeScan or Fing: which is better for hidden cameras?",
-      "intro": "If you've searched for a hidden camera detector, you've probably come across Fing. It's a well-known network scanner with millions of users, and it has a hidden camera tool. Here's how it compares with ValeScan, and when you'd use each.",
+      "h1": "ValeScan or Fing: which should you use to check for hidden cameras?",
+      "intro": "Pick Fing if you want the most detail about a Wi-Fi network and you're happy reading it. Pick ValeScan if you want to be guided through checking a hotel room or rental, and to look for Bluetooth trackers as well. Both are apps for iPhone and Android, and both can look for cameras on the Wi-Fi you've joined. Neither can find a camera that isn't connected to anything. ValeScan is our own app, so weigh this up with that in mind.",
       "paragraphs": [
-        "Fing is a network tool first. It lists the devices on the Wi-Fi network you're joined to, identifies many of them by maker and type, and its Find Hidden Cameras tool, in the mobile app and on desktop, picks out cameras and similar devices such as baby monitors. If you're technical and you want detailed network information, it's an excellent tool.",
-        "ValeScan's Wi-Fi check on Android does a similar job for cameras: it lists the devices on your network and flags camera-like ones with a plain-English reason, so you don't need to know what a port or a MAC address is. It also looks at nearby Wi-Fi hotspots, because some cheap cameras broadcast their own network and never join the host's Wi-Fi, which a network-only scan would miss.",
-        "The bigger difference is what comes next. A network scan only finds cameras that are on the network. ValeScan adds a Bluetooth scan for trackers and nearby devices, a magnetic search to tell you which objects have electronics inside, and a guided room check that walks you through the bedroom and bathroom one spot at a time, finishing with a torch sweep. It was built by a counter-surveillance specialist with over 20 years in military and policing, so it follows the routine a professional would.",
-        "On iPhone, both apps are limited by Apple's rules on Wi-Fi scanning. ValeScan's iPhone version leans on its Bluetooth, magnetic and guided checks.",
-        "Our honest advice: if you're a network enthusiast, Fing is great. If you want to walk into a hotel room or rental and be guided through a proper check, with trackers covered too, use ValeScan."
+        "## What Fing does",
+        "Fing is a well-known network scanner. It lists the devices on the Wi-Fi you're joined to, and its Find Hidden Cameras tool picks out cameras and similar devices, such as baby monitors, so you can confirm or block them. It's on Android, iPhone and desktop. If you look after a home network, it does far more than we do.",
+        "## What ValeScan does",
+        "ValeScan is an Android and iPhone app that looks for Bluetooth trackers and checks the Wi-Fi you've joined for devices that look like cameras, then guides you through a search by hand. It's the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It gives you a plain-English reason when something looks worth checking, then takes you round the room one spot at a time.",
+        "## iPhone and Android aren't the same",
+        "On iPhone, any app that looks at the Wi-Fi needs your permission first, so tap Allow when it asks to find devices on your local network. ValeScan on Android can also list other Wi-Fi networks nearby. That matters because some cameras put out their own network and never join the one you're on. Apple doesn't let iPhone apps list them all, so if you have both phones, use the Android one for this part.",
+        "## What it costs",
+        "Both are free to download, with paid plans. When we looked in December 2026, Fing's US App Store page listed Starter at $3.99 a month and Premium at $7.99 a month, plus small payments to remove ads. ValeScan has no ads. Quick Sweep and your first guided check are free, and there's a £2.99 week pass that never renews. Check both stores for today's price in your country.",
+        "## How well do Wi-Fi checks find cameras?",
+        "Not well enough to rely on alone. In January 2024 a CNBC reporter had 27 cameras hidden in a house and tried five ways to find them. Fing didn't find any of them, but searching with a phone torch found three. One test in one house doesn't settle it, but it shows why the search by hand matters. We haven't been through the same test, so don't read that as a win for us. In December 2026 the Electronic Frontier Foundation tested 20 camera detector apps and couldn't recommend one. Its report doesn't mention Fing or ValeScan.",
+        "## What neither app can find",
+        "A camera that only records to a memory card, one that's wired in, one on a private network the host uses, or one that's switched off won't show up on a scan of the Wi-Fi you've joined. A scan that finds nothing isn't an all-clear. Here's more on [cameras that don't use Wi-Fi](/news/can-you-detect-hidden-camera-without-wifi-memory-card/).",
+        "## What works better than any app",
+        "If you really think there's a camera, use proper kit. In the CNBC test, a $400 lens detector found 11 of the 27 cameras, more than the other four methods put together. A small thermal camera also helps, because a camera that's running gets warm even when it isn't on the Wi-Fi. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links.",
+        "## Which should you pick?",
+        "For your own home network, use Fing. For a hotel, holiday let or rented room, use ValeScan, because it covers trackers and takes you through the search by hand as well as the Wi-Fi. You can use both. Either way, finish by looking closely at anything that faces the bed, shower or toilet. Our guide to [checking a hotel room in 10 minutes](/news/check-hotel-room-for-hidden-cameras-with-your-phone-10-minutes/) has the order to do it in.",
+        "## If you find a camera",
+        "Don't touch it. Photograph it where it is, go somewhere safe, then call the police on 101, or 999 if you're in danger. Tell the hotel or booking site afterwards. See [what to do next in the UK](/news/found-a-hidden-camera-what-to-do-uk/)."
       ],
       "takeaways": [
-        "Fing: strong network scanner with a hidden camera tool. Best if you're comfortable reading network details.",
-        "ValeScan: network camera check on Android plus nearby hotspots, Bluetooth, magnetic and a guided physical check.",
-        "Neither app can find a camera that only records to a memory card. A torch sweep is still essential.",
-        "If you find a camera, photograph it, leave if you feel unsafe and report it to the host platform and the police.",
+        "Fing: best for detail about a Wi-Fi network, especially your own.",
+        "ValeScan: best for a guided check of a room, with Bluetooth trackers covered too.",
+        "Both can only look for cameras that are connected. Neither finds one that just records to a memory card.",
+        "For a real suspicion, use a lens finder and a thermal camera as well as an app.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
@@ -2415,20 +2428,34 @@
           "url": "https://help.fing.com/hc/en-us/articles/26196752284316-Find-Hidden-Cameras"
         },
         {
-          "name": "Airbnb Newsroom: An update on our policy on security cameras",
-          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
+          "name": "Apple App Store: Fing, Network Scanner",
+          "url": "https://apps.apple.com/app/id430921107"
+        },
+        {
+          "name": "CNBC via NBC Los Angeles: How to find hidden cameras, we tested five ways",
+          "url": "https://www.nbclosangeles.com/news/business/money-report/how-to-find-hidden-cameras-in-hotels-and-house-rentals-we-tested-five-ways-and-ones-the-clear-winner/3317973/"
+        },
+        {
+          "name": "Electronic Frontier Foundation: We tested 20 apps that claim to find hidden cameras",
+          "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable"
+        },
+        {
+          "name": "Apple Support: If an app would like to connect to devices on your local network",
+          "url": "https://support.apple.com/en-ie/102229"
         }
       ],
       "relatedGuides": [
         "hidden-camera-detector",
-        "check-hotel-room-for-hidden-cameras"
+        "check-hotel-room-for-hidden-cameras",
+        "best-hidden-camera-detector-app-android-uk"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1681383064412-171e5bee5f6e",
         "alt": "Two Wi-Fi routers on a table",
         "credit": "TechieTech Tech on Unsplash",
         "creditUrl": "https://unsplash.com/photos/a-couple-of-routers-sitting-on-top-of-a-table-6ZXP-5-jJts"
-      }
+      },
+      "updated": "2026-12-31"
     },
     {
       "slug": "valescan-vs-airguard-vs-tracker-detect",
@@ -3737,48 +3764,65 @@
       "slug": "best-hidden-camera-detector-app-android-uk",
       "date": "2026-12-12",
       "title": "Best hidden camera detector app for Android: what works",
-      "description": "Radar screens, 'infrared' apps and network scanners compared. Which kinds of hidden camera detector app work on Android, which don't, and what to use for a hotel or rental.",
+      "description": "No Android app finds every hidden camera. The useful ones check the Wi-Fi and help you search by hand. How the types compare, which to avoid, and what works better.",
       "kicker": "Hidden cameras",
-      "h1": "Choosing a hidden camera detector app for Android",
-      "intro": "Search Google Play for 'hidden camera detector' and you'll find hundreds of apps. Many show a spinning radar and a meter that jumps when you go near anything metal. Here's how to tell the useful ones from the toys, from a counter-surveillance point of view.",
+      "h1": "What's the best hidden camera detector app for Android?",
+      "intro": "The best kind of Android app for this is one that checks the Wi-Fi for cameras and then helps you search the room by hand. Fing is a strong choice for network detail. ValeScan, which is our own app, is built for a guided check of a hotel room or rental and looks for Bluetooth trackers too. Skip apps that are only a radar screen or a magnetic meter. No app finds every camera, so for a real suspicion use proper kit as well.",
       "paragraphs": [
-        "Magnetometer-only apps. Many detector apps just read your phone's magnetic sensor and show it as a 'camera detector'. The sensor is real and useful, but it reacts to anything with metal or magnets: speakers, radiators, light switches. Used carefully, comparing similar objects, it helps. Used as a 'camera found!' alarm, it mostly produces false alarms.",
-        "Lens and 'infrared' apps. Some apps use your camera to look for reflections or the infrared lights of night-vision cameras. NPR's travel writer found reflection-spotting apps flagged every bit of glass, so you end up checking by hand anyway. A torch sweep with the lights off does the same job.",
-        "Network scanners. Because most cheap spy cameras stream over Wi-Fi, an app that can see the devices on the network you're joined to is the strongest electronic check a phone can do. Android allows this. Fing is a well-known general network scanner with a hidden camera tool.",
-        "ValeScan combines the useful parts. Its Wi-Fi check lists the devices on the network and flags camera-like ones with a plain-English reason, and it checks nearby hotspots, because some cameras broadcast their own network instead of joining the host's. It adds a Bluetooth scan for trackers and devices nearby, a magnetic search designed for comparing objects, and a guided room check that ends with the physical sweep. It was built by a counter-surveillance specialist with over 20 years in military and policing.",
-        "Whatever you install, no app can find a camera that only records to a memory card. Be wary of any app that promises to find every hidden camera."
+        "## What testers found",
+        "In December 2026 the Electronic Frontier Foundation, a digital rights group, tested 20 camera detector apps, 10 of them on Android, against two real cameras. It couldn't recommend any of them. Many listed lots of devices without saying which one was a camera. ValeScan and Fing aren't mentioned in the report, so it doesn't tell you how either would have done.",
+        "## Apps that check the Wi-Fi: the most useful kind",
+        "Many hidden cameras send their picture over Wi-Fi, so an app that lists the devices on the network you've joined has something real to go on. Android apps can also list other Wi-Fi networks nearby, which helps with cameras that put out their own. Expect to see TVs, printers and speakers too. An unknown name is a reason to look around the room, not proof of a camera. Only scan a network you're allowed to use.",
+        "## Magnetic meter and radar apps: skip them for cameras",
+        "These read your phone's magnetic sensor and show it as a camera detector. In the EFF's test, that check couldn't tell a camera from other electronics in any app. A radar animation doesn't add anything to it.",
+        "## Lens and infrared apps: hit and miss",
+        "Some apps ask you to look for a lens through the phone's screen. The EFF found that unreliable, and NPR's travel writer found these apps flagged all sorts of shiny things. Your phone's camera can sometimes show the infrared lights on a night-vision camera, but you don't need to pay for an app to do that. Here's [how to look for infrared with your phone](/news/use-phone-camera-to-spot-night-vision-hidden-camera-infrared/).",
+        "## Fing or ValeScan?",
+        "Fing is a general network scanner with a hidden camera tool, and it gives you more detail about the network. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined and nearby networks for devices that look like cameras, gives a plain-English reason, looks for Bluetooth trackers, then guides you round the room by hand. We've compared them in [ValeScan vs Fing](/news/valescan-vs-fing-hidden-camera-detector/), including where Fing is the better pick.",
+        "## What works better than an app",
+        "If you really think there's a camera, use proper kit. In the CNBC test, a $400 lens detector found 11 of the 27 cameras, more than the other four methods put together. A small thermal camera also helps, because a camera that's running gets warm even when it isn't on the Wi-Fi. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links.",
+        "## What no Android app can find",
+        "A camera that only records to a memory card, one that's wired in, or one that's switched off won't show up on a phone scan. So look closely at anything that faces the bed, shower or toilet, then darken the room and sweep a torch across it for the glint of a lens. Our [Android step-by-step guide](/news/how-to-find-hidden-cameras-with-android-phone/) covers each check.",
+        "## Before you pay for any app",
+        "Try it on a Wi-Fi camera or baby monitor you own and see whether it points you to it. Check whether the price is weekly, monthly or yearly, and be wary of any app that says a room is clear. Here's [how to test a detector app](/news/how-to-test-a-tracker-or-hidden-camera-detector-app-before-you-pay/) in ten minutes."
       ],
       "takeaways": [
-        "Avoid apps that are just a radar animation over the magnetic sensor.",
-        "Reflection and 'infrared' apps don't beat a torch sweep in the dark.",
-        "The strongest Android check is a Wi-Fi network scan. ValeScan adds nearby hotspots, Bluetooth, magnetic and a guided check.",
-        "No app finds memory-card-only cameras. Always finish with a physical check.",
+        "Choose an app that checks the Wi-Fi and helps you search by hand.",
+        "Skip radar screens and magnetic meters for finding cameras.",
+        "Fing gives more network detail. ValeScan guides you through the room and looks for trackers too.",
+        "No app finds a camera that only records to a memory card. For a real suspicion, add a lens finder and a thermal camera.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "NPR: How to detect hidden cameras in vacation rentals and hotel rooms",
-          "url": "https://www.npr.org/2022/06/19/1106125421/how-to-detect-hidden-cameras-in-vacation-rentals-and-hotel-rooms"
+          "name": "Electronic Frontier Foundation: We tested 20 apps that claim to find hidden cameras",
+          "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable"
+        },
+        {
+          "name": "CNBC via NBC Los Angeles: How to find hidden cameras, we tested five ways",
+          "url": "https://www.nbclosangeles.com/news/business/money-report/how-to-find-hidden-cameras-in-hotels-and-house-rentals-we-tested-five-ways-and-ones-the-clear-winner/3317973/"
         },
         {
           "name": "Fing Help Center: Find Hidden Cameras",
           "url": "https://help.fing.com/hc/en-us/articles/26196752284316-Find-Hidden-Cameras"
         },
         {
-          "name": "Airbnb Newsroom: An update on our policy on security cameras",
-          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
+          "name": "NPR: How to detect hidden cameras in vacation rentals and hotel rooms",
+          "url": "https://www.npr.org/2022/06/19/1106125421/how-to-detect-hidden-cameras-in-vacation-rentals-and-hotel-rooms"
         }
       ],
       "relatedGuides": [
         "hidden-camera-detector",
-        "check-hotel-room-for-hidden-cameras"
+        "check-hotel-room-for-hidden-cameras",
+        "valescan-vs-fing-hidden-camera-detector"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1517940322679-2b003a168fd2",
         "alt": "A woman at a table holding an Android smartphone",
         "credit": "Kev Costello on Unsplash",
         "creditUrl": "https://unsplash.com/photos/woman-leaning-on-white-wooden-table-while-holding-black-android-smartphone-w3jVXGkYZCw"
-      }
+      },
+      "updated": "2026-12-31"
     },
     {
       "slug": "free-hidden-camera-detector-what-you-can-do-for-free",
