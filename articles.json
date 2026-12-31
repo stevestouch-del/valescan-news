@@ -621,7 +621,7 @@
       "paragraphs": [
         "ITV News reported in October on Hannah Parkin, whose ex-partner was on bail, with conditions not to contact her, after being arrested for assaulting her. Her iPhone alerted her that an unknown item was travelling with her. Her mum suggested the car, and mechanics found a small tag-style tracker, the kind sold for finding lost keys, stuck underneath the bumper. Police linked it to her ex’s phone.",
         "According to the report, officers told her they could do nothing because it had only happened once. Stalking offences generally depend on a course of conduct, which means repeated behaviour, so a single covert tracking device can fall through the gap even when it reveals exactly where a victim lives, works and parks.",
-        "Her “Once Is Enough” campaign is asking for the rules to recognise that one tracker is enough to put someone at risk. The domestic abuse charity IDAS told ITV that the use of trackers in abusive relationships is increasing. The government said it is considering the findings of an independent review of stalking law that concluded earlier this year.",
+        "Her “Once Is Enough” campaign is asking for the rules to recognise that one tracker is enough to put someone at risk. The domestic abuse charity IDAS told ITV that the use of trackers in abusive relationships is increasing. On 26 November 2026 the government accepted an independent review's call for a new standalone stalking offence, but it isn't law yet and doesn't promise that a single tracker will be enough.",
         "From a sweeping point of view, the story is depressingly typical. Cheap Bluetooth tags and magnetic GPS units are easy to buy, quick to fit and usually end up in the same few places on a car: under bumpers, in wheel arches, behind the number plate, under seats and in the boot."
       ],
       "takeaways": [
@@ -767,38 +767,49 @@
     {
       "slug": "airtag-tracking-you-android-how-to-check",
       "date": "2026-12-07",
-      "title": "Is an AirTag tracking you? How to check on Android (UK)",
-      "description": "GPS and Bluetooth trackers turn up more and more in UK stalking cases. How to scan for an AirTag on Android in seconds, what the alerts miss, and what to do if you find one.",
+      "updated": "2026-12-31",
+      "title": "How to check for an AirTag on Android (free, 10 seconds)",
+      "description": "Android can scan for an AirTag without any app. Where the Scan now button is, what to do if it finds one, and what to try when it finds nothing.",
       "kicker": "Bluetooth trackers",
-      "h1": "Is an AirTag tracking you? How to check on an Android phone",
-      "intro": "Yes, an Android phone can check for an AirTag. Since 2023 Android has had built-in unknown tracker alerts, and you can run a manual scan in about ten seconds from your settings. Here is how it works, what it misses, and what to do if something turns up.",
+      "h1": "How do you check for an AirTag with an Android phone?",
+      "intro": "Open Settings, tap Safety & Emergency, then Unknown tracker alerts, then Scan now. It takes about 10 seconds, it's free, and it looks for AirTags as well as tags on Google's network. It only shows ones that are away from their owner, so check by hand too if you think the owner is close by.",
       "paragraphs": [
-        "Trackers are turning up more often in UK cases. In 2024 ITV News sent Freedom of Information requests to every UK police force. Of the 14 forces that answered, GPS trackers featured in 217 reported stalking and coercive control cases in 2023, up from 52 in 2018, a rise of 317%. The biggest jump came between 2022 and 2023.",
-        "Android's protection works in the background. According to Google, if someone else's tracker has been separated from its owner and keeps moving with you, your phone sends an alert. It works on Android 6 and later, covers Apple AirTags and trackers on Google's Find Hub network, and the location data is processed on your phone rather than shared.",
-        "To check right now, open Settings, then Safety & emergency, then Unknown tracker alerts, and tap Scan now. The scan takes about ten seconds. If it finds something, you can tap Play sound to make the tracker ring, and Google says this does not notify the owner. For an AirTag, holding it against the back of your phone can show its details, which may include part of a serial number.",
-        "The alerts have limits worth knowing. A tracker has to travel with you for a while before an automatic alert fires, you get at most one alert per tracker per day, and alerts are deleted after 48 hours, so screenshot them. Ringing can fail if the owner's phone is nearby or the tracker has only just been separated. Google also warns that switching a tracker off may reset it and make it harder for police to identify who it belongs to.",
-        "On a car, common hiding places for a tag are the wheel arches, under bumpers, behind the number plate, inside the boot lining or under a seat. Bags and coat pockets are worth a look too. A quick look in those spots, plus a scan, covers the basics."
+        "## Can't find the setting?",
+        "Open Settings and type \"unknown tracker\" in the search box, because phone makers move menus around. It works on Android 6 and later. On Android 10 and older you'll need Location and Bluetooth on for the scan. While you're there, make sure alerts are switched on, so your phone also warns you by itself.",
+        "## If it finds one",
+        "Tap it and choose Play sound, then listen. Android says the owner isn't told. When you find an AirTag, hold it against the back of your phone to see its serial number and the last four digits of the owner's phone number, and screenshot that. If the alert came up by itself, follow [what to do about \"Tracker travelling with you\"](/news/tracker-travelling-with-you-android-alert-what-to-do/).",
+        "## If it finds nothing",
+        "That's good news but not proof. The tag may be near its owner, only just left behind, or out of range. Move somewhere else and scan again. Then go through bags, coat linings, under the car seats, the boot, the wheel arches and behind the bumpers.",
+        "## Do you need an app as well?",
+        "Not for a quick AirTag check. An app helps with what Android leaves out. AirGuard is free and watches in the background, including for Samsung SmartTags. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is free too: it looks for AirTags, SmartTags and Tiles together, and Active Hunt climbs as you get closer, so you can find where a tag is hidden. We compare them in [AirGuard vs Tracker Detect vs ValeScan](/news/valescan-vs-airguard-vs-tracker-detect/).",
+        "## What about GPS trackers?",
+        "Scan now won't show those, because they use a SIM card instead of Bluetooth. SIM trackers are trickier. The magnet check can help, but look by hand too."
       ],
       "takeaways": [
-        "Turn on Android's unknown tracker alerts (Settings, Safety & emergency, Unknown tracker alerts) and run Scan now after a journey if something feels off.",
-        "Check the car's wheel arches, bumpers, number plate surround and boot, and the pockets and linings of bags you carry every day.",
-        "ValeScan can give you an extra check: its Bluetooth scan helps you spot AirTags, SmartTags and Tiles nearby, and Tracker Watch flags a device that keeps turning up with you in different places. It can't find GPS trackers that only use mobile data, or anything switched off.",
-        "If you find a tracker, screenshot the alert, photograph the tracker in place and don't switch it off or remove it. Get somewhere safe and report it to the police on 101. If you're in danger, call 999. The National Stalking Helpline is on 0808 802 0300."
+        "Settings, Safety & Emergency, Unknown tracker alerts, Scan now. About 10 seconds, no app needed.",
+        "It only shows tags that are away from their owner, so scan again somewhere else and look by hand.",
+        "Hold a found AirTag to the back of your phone for its serial number, and screenshot it.",
+        "Found one? Photograph it, leave it in place and get somewhere safe. Call 101, or 999 if you're in danger. National Stalking Helpline: 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "ITV News: AirTags becoming 'weapon of choice of stalkers and abusers' as GPS tracker cases rocket by 317%",
-          "url": "https://www.itv.com/news/2024-04-02/airtags-become-weapon-of-choice-of-stalkers-and-abusers-as-cases-rocket"
-        },
-        {
           "name": "Google Android Help: Find unknown trackers",
           "url": "https://support.google.com/android/answer/13658562?hl=en"
+        },
+        {
+          "name": "Apple Support: What to do if you get an alert that an AirTag or tracker is with you",
+          "url": "https://support.apple.com/en-gb/119874"
+        },
+        {
+          "name": "F-Droid: AirGuard for Android (TU Darmstadt)",
+          "url": "https://f-droid.org/en/packages/de.seemoo.at_tracking_detection/"
         }
       ],
       "relatedGuides": [
-        "tracker-alert",
+        "tracker-travelling-with-you-android-alert-what-to-do",
         "airtag-tracker-detection",
-        "check-car-for-gps-tracker"
+        "free-airtag-tracker-detector-options-uk"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1793670031645-049b900328c1",
@@ -2798,23 +2809,32 @@
     {
       "slug": "is-it-illegal-to-put-a-tracker-on-someones-car-uk",
       "date": "2026-12-11",
+      "updated": "2026-12-31",
       "title": "Is it illegal to put a tracker on someone's car in the UK?",
-      "description": "A tracker on a partner's or ex's car can be part of stalking or harassment, but a one-off can fall through the gaps. What UK law says, and what to do if you find one.",
-      "kicker": "Tracking devices",
-      "h1": "Trackers and UK law: what you need to know",
-      "intro": "It's one of the most common questions we get. The short answer: secretly tracking another person can form part of stalking or harassment, which are crimes. The longer answer is that the law is built around repeated behaviour, which is why one tracker on its own sometimes isn't enough for police to act. This is general information, not legal advice.",
+      "description": "Secret tracking can be stalking, harassment or coercive control. What the law says now, why one tracker can fall through the gaps, and what's set to change.",
+      "kicker": "UK law",
+      "h1": "Is it illegal to put a tracker on someone's car in the UK?",
+      "intro": "It can be. Secretly tracking someone can be part of stalking, harassment or coercive control, which are crimes in England and Wales. The catch is that stalking and harassment need at least two incidents, so a single tracker with nothing else around it can be hard to prosecute. Report it anyway, because it may not be the only incident.",
       "paragraphs": [
-        "In England and Wales, stalking and harassment are offences under the Protection from Harassment Act 1997. Both depend on a 'course of conduct', which means at least two occasions. The Crown Prosecution Service's guidance lists monitoring someone's use of the internet, email or other electronic communications among the examples of stalking behaviour, and describes the use of technology to watch victims, often without them knowing.",
-        "That 'two occasions' test is where single trackers can slip through. In a case reported by ITV in October 2026, a domestic abuse survivor's iPhone warned her of an unknown tracker, which a garage found under her car and police linked to her ex-partner's phone. She was told one incident wasn't enough. Her 'Once Is Enough' campaign wants the law to treat a single covert tracker as serious in itself, and the government has said it is considering the findings of an independent review of stalking law.",
-        "In practice, a tracker rarely comes alone. It often sits alongside messages, turning up at places, or other monitoring, and together those can make a course of conduct. That's why recording everything matters.",
-        "If you find a tracker: photograph it where it is before touching it, with the date, time and place. Screenshot any phone alert and the tracker's serial number, which you can see by holding an iPhone or NFC Android phone against an AirTag. Keep a log of any other incidents. Report it to the police on 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
-        "ValeScan's Tracker Watch builds a timeline of devices seen with you, with a map and a PDF report, which can help show police a pattern rather than a one-off."
+        "## What the law says now",
+        "In England and Wales, stalking and harassment come under the Protection from Harassment Act 1997. Both need a course of conduct, meaning at least two occasions. The Crown Prosecution Service lists \"watching or spying on a person\" as an example of behaviour linked to stalking. Its guidance also tells prosecutors that a victim may not know how much was going on if they were being monitored in secret.",
+        "If it's a partner, an ex or a family member, following your movements can also be part of controlling or coercive behaviour. The most serious stalking offences carry up to 10 years in prison, and coercive control up to five.",
+        "## Why one tracker can fall through the gaps",
+        "In October 2026 ITV News reported on a woman whose iPhone warned her about a tracker. It was found under her car bumper and police linked it to her ex's phone. She was told nothing could be done because it had only happened once. Her campaign, Once Is Enough, wants a single hidden tracker to count.",
+        "## What's changing",
+        "On 26 November 2026 the government accepted a call for one new standalone stalking offence, and said it would bring in the law when parliamentary time allows. It didn't take up the idea that someone already convicted should face a new stalking charge after a single further incident. So for now the two-incident rule still matters. We'll update this page if that changes.",
+        "## Why it's still worth reporting one tracker",
+        "A tracker rarely comes alone. Messages, turning up where you are, or knowing things they shouldn't can all count as other incidents, even if they seemed small. Give the police a list with dates. They can also look at whether a court order would protect you, without waiting for a conviction.",
+        "## Is it ever legal?",
+        "Yes. You can track your own car. A finance company, insurer or employer may fit one if it's in your agreement and they've told you. A car you own but someone else drives every day is a different matter: tracking that person in secret can still be part of stalking or coercive control. If you're not sure, get legal advice. This page is general information for England and Wales, and the law in Scotland and Northern Ireland is separate.",
+        "## If you've found one",
+        "Photograph it where it is and leave it there. Our guide on [what to do after finding a tracker](/news/found-a-tracker-on-my-car-what-to-do-uk/) covers the first ten minutes. If you only suspect it, start with the [step-by-step car check](/news/how-to-find-a-tracker-on-your-car-step-by-step/). ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap."
       ],
       "takeaways": [
-        "Covert tracking can form part of stalking or harassment, which require a course of conduct (at least two occasions).",
-        "A single tracker can fall through the gaps, so record everything: photos, alerts, serial numbers and a log of other incidents.",
-        "Report it: 101, or 999 in danger. National Stalking Helpline: 0808 802 0300.",
-        "ValeScan's Tracker Watch PDF report can help show a pattern.",
+        "Hidden tracking can be part of stalking, harassment or coercive control.",
+        "Stalking and harassment need at least two incidents, so write down everything else that has happened.",
+        "The government has accepted a new standalone stalking offence, but it isn't law yet.",
+        "Report it on 101, or 999 if you're in danger. National Stalking Helpline: 0808 802 0300.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
@@ -2827,13 +2847,14 @@
           "url": "https://www.itv.com/news/2026-10-12/domestic-abuse-survivor-demands-law-change-after-ex-tracks-her-car"
         },
         {
-          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
-          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+          "name": "GOV.UK: Government response to the independent review of stalking legislation",
+          "url": "https://www.gov.uk/government/publications/independent-review-of-stalking-legislation-report-and-response/government-response-to-the-independent-review-of-stalking-legislation-accessible"
         }
       ],
       "relatedGuides": [
-        "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "found-a-tracker-on-my-car-what-to-do-uk",
+        "once-is-enough-tracker-on-car-stalking-law",
+        "is-my-partner-tracking-me-phone-car-how-to-check"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1791882099804-b26fe9499382",
@@ -2949,22 +2970,33 @@
     {
       "slug": "is-my-partner-tracking-me-phone-car-how-to-check",
       "date": "2026-12-11",
-      "title": "Is my partner tracking me? Check your phone, car and bag",
-      "description": "Location sharing left on, a tag in your bag, a tracker under the car. The common ways partners and exes track each other, and a step-by-step check you can do today.",
-      "kicker": "Tracking devices",
-      "h1": "Is someone I know tracking me? A step-by-step check",
-      "intro": "Most covert tracking in the UK isn't done by strangers or spies. It's done by partners and exes, using tools that are cheap and easy: shared location settings, Bluetooth tags and GPS trackers. If someone always seems to know where you are, here's how to check all three.",
+      "updated": "2026-12-31",
+      "title": "Is my partner tracking me? How to check phone, car, bag",
+      "description": "Shared location, a car app, a tag in a bag or a tracker on the car. How to check each one quietly, and why to make a plan before you switch anything off.",
+      "kicker": "Partners and exes",
+      "h1": "How can I tell if my partner is tracking me?",
+      "intro": "Start with your phone, because shared location is the easiest way to follow someone and it's often left on by accident. Then check shared accounts, the car's own app, your bag and the car. Look, but don't switch anything off yet. They may notice straight away, so think about how they'll react first.",
       "paragraphs": [
-        "Start with your phone's sharing settings, because it's the simplest way to be tracked and often set up while you were together. On iPhone, Safety Check, under Settings then Privacy & Security, lets you review who can see your location and what apps can access, and Emergency Reset stops sharing with everyone at once. It needs iOS 16 or later. On Android, check location sharing in Google Maps and any family or safety apps you didn't install yourself.",
-        "Next, Bluetooth tags. iPhones warn about unknown AirTags and, from iOS 17.5, compatible tags from other makers. Android 6.0 and later has unknown tracker alerts and a manual Scan now under Safety & emergency. Alerts can take time, so also check bags, coat linings, the car and your children's things for a coin-sized tag. ValeScan's Bluetooth scan shows tags nearby so you can find the hiding place, and Tracker Watch flags a device that keeps turning up wherever you go.",
-        "Then the car. In the case behind the 'Once Is Enough' campaign, reported by ITV, a garage found a tracker under a woman's bumper that police linked to her ex-partner's phone. Check under the bumpers, wheel arches, behind the number plate, under the seats, the boot and the OBD port. GPS trackers that use mobile data don't show on Bluetooth, so ValeScan's magnetic search and guided vehicle check help you go over the car by hand.",
-        "Think about safety before you act. Switching off sharing or removing a tracker tells the other person you know. If you're worried about how they'll react, speak to a domestic abuse service or the police first and make a plan."
+        "## Before you start",
+        "If you're scared of this person, talk to someone first. The National Domestic Abuse Helpline is 0808 2000 247, free, day and night. Ring from a phone they've never used or paid for, and look things up on one too. If you're in danger now, call 999.",
+        "## 1. Your phone's location sharing",
+        "On iPhone, open Settings, then Privacy & Security, then Safety Check. It shows who can see your location and which apps can use it. It also has an Emergency Reset that stops sharing with everyone at once, so don't tap that until you're ready. On Android, open Google Maps, tap your picture, then Location sharing. On both, look for family or safety apps you didn't add.",
+        "## 2. Shared accounts",
+        "If you share an Apple or Google account, a phone contract or a tablet at home, that alone can show where you are. The Cyber Helpline says account access and sharing apps are common ways people get tracked, and that hidden gadgets are rarely the reason. Check which devices are signed in to your account.",
+        "## 3. The car's own app",
+        "Many newer cars show their location in the maker's app. If your partner set the car up, they may still be the main user. See [does my car have a built-in tracker?](/news/does-my-car-have-a-built-in-tracker/)",
+        "## 4. Your bag, coat and keys",
+        "Empty each one completely and feel the linings. A tag is about the size of a large coin. On Android, use Scan now under Unknown tracker alerts. On iPhone, look in Find My under Items for Items Detected With You. A tag belonging to someone you live with may not set off an alert while they're nearby, so do look by hand as well.",
+        "## 5. The car",
+        "Someone with your keys can reach the inside too, so check both. Our [step-by-step car check](/news/how-to-find-a-tracker-on-your-car-step-by-step/) covers it. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is a free look for Bluetooth tags, and the guided check takes you round the car. On iPhone, Tracker Watch covers other makes of tag and leaves AirTags to Apple's own alerts, so keep those switched on. SIM trackers are trickier. The magnet check can help, but look by hand too.",
+        "## If you find something",
+        "Leave it, photograph it, and don't let on. Turning off sharing or removing a tracker tells them you know, and that can be a risky moment. The National Stalking Helpline, 0808 802 0300, can help you work out what to do and when. Secret tracking [can be a crime](/news/is-it-illegal-to-put-a-tracker-on-someones-car-uk/), even inside a relationship."
       ],
       "takeaways": [
-        "Phone first: iPhone Safety Check (Settings, Privacy & Security). On Android, check Google Maps location sharing and unfamiliar apps.",
-        "Bluetooth tags: keep unknown tracker alerts on, run a manual scan, and use ValeScan Tracker Watch to spot a tag that follows you.",
-        "Car: bumpers, wheel arches, number plate, seats, boot and OBD port. Use a magnetic, hands-on search for GPS units.",
-        "Plan before you act. 999 in danger. National Domestic Abuse Helpline: 0808 2000 247. National Stalking Helpline: 0808 802 0300.",
+        "Check in this order: phone sharing, shared accounts, the car's app, bag and coat, then the car.",
+        "Look first and switch things off later. Changes can tip them off.",
+        "Use a phone they've never had access to when you ask for help.",
+        "999 if you're in danger. National Domestic Abuse Helpline: 0808 2000 247. National Stalking Helpline: 0808 802 0300.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
@@ -2973,21 +3005,22 @@
           "url": "https://support.apple.com/en-gb/guide/personal-safety/ips2aad835e1"
         },
         {
-          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
-          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+          "name": "The Cyber Helpline: Audio bugs, surveillance cameras and location trackers",
+          "url": "https://thecyberhelpline.com/guides/bugs-cameras-trackers"
+        },
+        {
+          "name": "Apple Support: What to do if you get an alert that an AirTag or tracker is with you",
+          "url": "https://support.apple.com/en-gb/119874"
         },
         {
           "name": "Google Android Help: Find unknown trackers",
           "url": "https://support.google.com/android/answer/13658562?hl=en"
-        },
-        {
-          "name": "ITV News: Domestic abuse survivor demands law change after ex tracks her car",
-          "url": "https://www.itv.com/news/2026-10-12/domestic-abuse-survivor-demands-law-change-after-ex-tracks-her-car"
         }
       ],
       "relatedGuides": [
-        "airtag-tracker-detection",
-        "check-car-for-gps-tracker"
+        "tech-safety-after-leaving-abusive-partner-trackers-cameras",
+        "signs-your-car-is-being-tracked",
+        "tracker-alert"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1567925034354-b1d753b4ba24",
