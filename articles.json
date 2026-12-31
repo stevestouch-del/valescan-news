@@ -1484,48 +1484,63 @@
     {
       "slug": "do-bug-detector-apps-work-honest-answer",
       "date": "2026-12-11",
-      "title": "Do bug detector apps actually work? An honest answer from a TSCM specialist",
-      "description": "What a phone can really detect (Wi-Fi cameras, Bluetooth trackers, hidden metal) and what it can't, how to spot a fake detector app, and when to get a professional sweep.",
+      "updated": "2026-12-31",
+      "title": "Do hidden camera detector apps work? What tests found",
+      "description": "In December 2026, testers tried 20 camera detector apps and couldn't recommend one. What apps can really spot, what they miss, and what works better.",
       "kicker": "Surveillance",
-      "h1": "Do bug detector apps work? What your phone can and can't find",
-      "intro": "Search the app stores for \"bug detector\" and you'll find hundreds of apps promising to find every hidden camera and microphone. Some do useful things. Many just show a needle moving. Here's the honest picture of what a phone's sensors can detect, written from a counter-surveillance point of view.",
+      "h1": "Do hidden camera and bug detector apps work?",
+      "intro": "Only partly, and none finds everything. When the Electronic Frontier Foundation tested 20 camera detector apps in December 2026, it couldn't recommend any of them. An app can help by listing Wi-Fi and Bluetooth devices near you, and apps are better at finding Bluetooth trackers than cameras. Looking by hand still matters most. We make one of these apps, so we've stuck to what the tests say.",
       "paragraphs": [
-        "A phone has three useful sensors for this job: its Wi-Fi radio, its Bluetooth radio and its magnetometer (the compass). It does not have a radio-frequency bug detector inside it. Any app that claims to pick up all hidden transmitters with a phone alone is overselling.",
-        "Wi-Fi is the most useful for cameras. Most cheap hidden cameras stream over Wi-Fi, so an app that lists the devices on the network you're connected to, and the hotspots nearby, can spot many of them. On Android this works well. On iPhone, Apple doesn't let apps scan the Wi-Fi network for other devices, so this part is Android only, whatever an app's listing says.",
-        "Bluetooth is the most useful for trackers. AirTags, SmartTags and Tiles all broadcast over Bluetooth, so a scan can show them, and repeated scans over time can show one that keeps following you. Android and iPhone both also have built-in unknown tracker alerts now.",
-        "The magnetometer can help you find magnets and metal, such as a magnetic GPS box stuck under a car or electronics inside an object. But ordinary metal and electronics cause readings too, so it tells you where to look, not what you've found. An app that turns a magnetometer reading into \"bug found\" is misleading you.",
-        "What no phone can find: cameras that only record to a memory card, wired devices that don't transmit, GPS trackers that only use mobile data, and anything switched off. NPR's travel writer found that reflection-based camera finders flag every bit of glass, so a careful look with a torch is still part of any good check.",
-        "ValeScan was built around those limits by a UK TSCM specialist. It uses Wi-Fi (Android), Bluetooth and the magnetometer as clues, explains each reading in plain English, and walks you through guided room and vehicle checks so the physical search gets done properly. It never tells you a room is \"safe\" or \"clear\", because no phone can honestly say that. If the clues keep pointing somewhere, the right next step is a professional sweep."
+        "## What the test of 20 apps found",
+        "The EFF, a digital rights group, tried 10 Android and 10 iPhone apps against two real cameras, one hidden in a power strip and one in an alarm clock. Only one app was credited with detecting both, and it showed the second as a white dot when its instructions said to expect red or green. An iPhone app found both at least once, but not every time. Another said there were no cameras while both were running. ValeScan wasn't mentioned in the report, so it doesn't tell you how we'd have done.",
+        "## Why so many apps fall short",
+        "Three reasons came up. Many apps list every device on the Wi-Fi and call most of them \"unknown\" or \"suspicious\", which doesn't tell you which one is a camera. The magnetic sensor didn't work as a camera detector in any app tested, because cameras gave much the same readings as other electronics. And looking for a lens through the phone's screen was hit and miss. The worry is a false sense of security: an app finds nothing, so you stop looking.",
+        "## Do paid gadgets do any better?",
+        "Not by much, on average. In a 2026 University College London study, 34 people searched mock living rooms for hidden devices. With a shop-bought detector they missed 58.8% of them. With no detector they missed 66.7%. Bluetooth tracker apps did best: they missed 27.6% and gave no false alarms, and the researchers put that down to showing clearly what had been found.",
+        "## What a phone can really pick up",
+        "Wi-Fi: an app can list devices on the network you've joined, on Android and on iPhone if you allow Local Network access. Only Android apps can also list the other Wi-Fi networks nearby. Bluetooth: a scan can show AirTags, SmartTags, Tiles and some other gadgets. Magnetic sensor: good for a magnet, such as one holding a tracker under a car, but it can't tell a camera from a lamp. A phone has no general radio receiver, so be wary of any app that says it picks up every hidden transmitter.",
+        "## What no app can find",
+        "A camera or recorder that only saves to a memory card, a wired device, or anything switched off won't show up on a phone scan. Nor will a tracker's mobile signal, though the magnetic check can sometimes help if it's held on by a magnet. For those you need to look by hand.",
+        "## What works better for cameras",
+        "Look closely at anything that faces the bed, shower or toilet, then darken the room and sweep a torch across it for the glint of a lens. If you really think there's a camera, a lens finder and a small thermal camera are worth having. The first makes a lens glint back at you. The second shows heat, and a running camera gets warm even with no Wi-Fi. In a University of Tennessee study, a thermal camera with detection software found cameras with and without Wi-Fi. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links. The steps are in our guides for [iPhone](/news/how-to-check-for-hidden-cameras-with-iphone/) and [Android](/news/how-to-find-hidden-cameras-with-android-phone/).",
+        "## Where ValeScan fits",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It treats Wi-Fi, Bluetooth and magnetic readings as clues, explains each one in plain English, and guides you through checking a room or car by hand. It won't tell you a room is clear, because no phone can know that. Don't take our word for it: here's [how to test any detector app](/news/how-to-test-a-tracker-or-hidden-camera-detector-app-before-you-pay/) with something you own before you pay. If the stakes are high, or you keep finding things you can't explain, get a professional sweep.",
+        "## If you find something",
+        "Photograph it where it is and don't remove it. Get somewhere safe, then call the police on 101, or 999 if you're in danger. If you think someone you know is watching or following you, the National Stalking Helpline is on 0808 802 0300."
       ],
       "takeaways": [
-        "A good bug detector app uses real signals: Wi-Fi devices (Android only), Bluetooth devices and magnetic readings, and explains what each one means.",
-        "Be wary of apps that promise to find every bug, show only a moving needle, or call a room \"safe\".",
-        "No phone finds memory-card cameras, wired devices, mobile-data-only GPS trackers or anything switched off. Always do a physical check too.",
-        "If you keep finding things you can't explain, or the stakes are high, get a professional TSCM sweep.",
+        "Treat any detector app as a helper. In the EFF's December 2026 test of 20, none was good enough to recommend.",
+        "Apps are better at finding Bluetooth trackers than hidden cameras.",
+        "Be wary of any app that promises to find everything, or says a room is clear.",
+        "For cameras, look by hand first, then use a torch, a lens finder and a thermal camera.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
+          "name": "Electronic Frontier Foundation: We tested 20 apps that claim to find hidden cameras",
+          "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable"
+        },
+        {
+          "name": "UCL News: Spy device detectors fail users most reliant on them (August 2026)",
+          "url": "https://www.ucl.ac.uk/news/2026/aug/spy-device-detectors-fail-users-most-reliant-them"
+        },
+        {
+          "name": "University of Tennessee: HeatDeCam, detecting hidden spy cameras with thermal imaging (PDF)",
+          "url": "https://mosis.eecs.utk.edu/publications/yu2022heatdecam.pdf"
+        },
+        {
+          "name": "Apple Support: If an app would like to connect to devices on your local network",
+          "url": "https://support.apple.com/en-ie/102229"
+        },
+        {
           "name": "NPR: How to detect hidden cameras in vacation rentals and hotel rooms",
           "url": "https://www.npr.org/2022/06/19/1106125421/how-to-detect-hidden-cameras-in-vacation-rentals-and-hotel-rooms"
-        },
-        {
-          "name": "Google Android Help: Find unknown trackers",
-          "url": "https://support.google.com/android/answer/13658562?hl=en"
-        },
-        {
-          "name": "Apple Newsroom: Apple and Google deliver support for unwanted tracking alerts in iOS and Android",
-          "url": "https://www.apple.com/uk/newsroom/2024/05/apple-and-google-deliver-support-for-unwanted-tracking-alerts-in-ios-and-android/"
-        },
-        {
-          "name": "Fing Help Center: Find hidden cameras",
-          "url": "https://help.fing.com/hc/en-us/articles/26196752284316"
         }
       ],
       "relatedGuides": [
-        "bug-sweep",
+        "bug-detector-app",
         "hidden-camera-detector",
-        "bug-detector-app"
+        "bug-sweep"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1552858725-2758b5fb1286",
@@ -6217,38 +6232,64 @@
     {
       "slug": "is-that-smoke-detector-a-camera-how-to-tell",
       "date": "2026-12-28",
-      "title": "Is that smoke detector a camera? How to tell in a rental",
-      "description": "Most smoke detectors are just smoke detectors, but cameras are sold inside fake ones. Six things to check from the floor, and what to do if you're sure.",
+      "updated": "2026-12-31",
+      "title": "How to tell if a smoke detector is a hidden camera",
+      "description": "Look for a glassy dot, an odd position and a model that's sold as a spy camera. What a normal blinking light means, how to check without touching it, and what to do next.",
       "kicker": "Hidden cameras",
-      "h1": "Is that smoke detector a camera? How to tell",
-      "intro": "Most smoke detectors in hotels and rentals are exactly what they look like. But cameras are sold inside fake ones, and guests have found them. You can learn a lot from the floor, without touching it.",
+      "h1": "How can you tell if a smoke detector is a hidden camera?",
+      "intro": "Look for a small glassy dot, a position that faces the bed or shower, and a model that doesn't match the others in the building. Then search the brand and model online, because fake ones are often sold openly as spy cameras. A small blinking light on its own is normal. Most smoke detectors are exactly what they look like, and you can check from the floor without touching one.",
       "paragraphs": [
-        "It has happened. An Arkansas family says they found one above the bed in a Scottsdale, Arizona, rental in 2024. The father felt uneasy about the smoke detector, searched online and found the same model sold with a hidden camera. Atlanta News First reported that police said the memory card held recordings of earlier guests, though not of his family. The family is suing Airbnb, which says it bans hidden cameras and suspended the host.",
-        "Six things to check from the floor. First, where it is: a real one is usually on the ceiling or high on a wall, so be wary of one angled at a bed or shower. Second, how many there are: two close together deserve a second look, although one may be a carbon monoxide or heat alarm. Third, a dark dot: a test light is normal, but a tiny glassy circle that reflects a flashlight may be a lens. Fourth, the match: does it look like the others in the building? Fifth, the brand: search the name and model, and if the results are for spy cameras, you have your answer. Sixth, the label: real alarms carry a model number and manufacture date, though Kidde puts its label on the back, so you may not be able to see it.",
-        "Don't take it apart. If it's real, you need it working. If it isn't, opening it could damage evidence. Take photos from several angles, then stay out of its view. Don't cover or unplug a detector that might be real: ask for another room instead. Call the front desk or the rental platform from somewhere else.",
-        "What your phone can and can't do. A phone can sometimes show a camera that's on the same Wi-Fi or giving off its own signal. It can't see one that only records to a memory card. ValeScan, the tracker and camera check built by a counter-surveillance professional, can list what's on the Wi-Fi you're connected to, flag what looks like a camera and spot Wi-Fi networks that cheap spy cameras use. Then use your flashlight: in a dark room, move the beam slowly across the device, because a lens tends to throw back a small bright point. Nothing showing up isn't an all-clear. The app is honest about its limits, with no ads, no account and no weekly subscription trap.",
-        "If you're sure it's a camera. Leave it in place, get out of its view and call the police. Ask for a report number. Then tell the rental platform, and keep copies of your photos and messages."
+        "## Six things to check from the floor",
+        "First, a dark dot: a tiny glassy circle that reflects a flashlight may be a lens. Second, where it is: a real one is usually on the ceiling or high on a wall, so be wary of one angled at a bed, a desk or a shower. Third, how many there are: two close together deserve a second look, although one may be a carbon monoxide or heat alarm. Fourth, the match: does it look like the others in the building? Fifth, the brand: search the name and model, and see if the results are for spy cameras. Sixth, wires: a cable running to a socket or a USB plug is odd for a smoke alarm. The date label won't always help, as Kidde puts its label on the back.",
+        "## Is a blinking light normal?",
+        "Usually, yes. Kidde, a big alarm maker, says its battery alarms give a quick flash about every 30 to 45 seconds, and that its hardwired alarms show a steady green light when they have power. Other makes use different patterns, and a different flash can mean a low battery or a fault. So a light doesn't tell you there's a camera, and no light doesn't tell you there isn't one. Look for a lens, not an LED.",
+        "## Check it in the dark",
+        "Turn off the lights and close the curtains. Hold your phone's flashlight at eye level and move the beam slowly across the detector, then do it again from another angle. A lens can throw back a small, sharp point of light. Next, turn the flashlight off and look at the detector through your phone's camera, trying the front camera as well as the back. A white or purple glow you can't see with your own eyes may be infrared, which some cameras use to see at night. Neither check finds every camera.",
+        "## Worth buying: a lens finder and a thermal camera",
+        "If you travel a lot, or you have a real reason to be suspicious, these two do a better job than a phone. A lens finder uses red lights to make a lens glint back at you. A thermal camera plugs into your phone and shows heat, and a running camera gets warm even if it only records to a memory card. Compare the detector with another one in the building: a warm spot on just one of them is worth a closer look. A real alarm has electronics too, so warmth isn't proof, and a camera that's switched off won't show. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links.",
+        "## What a phone scan can and can't do",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Its room check can list the devices on the Wi-Fi you're connected to, flag what looks like a camera, and remind you to check the smoke alarms by eye. On Android it can also look at Wi-Fi networks nearby, as some cameras make their own. It can't see a camera that only records to a memory card, one that's wired in, or one that's switched off, so nothing showing up isn't an all-clear.",
+        "## Don't take it down",
+        "If it's real, you need it working. If it isn't, opening it could damage evidence. Photograph it from several angles, then stay out of its view. Don't cover or unplug a detector that might be real: ask for another room instead. Call the front desk or the rental platform from somewhere else.",
+        "## Has this really happened?",
+        "Yes. An Arkansas family says they found one above the bed in an Airbnb in Scottsdale, Arizona, in 2024. The father felt uneasy about the smoke detector, searched online and found the same model sold with a hidden camera. Atlanta News First reported that its memory card held recordings of earlier guests, though police said his family wasn't on it. The family is suing Airbnb, which says it bans hidden cameras and suspended the host.",
+        "## If you're sure it's a camera",
+        "Leave it in place, get out of its view and call the police. If you're in danger, call 911 in the US or 999 in the UK. Ask for a report number, then tell the rental platform and keep copies of your photos and messages. Our guide covers [what to do if you find a camera in the UK](/news/found-a-hidden-camera-what-to-do-uk/)."
       ],
       "takeaways": [
-        "Look at the position, the number of detectors, any glassy dot and whether it matches the others.",
+        "Look for a glassy dot, a position that faces the bed or shower, and a detector that doesn't match the others.",
         "Search the brand and model online. A fake one is often sold openly as a spy camera.",
+        "A small blinking light is normal, so look for a lens instead.",
+        "For a more thorough check, use a lens finder and a thermal camera. A phone scan can miss a camera that only records to a memory card.",
         "Don't dismantle it or cover it. If you're not sure, ask for another room.",
-        "A phone scan can miss a camera that only records to a memory card, so use a flashlight as well.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, with a free Quick Sweep, and you'll see every price in your own currency before you pay."
       ],
       "sources": [
+        {
+          "name": "Kidde: How to tell your smoke alarm is working",
+          "url": "https://www.kidde.com/home-safety/en/us/support/help-center/browse-articles/articles/how_to_tell_your_smoke_alarm_is_working.html"
+        },
+        {
+          "name": "CNET, via AOL: What the different smoke alarm lights and sounds mean",
+          "url": "https://www.aol.com/articles/know-smoke-alarm-heres-different-110000197.html"
+        },
+        {
+          "name": "Kidde: Where to find the manufacture date",
+          "url": "https://www.kidde.com/support/smoke-alarms/manufacture-date-location"
+        },
         {
           "name": "Atlanta News First: Guest finds hidden camera inside smoke detector",
           "url": "https://www.atlantanewsfirst.com/2025/05/24/guest-finds-hidden-camera-inside-smoke-detector-airbnb/"
         },
         {
-          "name": "Kidde: Where to find the manufacture date",
-          "url": "https://www.kidde.com/support/smoke-alarms/manufacture-date-location"
+          "name": "University of Tennessee: HeatDeCam, detecting hidden spy cameras with thermal imaging (PDF)",
+          "url": "https://mosis.eecs.utk.edu/publications/yu2022heatdecam.pdf"
         }
       ],
       "relatedGuides": [
         "hidden-camera-detector",
-        "check-hotel-room-for-hidden-cameras"
+        "check-hotel-room-for-hidden-cameras",
+        "hidden-camera-disguises-smoke-alarm-clock-charger-air-freshener"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1665655034446-1536f6de3fe6",
