@@ -1388,42 +1388,60 @@
     {
       "slug": "hidden-camera-detector-app-airbnb-holiday-rental",
       "date": "2026-12-11",
-      "title": "Hidden camera detector apps for Airbnb: what works",
-      "description": "Airbnb banned indoor cameras in 2024, but cases keep coming. How a phone app can help you check a rental, what it can't find, and a 10-minute routine for check-in.",
+      "updated": "2026-12-31",
+      "title": "How to find hidden cameras in an Airbnb or holiday let",
+      "description": "Check the bedroom and bathroom first, then the Wi-Fi, then darken the room. A 15-minute arrival routine, what Airbnb and Vrbo allow, and how to report a camera.",
       "kicker": "Hidden cameras",
-      "h1": "Can a phone app find hidden cameras in an Airbnb?",
-      "intro": "Airbnb banned all indoor security cameras in its listings worldwide from 30 April 2024. Hosts who break the rule can lose their listing, but a ban doesn't stop someone determined, as recent UK cases have shown. Here's how a hidden camera detector app can help when you arrive, and where it can't.",
+      "h1": "How do you find hidden cameras in an Airbnb?",
+      "intro": "Start in the bedroom and bathroom and look at anything that faces the bed, shower or toilet. Then join the Wi-Fi and scan it for devices that look like cameras, and finish with the lights off and a torch. Airbnb and Vrbo both ban cameras inside a rental, so any camera you find indoors breaks the rules, even if the host told you about it.",
       "paragraphs": [
-        "Airbnb's rules now allow doorbell and outdoor cameras only if they are disclosed before you book, and they must not look into the home or anywhere you'd expect privacy, such as an outdoor shower. Noise monitors are allowed in common areas if disclosed, and they can only measure volume. A camera inside the rental is against the rules, full stop.",
-        "Most cheap hidden cameras sold online are Wi-Fi cameras. They need to connect to a network to stream, which is the main way an app can spot them. On Android, ValeScan lists the devices on the Wi-Fi network you're connected to and flags the ones that look like cameras, with a plain-English reason. It also checks nearby Wi-Fi hotspots, because some cameras broadcast their own network. Fing is another network scanner with a hidden camera tool. On iPhone, ValeScan can also check the devices on the Wi-Fi you've joined, if you allow Local Network access. Apple doesn't let iPhone apps list other Wi-Fi networks nearby, so the hotspot check is Android only.",
-        "Apps can also help in other ways. A Bluetooth scan picks up some devices that announce themselves nearby. A magnetometer check can draw your attention to electronics inside an object. And ValeScan's guided room check takes you through the places that matter one step at a time, finishing with a physical check, on both Android and iPhone.",
-        "What no app can do: find a camera that only records to a memory card and never connects to anything, or one that's switched off. NPR's travel writer found that reflection-spotting apps flag every bit of glass, so you end up checking by hand anyway. That's why the physical check matters.",
-        "The physical check is quick. Turn the lights off and sweep the bedroom and bathroom with a torch, looking for a tiny lens reflection. Look closely at anything that faces the bed or shower: smoke alarms, clocks, USB chargers, air fresheners, picture frames and plants. Be wary of a USB plug or charger you didn't bring and that doesn't seem to have a purpose."
+        "## Before you book",
+        "Read the listing for the words \"camera\", \"doorbell\" and \"noise monitor\". On Airbnb, outdoor cameras must be disclosed in the listing. Noise monitors must be too, and they can only measure volume, not record sound. If the listing mentions a camera indoors, report it or book somewhere else. Our guide to [Airbnb's camera rules](/news/airbnb-camera-rules-what-hosts-can-and-cant-do/) covers the detail.",
+        "## First five minutes: bedroom and bathroom",
+        "Don't unpack yet. Stand by the bed, then by the shower, and look back at the room, because a camera has to see you to be any use. Check smoke alarms, clocks, chargers, plug sockets, air fresheners and vents. In Glasgow, a guest noticed two air fresheners that seemed to point at the toilet and shower, and there were cameras inside both. Look for a tiny dark hole, two of something where you'd expect one, or a gadget plugged in for no clear reason. Don't open sockets or alarms.",
+        "## Next five: the Wi-Fi",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Join the rental's Wi-Fi, open Room & Premises and start the full check. It looks at the devices on the Wi-Fi you've joined and points out any that look like cameras. On iPhone you'll need to allow Local Network access. On Android it can also list other Wi-Fi networks nearby, as some cameras make their own. Expect to see the TV, speakers and thermostat too. If the host has a separate private network, a camera on that won't show up.",
+        "## Last five: lights off",
+        "Close the curtains and turn off the lights. Hold your phone's torch at eye level and sweep slowly across each object, twice, from different angles. A lens can throw back a small, sharp point of light. Then look through your phone's camera for a white or purple glow you can't see with your eyes, which may be night-vision light. The step-by-step versions are in our guides for [iPhone](/news/how-to-check-for-hidden-cameras-with-iphone/) and [Android](/news/how-to-find-hidden-cameras-with-android-phone/).",
+        "## What a phone will miss, and the kit that helps",
+        "No app can find a camera that isn't connected to anything, such as one that only records to a memory card, or one that's switched off. If you rent often, or something feels wrong, a lens finder and a small thermal camera are worth having. A lens finder makes a lens glint back at you, and a thermal camera can show a running camera as a small warm spot. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links.",
+        "## If you find a camera",
+        "Don't touch it. Photograph it where it is, with the room in shot, and get out of its view. In the UK call 101, or 999 if you're in danger; anywhere else, call the local police. Then tell the booking site. Airbnb has a 24-hour safety line in the app, and gives you 72 hours from when you find a problem to report it if you want help with a new place or a refund. Vrbo asks you to contact it straight away. Don't confront the host. Here's [what to do next in the UK](/news/found-a-hidden-camera-what-to-do-uk/)."
       ],
       "takeaways": [
-        "Indoor cameras are banned on Airbnb. Outdoor and doorbell cameras must be disclosed before you book and must not look inside.",
-        "On Android, a Wi-Fi scan is the quickest way to spot connected cameras. On iPhone, allow Local Network access so an app can check the Wi-Fi you've joined, then do the guided room check, Bluetooth and the physical check.",
-        "Torch sweep with the lights off, then look closely at anything pointing at the bed or shower: smoke alarms, clocks, chargers, air fresheners.",
-        "If you find a camera, photograph it, don't touch it, leave if you feel unsafe, and report it to Airbnb and the police.",
+        "Check the bedroom and bathroom before you unpack, starting with anything that faces the bed, shower or toilet.",
+        "Join the Wi-Fi and scan it, then match each device to something you can see.",
+        "Lights off, torch on: sweep slowly from two angles and look closer at any sharp glint.",
+        "A camera indoors breaks Airbnb's and Vrbo's rules, even if it's disclosed or switched off.",
+        "Found one? Photograph it, leave it in place, call the police, then report it to the booking site within 72 hours.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "Airbnb Newsroom: An update on our policy on security cameras",
-          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
+          "name": "Airbnb Help Centre: Use of cameras and recording devices",
+          "url": "https://www.airbnb.com/help/article/3061"
         },
         {
-          "name": "NPR: How to detect hidden cameras in vacation rentals and hotel rooms",
-          "url": "https://www.npr.org/2022/06/19/1106125421/how-to-detect-hidden-cameras-in-vacation-rentals-and-hotel-rooms"
+          "name": "Airbnb Help Centre: Get a refund or rebook if something is wrong",
+          "url": "https://www.airbnb.com/help/article/248"
         },
         {
-          "name": "Fing Help Center: Find hidden cameras",
-          "url": "https://help.fing.com/hc/en-us/articles/26196752284316"
+          "name": "Airbnb Help Centre: Promoting the safety of our community",
+          "url": "https://www.airbnb.com/help/article/3063"
+        },
+        {
+          "name": "Vrbo (Expedia Group): Surveillance devices policy",
+          "url": "https://expediagroup.com/en-us/marketplace-policies/use-of-surveillance-policy"
+        },
+        {
+          "name": "STV News: Doctor spied on people with secret cameras hidden in Airbnb",
+          "url": "https://news.stv.tv/west-central/doctor-spied-on-people-with-secret-cameras-hidden-in-airbnb"
         }
       ],
       "relatedGuides": [
-        "hidden-camera-detector",
-        "check-hotel-room-for-hidden-cameras"
+        "check-hotel-room-for-hidden-cameras",
+        "airbnb-camera-rules-what-hosts-can-and-cant-do",
+        "found-a-hidden-camera-what-to-do-uk"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1779216032276-250b67929698",
@@ -1604,42 +1622,60 @@
     {
       "slug": "check-hotel-room-for-hidden-cameras-with-your-phone-10-minutes",
       "date": "2026-12-11",
-      "title": "How to check a hotel room for hidden cameras with your phone in 10 minutes",
-      "description": "A quick routine for check-in: where cameras get hidden, the torch trick, what your phone's Wi-Fi and Bluetooth can show, and what to do if something looks wrong.",
+      "updated": "2026-12-31",
+      "title": "How to check a hotel room for hidden cameras in 10 minutes",
+      "description": "Look, darken the room, then use your phone. A timed check-in routine, why hotel Wi-Fi hides cameras from a scan, and what to say to reception if you find something.",
       "kicker": "Hidden cameras",
-      "h1": "A 10-minute hidden camera check for your hotel room",
-      "intro": "Most hotel rooms are exactly what they look like, and a quick check means you can relax. Hotels may have cameras in lobbies, corridors and restaurants, but not in your room. Here's a ten-minute routine you can run with your phone when you check in.",
+      "h1": "How do you check a hotel room for hidden cameras?",
+      "intro": "Spend five minutes looking closely at anything that faces the bed, shower or toilet, three minutes with the lights off and a torch, and two with your phone. In a hotel, looking by hand matters more than any app, because hotel Wi-Fi often stops one guest's phone from seeing other devices. Cameras in lobbies and corridors are normal. A camera in your room or bathroom isn't.",
       "paragraphs": [
-        "Minute one to three: look. Stand in the doorway and notice what faces the bed, the shower and the toilet. Hidden cameras are usually built into ordinary things that have a reason to be there and a clear view: smoke alarms, alarm clocks, USB chargers and plug adaptors, air fresheners, picture frames, TV boxes and plants. Anything that seems oddly placed or doesn't have an obvious purpose is worth a closer look.",
-        "Minute three to five: the torch sweep. Turn the lights off, close the curtains and slowly sweep the room with a torch, including your phone's. A camera lens often shows as a small, sharp reflection. NPR's travel writer also suggests looking for a faint red glow in the dark, which can come from infrared night-vision LEDs.",
-        "Minute five to eight: let your phone help. On Android, an app such as ValeScan can list the devices on the hotel Wi-Fi you're connected to and the hotspots nearby, and flag ones that look like cameras with a plain-English reason. On a busy hotel network you'll see lots of devices, so focus on anything flagged as a camera. On iPhone, an app can check the Wi-Fi you've joined if you allow Local Network access, but Apple doesn't let it list other networks nearby. A Bluetooth scan and a magnetometer check of a suspect object work on both.",
-        "Minute eight to ten: close up. Pick up anything that caught your eye and look for a pinhole, a lens behind dark plastic, or a cable that doesn't go where it should. ValeScan's guided room check runs these steps in order, from the visual check through Wi-Fi, Bluetooth, magnetic and optical checks to a final physical check, and saves your notes and photos.",
-        "Be clear about the limits. No phone can find a camera that only records to a memory card, or one that's switched off, so the look-and-torch part is the one never to skip. If something looks wrong, don't touch it. Photograph it, ask to move rooms, and report it to the hotel and the police."
+        "## Minutes 1 to 5: look from where you'll be",
+        "Leave your bags by the door. Lie on the bed, then stand in the shower, and notice what has a view of you. Check the smoke alarm, clock, TV box, bedside sockets, chargers, air vents and picture frames. In the bathroom, check the vent, the hair dryer holder, hooks and anything on a shelf. In one big case in South Korea, police said cameras with 1mm lenses had been hidden in TV boxes, sockets and hair dryer holders in 30 hotels. You're looking for a tiny round hole, a screw that doesn't match, or something fixed where it makes no sense.",
+        "## Minutes 5 to 8: lights off",
+        "Shut the curtains and turn everything off. Sweep the torch slowly at eye level across each object, then again from the other side of the room. A lens can throw back a small, sharp point of light. Screws and glass will too, so go and look. Then turn the torch off and scan the room through your phone's camera for a white or purple glow, which may be a camera's night-vision light. Little red or green standby lights are normal on TVs and smoke alarms.",
+        "## Minutes 8 to 10: use your phone",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Join the hotel Wi-Fi, open Room & Premises and start the full check. It looks for devices that look like cameras on the Wi-Fi you've joined, listens for Bluetooth devices nearby, then leads you round the places to check by hand. On Android it also lists other Wi-Fi networks nearby. You can flag anything odd and come back to it at the end. The full check takes about 8 to 15 minutes, so do it instead of the steps above if you'd rather be guided.",
+        "## Why a hotel Wi-Fi scan often finds nothing",
+        "Many hotels use something called client isolation, which stops devices on the Wi-Fi from seeing each other. It's there to protect guests, but it also means a scan may show only your own phone. So an empty list in a hotel tells you very little. A long list on a busy network can also be other guests' gadgets. Treat a scan as a bonus here, and trust the search by hand.",
+        "## Worth packing if you travel a lot",
+        "A lens finder fits in a pocket and is much better than a phone torch at making a lens glint. A small thermal camera plugs into your phone and shows heat, so a running camera can stand out as a warm spot, even one that only records to a memory card. A phone can't find that kind of camera. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links.",
+        "## If something looks wrong",
+        "Don't unplug it, open it or cover a smoke alarm. Photograph it, take your things and go down to reception. Ask for the duty manager, ask for a different room on another floor, and ask them to leave the first room untouched. Then call the police yourself: 101 in the UK, or 999 if you're in danger. Don't rely on the hotel to do it. If you're overseas, see our guide to [hidden cameras in hotels abroad](/news/hidden-cameras-hotels-abroad-travel-check/)."
       ],
       "takeaways": [
-        "Check what faces the bed and bathroom: smoke alarms, clocks, chargers, air fresheners, frames, TV boxes.",
-        "Lights off, torch on: look for a tiny lens reflection or a faint red glow.",
-        "A Wi-Fi scan can flag cameras on the network you've joined. On any phone, Bluetooth and magnetic checks help with a suspect object.",
-        "Found something? Photograph it, don't touch it, ask to move rooms and report it to the hotel and the police.",
+        "Look from the bed and the shower: smoke alarm, clock, TV box, sockets, vents, hooks and hair dryer holder.",
+        "Lights off, then sweep a torch slowly from two sides of the room.",
+        "Run a phone check too, but don't read much into an empty Wi-Fi list, as hotel Wi-Fi often hides other devices.",
+        "A lens finder and a thermal camera are worth packing if you travel often.",
+        "Found something? Photograph it, leave it alone, ask for another room and call the police yourself.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
+        {
+          "name": "Fing: How to find hidden cameras in an Airbnb or hotel",
+          "url": "https://www.fing.com/news/how-to-find-hidden-cameras-in-your-airbnb/"
+        },
+        {
+          "name": "CBS News: Hundreds of hotel guests were secretly filmed and livestreamed, South Korea police say",
+          "url": "https://www.cbsnews.com/news/south-korea-spycam-hotel-video-four-arrested-for-secret-livestream-in-hotel-rooms/"
+        },
         {
           "name": "NPR: How to detect hidden cameras in vacation rentals and hotel rooms",
           "url": "https://www.npr.org/2022/06/19/1106125421/how-to-detect-hidden-cameras-in-vacation-rentals-and-hotel-rooms"
         },
         {
-          "name": "Airbnb Newsroom: An update on our policy on security cameras",
-          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
+          "name": "Norton: How to find hidden cameras",
+          "url": "https://ie.norton.com/blog/how-to/how-to-find-hidden-cameras"
         },
         {
-          "name": "Fing Help Center: Find hidden cameras",
-          "url": "https://help.fing.com/hc/en-us/articles/26196752284316"
+          "name": "University of Tennessee: HeatDeCam, detecting hidden spy cameras with thermal imaging (PDF)",
+          "url": "https://mosis.eecs.utk.edu/publications/yu2022heatdecam.pdf"
         }
       ],
       "relatedGuides": [
         "check-hotel-room-for-hidden-cameras",
-        "hidden-camera-detector"
+        "hidden-cameras-hotels-abroad-travel-check",
+        "is-that-smoke-detector-a-camera-how-to-tell"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39",
@@ -2685,23 +2721,34 @@
     {
       "slug": "hidden-camera-disguises-smoke-alarm-clock-charger-air-freshener",
       "date": "2026-12-11",
-      "title": "Hidden camera disguises: clocks, chargers, smoke alarms",
-      "description": "Alarm clocks in Whitby and Peterborough. Air fresheners in Glasgow. A phone behind the toiletries in Norfolk. The objects UK voyeurs actually used, and how to spot one.",
+      "updated": "2026-12-31",
+      "title": "What do hidden cameras look like? Common disguises",
+      "description": "Clocks, chargers, smoke alarms, air fresheners, hooks and sockets. What gives each one away, how to tell a normal hole from a lens, and what to do if you're not sure.",
       "kicker": "Hidden cameras",
-      "h1": "The everyday objects that hide cameras, and how to spot a fake",
-      "intro": "Spy cameras are sold already built into everyday objects, so the device in a voyeurism case is usually something you'd never look at twice. Real UK cases show the same handful of disguises again and again. Here they are, with the tell-tale signs.",
+      "h1": "What do hidden cameras look like?",
+      "intro": "Most look like an ordinary object with one small thing wrong: a dark dot or pinhole about the size of a pen tip, a position that faces the bed or shower, or a cable it doesn't need. They're sold ready-made inside clocks, USB chargers, smoke alarms and air fresheners, so the shell can look perfectly normal. Look for the lens and the angle, not for something that looks like a camera.",
       "paragraphs": [
-        "Alarm clocks. A holiday cottage owner in Whitby hid a motion-triggered camera in an alarm clock beside the main bed; a guest found the memory card. A landlord in Peterborough hid a camera in a clock in a 17-year-old lodger's bedroom. Tell-tale signs: a clock facing the bed rather than the pillow, a tiny dark dot in the face, a cable to a USB charger when it doesn't need one.",
-        "Air fresheners. A doctor in Glasgow was jailed in 2025 after a guest noticed two air fresheners in his Airbnb bathroom pointing at the toilet and shower. Tell-tale signs: two in a small room, aimed at the toilet, shower or bed, and a model that's never been refilled.",
-        "Phones and toiletries. In Drayton, Norfolk, a man hid a phone camera behind toiletries on a bathroom shelf; one of the girls he filmed found it. Look behind bottles, in shelving and inside cupboards that face the shower.",
-        "USB chargers and plug adapters. Hidden camera chargers have a pinhole lens in the face. Be wary of a charger or adapter you didn't bring, with nothing plugged into it, pointing at the bed. Smoke alarms are another common shell: look for one on a wall rather than a ceiling, two in one room, or a dark dot that isn't a test light.",
-        "Your phone helps you decide which objects to examine. On Android, ValeScan's Wi-Fi check flags camera-like devices on the network and nearby camera hotspots. On Android and iPhone, the magnetic search helps you tell an empty plastic shell from one packed with electronics. Then use a torch in the dark to look for a lens reflection."
+        "## Clocks",
+        "One of the most common, because a clock belongs beside a bed. The lens usually sits behind the dark face, where you can't see it with the display lit. Tell-tale signs: it's turned to the middle of the bed or the room instead of the pillow, or it has a slot for a memory card. In Whitby, a holiday cottage guest found a memory card in the clock beside the bed.",
+        "## USB chargers, plug adaptors and sockets",
+        "A charger camera has a pinhole in the flat face, where a normal charger has nothing. Be suspicious of one that was already plugged in when you arrived, with no phone lead, pointing across the room. In Wisconsin in 2025, police said two cameras were glued behind socket plates in an Airbnb and looked out through pinholes. Use your own charger and unplug spare ones.",
+        "## Smoke and carbon monoxide alarms",
+        "They sit high up with a view of the whole room. Signs of a fake: it's angled at the bed, there are two close together, or it has a glassy dot as well as the usual small light. A blinking light on its own is normal. Our guide shows [how to tell if a smoke detector is a camera](/news/is-that-smoke-detector-a-camera-how-to-tell/).",
+        "## Air fresheners, hooks, vents and bathroom items",
+        "In a Glasgow Airbnb, two air fresheners seemed to face the toilet and shower, and both held cameras. Coat hooks with a hole above the peg and a deodorant stick left on a shelf have both been used or sold for this. In Alabama in January 2026, a hotel guest thought she'd seen a screw that didn't belong in the bathroom vent. It was a camera.",
+        "## Is it a lens or just a hole?",
+        "Shine a torch at it in the dark. A plain screw hole or microphone hole stays dull. A lens gives a small, sharp glint that often has a hint of blue or purple, and it stays in the same place as you move. Glossy plastic and glass can shine too, so look from two angles. If you want to be surer, a lens finder makes a lens stand out, and a thermal camera can show if an object that should be cold is warm. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links.",
+        "## Search the object online",
+        "This works better than people expect. Take a photo of it, or type what's printed on it, and search. If the same model turns up for sale as a \"spy camera\", you have your answer. That's how one family checked the smoke detector above their bed in Arizona.",
+        "## Let your phone narrow it down",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Its room check goes through these objects in order so you don't miss one, and looks at the Wi-Fi you've joined for devices that look like cameras. It can't find a camera that isn't connected to anything, so the look with a torch still matters most. If you do find one, leave it alone, photograph it and follow [these steps](/news/found-a-hidden-camera-what-to-do-uk/)."
       ],
       "takeaways": [
-        "Most common disguises: alarm clocks, air fresheners, USB chargers, plug adapters and smoke alarms.",
-        "Warning signs: aimed at the bed, shower or toilet; duplicates; cables or chargers that don't need to be there; a tiny dark dot.",
-        "Use ValeScan's Wi-Fi check on Android and the magnetic search to narrow it down, then a torch sweep.",
-        "Found one? Photograph it, don't touch it, leave if you feel unsafe and report it to the police.",
+        "Look for a pinhole or glassy dot, an odd angle, or a cable that isn't needed.",
+        "Check clocks, chargers, sockets, smoke alarms, air fresheners, hooks and vents first.",
+        "Shine a torch in the dark: a hole stays dull, a lens gives a small sharp glint.",
+        "Search for the object online. Many fakes are sold openly as spy cameras.",
+        "If you find one, photograph it, don't touch it and call the police.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
@@ -2714,17 +2761,22 @@
           "url": "https://news.stv.tv/west-central/doctor-spied-on-people-with-secret-cameras-hidden-in-airbnb"
         },
         {
-          "name": "ITV News Anglia: Norfolk man jailed for using hidden cameras to film young girls in bathroom",
-          "url": "https://www.itv.com/news/anglia/2026-10-30/man-jailed-for-using-hidden-cameras-to-film-young-girls-in-bathroom"
+          "name": "WCSC Live 5: Guest finds hidden cameras inside bathroom outlets of Airbnb, police say",
+          "url": "https://www.live5news.com/2025/08/04/guest-allegedly-finds-hidden-cameras-inside-bathroom-outlets-airbnb-police-say/?outputType=amp"
         },
         {
-          "name": "Landlord Today: Voyeur landlord put on sex offenders register for 10 years",
-          "url": "https://landlordtoday.co.uk/breaking-news/2021/2/voyeur-landlord-put-on-sex-offenders-register-for-10-years"
+          "name": "WFSB: Hidden camera found in a hotel bathroom vent",
+          "url": "https://www.wfsb.com/2026/01/20/very-very-scary-mother-daughter-say-they-found-camera-hidden-their-hotel-bathroom/?outputType=amp"
+        },
+        {
+          "name": "Norton: How to find hidden cameras",
+          "url": "https://ie.norton.com/blog/how-to/how-to-find-hidden-cameras"
         }
       ],
       "relatedGuides": [
         "hidden-camera-detector",
-        "check-hotel-room-for-hidden-cameras"
+        "is-that-smoke-detector-a-camera-how-to-tell",
+        "can-you-detect-hidden-camera-without-wifi-memory-card"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1415604934674-561df9abf539",
@@ -2870,41 +2922,52 @@
     {
       "slug": "found-a-hidden-camera-what-to-do-uk",
       "date": "2026-12-11",
-      "title": "Found a hidden camera in a rental, hotel or changing room? What to do next",
-      "description": "Photograph it, don't wipe it, report it. How to preserve evidence, who to tell, and how to check the rest of the room for a second camera.",
+      "updated": "2026-12-31",
+      "title": "Found a hidden camera? What to do next in the UK",
+      "description": "Get out of view, photograph it in place, leave it alone and call the police. Who else to tell, what the law says, and who can help if you've been filmed.",
       "kicker": "Hidden cameras",
-      "h1": "I think I've found a hidden camera. What should I do?",
-      "intro": "In most UK voyeurism cases, the person who finds the camera is the one who gets it to court. A woman photographed a phone behind a gym ceiling tile. A guest in Whitby found a memory card in a clock. A Glasgow Airbnb guest noticed air fresheners aimed at the shower. Here's what to do if it's you.",
+      "h1": "What should I do if I find a hidden camera?",
+      "intro": "Get out of its view, photograph it where it is, and don't unplug it, open it or take out the memory card. Go somewhere you feel comfortable and call the police on 101, or 999 if you're in danger. Then tell the hotel, booking site, gym or employer. Filming someone in private without their consent for sexual gratification is a crime in the UK, even if the footage was never shared.",
       "paragraphs": [
-        "Get safe first. If you're in a rental or someone's home and you feel unsafe, leave. Cover yourself or leave the room before you investigate.",
-        "Record it. Photograph the device where it is, from a few angles, with the room visible. Note the date, time and address. Avoid wiping, unplugging or opening it if you can, because the police may want fingerprints and the memory card or cloud account is the evidence. If it's somewhere public and it might be removed, tell staff and ask them to secure it until police arrive.",
-        "Report it. Call the police on 101, or 999 if the person is there or you're in danger. Voyeurism is a criminal offence. Then tell the platform or venue: Airbnb has banned indoor cameras in all listings since April 2024, and hotels, gyms and employers will want to know. Ask for the reference numbers.",
-        "Check for others. People who hide one camera often hide several; police in a Teesside case seized up to 35 devices. On Android, ValeScan's Wi-Fi check lists devices on the network and flags camera-like ones, and checks nearby hotspots. On both phones, the magnetic search and guided room check help you go over the rest of the room methodically.",
-        "Look after yourself. Finding out you may have been filmed is distressing. Victim Support (08 08 16 89 111) offers free help whether or not you report it."
+        "## In the first few minutes",
+        "Cover up and step out of view, or leave the room. Take photos from a few angles, with one that shows the whole room so it's clear what the camera was pointing at. Note the time, the address and the room number. If you can, have someone stay nearby so nobody removes it. Don't confront the owner or host: it could put you at risk, and it gives them time to delete things.",
+        "## Leave it alone",
+        "It's tempting to pull it down or look at the memory card. Try not to. The device, the card and any fingerprints are evidence, and what's on it may show other people who were filmed. If you've already moved it or unplugged it, don't panic. Put it in a clean bag, stop there and tell the police what you did.",
+        "## Reporting it to the police",
+        "Say you want to report voyeurism. Give them your photos and notes, and ask for a crime reference number. In England and Wales it's an offence under section 67 of the Sexual Offences Act 2003, with up to two years in prison. Scotland and Northern Ireland have their own laws, and the police there will use those. People who report voyeurism have a right to stay anonymous in the media.",
+        "## Tell the place, and the booking site",
+        "At a hotel, ask for the duty manager and a different room, and ask them to lock the first one until the police have seen it. On Airbnb, use the 24-hour safety line in the app; you have 72 hours from finding a problem to report it if you want a refund or somewhere else to stay. Vrbo says to contact it straight away. At work or in a gym, tell a manager who isn't involved, in writing.",
+        "## Check for a second one",
+        "Where there's one, there may be more. In Glasgow a guest found cameras in two air fresheners, then a third in a smoke alarm. The police may do this for you, so only look if you feel able to, and don't touch anything. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Its room check takes you round the usual places and looks for devices that look like cameras on the Wi-Fi you've joined. It can't find a camera that isn't connected to anything.",
+        "## If you think someone you know put it there",
+        "If it's a partner, an ex or someone you live with, taking the camera down can tip them off and make things worse. If you can, get advice first, from a phone and a place they can't see. The National Stalking Helpline is on 0808 802 0300. If you're in danger, call 999.",
+        "## Worried about the footage?",
+        "The Revenge Porn Helpline supports adults in the UK who've been filmed or had images shared without consent. Call 0345 6000 459, Monday to Friday, 10am to 4pm. Victim Support (08 08 16 89 111) gives free help whether or not you go to the police. It's normal to feel shaken, and none of this is your fault."
       ],
       "takeaways": [
-        "Leave if you feel unsafe. Then photograph the camera in place and note the time and address.",
-        "Don't wipe, open or unplug it if you can avoid it. Ask staff to secure it.",
-        "Report it to police (101, or 999 in an emergency) and to the platform or venue.",
-        "Check for a second camera with ValeScan's Wi-Fi check on Android, the magnetic search and the guided room check.",
+        "Get out of view, then photograph the camera in place with the whole room in shot.",
+        "Don't unplug it, open it or take out the memory card.",
+        "Call 101, or 999 if you're in danger, and ask for a crime reference number.",
+        "Tell the hotel or booking site. On Airbnb, report it within 72 hours of finding it.",
+        "Help if you've been filmed: Revenge Porn Helpline 0345 6000 459. National Stalking Helpline: 0808 802 0300.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "Airbnb Newsroom: An update on our policy on security cameras",
-          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
+          "name": "Revenge Porn Helpline: Voyeurism and upskirting",
+          "url": "https://revengepornhelpline.org.uk/information-and-advice/need-help-and-advice/voyeurism-and-upskirting/"
         },
         {
-          "name": "Hits Radio Kent: Tonbridge gym cleaner hid phone to spy on women's showers",
-          "url": "https://www.hellorayo.co.uk/hits-radio/kent/news/tonbridge-gym-cleaner-hid-phone-to-spy-on-women-showers"
+          "name": "Revenge Porn Helpline: How to get in touch",
+          "url": "https://revengepornhelpline.org.uk/how-can-we-help/how-to-get-in-touch/"
         },
         {
-          "name": "Cleveland Police: Jail for man who secretly filmed members of the public at venue",
-          "url": "https://www.cleveland.police.uk/news/cleveland/news/2025/december/jail-for-man-who-secretly-filmed-members-of-the-public-at-venue/"
+          "name": "Airbnb Help Centre: Get a refund or rebook if something is wrong",
+          "url": "https://www.airbnb.com/help/article/248"
         },
         {
-          "name": "Yorkshire Post: Landlord of Whitby holiday cottage used spy camera to watch couples",
-          "url": "https://www.yorkshirepost.co.uk/news/pervert-landlord-whitby-holiday-cottage-used-spy-camera-watch-couples-bed-1899320"
+          "name": "Vrbo (Expedia Group): Surveillance devices policy",
+          "url": "https://expediagroup.com/en-us/marketplace-policies/use-of-surveillance-policy"
         },
         {
           "name": "STV News: Doctor spied on people with secret cameras hidden in Airbnb",
@@ -2913,7 +2976,8 @@
       ],
       "relatedGuides": [
         "hidden-camera-detector",
-        "check-hotel-room-for-hidden-cameras"
+        "hidden-camera-disguises-smoke-alarm-clock-charger-air-freshener",
+        "can-my-landlord-put-cameras-in-my-home-uk"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1723729544758-dd3142bc7df5",
@@ -2968,39 +3032,62 @@
     {
       "slug": "how-to-spot-a-hidden-camera-on-wifi-network",
       "date": "2026-12-11",
+      "updated": "2026-12-31",
       "title": "How to find hidden cameras on a Wi-Fi network",
-      "description": "Most cheap spy cameras stream over Wi-Fi. What a camera looks like in a network scan, which clues matter, and why a plain-English check beats a list of MAC addresses.",
+      "description": "Join the Wi-Fi, scan it and match every device to something you can see. The names, makers and ports that suggest a camera, and why a scan can miss one.",
       "kicker": "Hidden cameras",
-      "h1": "Finding hidden cameras on Wi-Fi: reading the device list",
-      "intro": "If a hidden camera is going to give itself away electronically, it will usually be on Wi-Fi. The owner wants to watch live or get alerts, so the camera has to connect to something. That's your best chance of finding it with a phone. Here's what a camera looks like on a network and how to read the clues.",
+      "h1": "How do you find hidden cameras on a Wi-Fi network?",
+      "intro": "Connect to the Wi-Fi, run a network scan and match every device on the list to something you can see. Look closely at anything with a camera maker's name, \"cam\" or \"IPC\" in its name, or a video port such as 554 open. A scan only shows devices on the network you've joined, so a camera on another network, or one that isn't on Wi-Fi at all, won't be there.",
       "paragraphs": [
-        "Join the network first. A camera on the property's main Wi-Fi can only be seen by a phone on the same network. If the host gives you a separate guest network, devices on the main one may be hidden from you, which is worth bearing in mind.",
-        "Clues that a device is a camera: the maker part of its network address belongs to a company that mainly makes cameras or camera modules; its name includes words like 'cam', 'IPC' or a model number; it answers on network ports that video streams and camera control use, such as RTSP or ONVIF; or it advertises itself as a camera through network discovery protocols such as UPnP. One clue on its own isn't proof, but several together are a strong signal.",
-        "Count the devices. A small flat with a router, a smart TV and a speaker shouldn't have fifteen things on its network. An unknown device that you can't match to anything you can see in the room deserves a closer look.",
-        "Don't forget hotspots. Some cheap cameras never join the host's Wi-Fi. They create their own small network so the owner can connect from outside the door or next door. Look at the list of nearby networks for odd names, long strings of letters and numbers, or names that match camera brands.",
-        "Doing this by hand is slow and technical. On Android, ValeScan's Wi-Fi check does it for you: it lists the devices on the network, flags the ones that look like cameras with a plain-English reason, and checks nearby hotspots. On iPhone, ValeScan can check the Wi-Fi you've joined if you allow Local Network access, but Apple doesn't let apps list other networks nearby. Add the Bluetooth scan and the guided room check, and finish with a torch sweep."
+        "## Step 1: get on the right network",
+        "A phone can only see devices on the Wi-Fi it has joined. If there's a guest network and a main one, ask for both. Turn off any VPN before you scan. On an iPhone, the app also needs Local Network access: Settings, then Privacy & Security, then Local Network. Only scan a network you own or are allowed to use.",
+        "## Step 2: scan and count",
+        "Run the scan and write down what you'd expect to see: router, TV, speaker, thermostat, printer, your own phones. Tick them off. What's left is what matters. If you're at home, switch off gadgets one at a time and scan again to see which name disappears.",
+        "## Step 3: read the clues",
+        "The maker: Hikvision, Dahua, Reolink, Amcrest, Wyze, Blink and Arlo are mostly known for cameras. The name: \"IPCAM\", \"IP Camera\", \"cam\" or a model number. The ports: 554 is used for live video (it's called RTSP) and is a strong hint. Ports 80 and 8080 only mean the device has a web page, and plenty of printers do too. A vague name such as \"Espressif\" or \"Tuya\" means a cheap smart gadget, which could be a camera, but is more often a plug or a light bulb. One clue isn't proof. Two or three together are worth a proper look round the room.",
+        "## Step 4: check the other networks nearby",
+        "Some cameras never join the property's Wi-Fi and make their own small network. Open your phone's Wi-Fi settings and look for a strong signal with a camera brand, \"cam\", or random letters and numbers in the name. Walk around and see where it's strongest. Don't join it. Most odd names belong to a neighbour's printer or TV.",
+        "## Doing it with ValeScan",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It does the reading for you: join the Wi-Fi, open Room & Premises, and at the Wi-Fi step it lists the devices on the network and marks the ones that look like cameras or need a closer look. That works on Android and iPhone. Listing other Wi-Fi networks nearby is Android only, because Apple doesn't let apps do that. Fing is a good general network scanner if you want to manage your own home network; its hidden camera tool needs a paid plan.",
+        "## Why a scan can miss a camera",
+        "The camera may be on a private network the owner kept to themselves. The Wi-Fi may use client isolation, which hides devices from each other and is common in hotels. The camera may be asleep until something moves. Or it may never touch Wi-Fi and simply record to a memory card. So a scan that finds nothing isn't an all-clear. Follow it with a torch, and if you have a real reason to be suspicious, a lens finder and a thermal camera, which don't care about Wi-Fi. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links.",
+        "## If something on the list looks like a camera",
+        "Don't try to log in to it, which could be illegal. Take a screenshot of the list, then look for the device in the room. If you find a camera where there shouldn't be one, photograph it, leave it in place and report it. Here's [what to do next](/news/found-a-hidden-camera-what-to-do-uk/)."
       ],
       "takeaways": [
-        "Join the property's Wi-Fi, then scan. A camera on a separate network won't show.",
-        "Clues: camera makers, 'cam' or 'IPC' names, video ports such as RTSP or ONVIF, and UPnP camera announcements.",
-        "Count the devices and match each one to something you can see.",
-        "Check nearby hotspots for cameras broadcasting their own network.",
-        "Cameras that only record to a memory card won't show on any network. Always finish with a physical check.",
+        "Join every network you've been given and turn off any VPN before you scan.",
+        "Match each device to something you can see. Look harder at what's left over.",
+        "Strong clues: a camera maker's name, \"cam\" or \"IPC\", or port 554 open. One clue isn't proof.",
+        "Check for a camera's own hotspot in your phone's Wi-Fi settings.",
+        "A scan can't see cameras on another network or ones that record to a memory card, so always look by hand as well.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "Fing Help Center: Find Hidden Cameras",
-          "url": "https://help.fing.com/hc/en-us/articles/26196752284316-Find-Hidden-Cameras"
+          "name": "Fing: How to find hidden cameras in an Airbnb or hotel",
+          "url": "https://www.fing.com/news/how-to-find-hidden-cameras-in-your-airbnb/"
         },
         {
-          "name": "Airbnb Newsroom: An update on our policy on security cameras",
-          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
+          "name": "Apple Support: If an app would like to connect to devices on your local network",
+          "url": "https://support.apple.com/en-ie/102229"
+        },
+        {
+          "name": "Engadget: How to use your phone to find hidden cameras",
+          "url": "https://engadget.com/2300439/how-to-use-phone-find-hidden-cameras/"
+        },
+        {
+          "name": "Miloserdov.org: How to detect IP cameras on a network",
+          "url": "https://miloserdov.org/?p=5534"
+        },
+        {
+          "name": "How-To Geek: How to detect hidden surveillance cameras with your phone",
+          "url": "https://www.howtogeek.com/411095/how-to-detect-hidden-surveillance-cameras-with-your-phone/"
         }
       ],
       "relatedGuides": [
         "hidden-camera-detector",
-        "check-hotel-room-for-hidden-cameras"
+        "can-you-detect-hidden-camera-without-wifi-memory-card",
+        "how-to-find-hidden-cameras-with-android-phone"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1635335874521-7987db781153",
@@ -3012,38 +3099,62 @@
     {
       "slug": "can-you-detect-hidden-camera-without-wifi-memory-card",
       "date": "2026-12-11",
-      "title": "Can you detect a hidden camera that isn't on Wi-Fi? The honest answer",
-      "description": "Memory-card spy cameras don't transmit anything, so apps can't 'see' them. How they are found in real cases, and the physical checks that work.",
+      "updated": "2026-12-31",
+      "title": "How to find a hidden camera that isn't on Wi-Fi",
+      "description": "A memory-card camera sends out nothing, so no app can see it. How to find one by its lens, its heat and its hiding place, and which tools are worth buying.",
       "kicker": "Hidden cameras",
-      "h1": "Finding a hidden camera that doesn't use Wi-Fi",
-      "intro": "Plenty of apps imply they can find any hidden camera. They can't. A camera that only records to a memory card sends out nothing for a phone to detect. These cameras are still found all the time, though, by people who know what to look at.",
+      "h1": "Can you detect a hidden camera without Wi-Fi?",
+      "intro": "Yes, but not with an app scan. A camera that records to a memory card sends out no signal, so you have to find it by its lens, its heat or its hiding place. Look at anything that faces the bed, shower or toilet, sweep a torch across it in the dark, and use a lens finder or a thermal camera if you have a real reason to be suspicious.",
       "paragraphs": [
-        "The Whitby holiday cottage case is a good example. The owner hid a motion-triggered camera inside an alarm clock beside the bed. It recorded to a memory card, so no network scan would have found it. A guest who'd gone to bed ill noticed something odd about the clock, looked closer and found the card.",
-        "Lenses can be tiny. In a 2019 case in South Korea, police said cameras with lenses just one millimetre wide had been hidden in TV set-top boxes, hair dryer holders and electrical sockets in 30 hotels, and around 1,600 guests had been filmed. But a lens has to see the room, which means it has to face what it's filming, and it reflects light.",
-        "So the method is physical. Turn the room lights off and hold a torch at eye level, close to your face, and sweep slowly. A lens bounces the light straight back at you as a tiny, sharp point. Then work through anything that faces the bed, shower or toilet: clocks, smoke alarms, chargers, plug adapters, air fresheners, set-top boxes and sockets.",
-        "Your phone can still narrow the search. A memory-card camera still has a battery or power supply, a circuit board and often magnets in its speaker or mount. ValeScan's magnetic search, on Android and iPhone, helps you compare two similar objects, such as two clocks or two sockets, and find the one with more inside. The guided room check makes sure you cover every spot.",
-        "And check the network too. Many cameras do use Wi-Fi, and on Android ValeScan's Wi-Fi check will flag them. Doing both is what a professional would do."
+        "## Why an app can't see it",
+        "Apps look for signals: devices on the Wi-Fi, or gadgets using Bluetooth. A camera that only saves to a memory card uses neither. Radio-frequency (RF) detectors have the same blind spot, because there's nothing being sent. Be wary of any app that promises to find all of them. When the Electronic Frontier Foundation tested 20 camera detector apps in December 2026, it couldn't recommend one.",
+        "## Find it by its lens",
+        "Every camera needs a clear view, so its lens has to face you. Darken the room, hold a torch at eye level and sweep slowly. A lens can send back a small, sharp point of light. Do each object twice, from different heights, because the angle matters. A lens finder does this better: it shines red lights and you look through a small window for a glint that stays put.",
+        "## Find it by its heat",
+        "A camera that's running turns power into heat, and it's packed into a small space. In a University of Tennessee study, a thermal camera with detection software found cameras with and without Wi-Fi, while a radio detector missed the ones without. Look for a warm spot on something that has no reason to be warm, such as a picture frame, a hook or an ornament. Clocks, chargers and routers are warm anyway, so compare two of the same if you can. A camera that's off stays cold.",
+        "## Find it by what it's doing there",
+        "Real cases were mostly cracked by someone noticing an object that didn't fit. In Whitby, a holiday cottage guest thought something about the bedside clock was odd, and found a memory card inside. In Glasgow it was two air fresheners pointing at a toilet and shower. In Wisconsin, a guest spotted something in a bathroom socket, and a search turned up a second camera. Ask of each gadget: why is it here, why is it facing that way, and does it need that cable? See [what hidden cameras look like](/news/hidden-camera-disguises-smoke-alarm-clock-charger-air-freshener/).",
+        "## Is it worth buying the tools?",
+        "If you only stay away once a year, a careful look and a torch will do. If you travel a lot, or you think someone has a reason to film you, a lens finder and a thermal camera are the two to get. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links.",
+        "## Still check the Wi-Fi",
+        "You can't tell in advance which kind of camera you're dealing with, and many do use Wi-Fi. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It checks the Wi-Fi you've joined for devices that look like cameras, on Android and iPhone, then guides you round the room so you don't miss a spot. It can't find a camera that isn't connected to anything, and it says so.",
+        "## If you find one",
+        "Leave the memory card where it is. It's evidence, and looking through it or pulling it out could cause problems later. Photograph the camera in place, get out of its view and call the police on 101, or 999 if you're in danger. Here's [what to do next in the UK](/news/found-a-hidden-camera-what-to-do-uk/)."
       ],
       "takeaways": [
-        "No app can detect a camera that only records to a memory card. Be wary of apps that say otherwise.",
-        "Torch sweep with the lights off, looking for a pinpoint reflection, then check everything facing the bed, shower or toilet.",
-        "Use ValeScan's magnetic search to compare similar objects and find the one with electronics inside.",
-        "Still run a Wi-Fi check on Android, because many cameras do stream.",
+        "No app or radio detector can pick up a camera that only records to a memory card.",
+        "Find the lens: lights off, torch or lens finder at eye level, from two heights.",
+        "Find the heat: a thermal camera can show a running camera as a small warm spot.",
+        "Question any gadget that faces the bed, shower or toilet and has no clear reason to be there.",
+        "Leave the memory card in place for the police.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
+        {
+          "name": "Electronic Frontier Foundation: We tested 20 apps that claim to find hidden cameras",
+          "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable"
+        },
+        {
+          "name": "University of Tennessee: HeatDeCam, detecting hidden spy cameras with thermal imaging (PDF)",
+          "url": "https://mosis.eecs.utk.edu/publications/yu2022heatdecam.pdf"
+        },
         {
           "name": "Yorkshire Post: Landlord of Whitby holiday cottage used spy camera to watch couples",
           "url": "https://www.yorkshirepost.co.uk/news/pervert-landlord-whitby-holiday-cottage-used-spy-camera-watch-couples-bed-1899320"
         },
         {
-          "name": "CBS News: Hundreds of hotel guests were secretly filmed and livestreamed, South Korea police say",
-          "url": "https://www.cbsnews.com/news/south-korea-spycam-hotel-video-four-arrested-for-secret-livestream-in-hotel-rooms/"
+          "name": "STV News: Doctor spied on people with secret cameras hidden in Airbnb",
+          "url": "https://news.stv.tv/west-central/doctor-spied-on-people-with-secret-cameras-hidden-in-airbnb"
+        },
+        {
+          "name": "WCSC Live 5: Guest finds hidden cameras inside bathroom outlets of Airbnb, police say",
+          "url": "https://www.live5news.com/2025/08/04/guest-allegedly-finds-hidden-cameras-inside-bathroom-outlets-airbnb-police-say/?outputType=amp"
         }
       ],
       "relatedGuides": [
         "hidden-camera-detector",
-        "check-hotel-room-for-hidden-cameras"
+        "hidden-camera-disguises-smoke-alarm-clock-charger-air-freshener",
+        "how-to-spot-a-hidden-camera-on-wifi-network"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1631144685408-60cddad4e6eb",
@@ -3197,39 +3308,62 @@
     {
       "slug": "hidden-cameras-hotels-abroad-travel-check",
       "date": "2026-12-11",
-      "title": "Travelling abroad? How to check hotels and rentals for hidden cameras",
-      "description": "Police in South Korea found 1mm-lens cameras in TV boxes and sockets in 30 hotels, with 1,600 guests filmed. Where to look on holiday, and a phone check that travels with you.",
+      "updated": "2026-12-31",
+      "title": "Hidden cameras in hotels abroad: how to check, who to tell",
+      "description": "How likely it is, where cameras have been found, a quick room check that needs no signal, and how to report it in another country before you fly home.",
       "kicker": "Hidden cameras",
-      "h1": "Hidden cameras abroad: a check for holiday hotels and rentals",
-      "intro": "Hidden camera cases happen everywhere, including the UK. But when you're abroad you're more likely to stay in unfamiliar rooms, on unfamiliar Wi-Fi, with gadgets you don't recognise. A short routine on arrival gives you peace of mind for the rest of the trip.",
+      "h1": "Worried about hidden cameras in hotels abroad?",
+      "intro": "The chance of finding one is low, but it does happen, so check the room when you arrive and know who to call. Look at the TV box, sockets, vents and hair dryer holder, then sweep the room with a torch in the dark. If you find a camera, report it to the local police before you leave the country, because in most countries they won't investigate otherwise.",
       "paragraphs": [
-        "One of the biggest cases on record was in South Korea in 2019. Police said four men had hidden cameras in 30 hotels in 10 cities, concealed in TV set-top boxes, hair dryer holders and electrical sockets, with lenses only one millimetre wide. Around 1,600 guests were filmed and some footage was livestreamed to paying subscribers.",
-        "Those hiding places are worth remembering because they're everywhere: the box under the TV, the hair dryer holder in the bathroom, sockets and adapters near the bed. Add smoke alarms, clocks, USB chargers, air fresheners and anything plugged in that you didn't bring.",
-        "On Android, join the hotel or rental Wi-Fi and run ValeScan's Wi-Fi check. It lists the devices on the network and flags camera-like ones, and checks nearby hotspots for cameras broadcasting their own network. Hotel networks often isolate guests from each other, so a camera on a separate staff network may not show; that's why the other checks matter. On Android and iPhone, use the magnetic search on set-top boxes, sockets and clocks, and follow the guided room check.",
-        "Then switch off the lights and sweep the room with your phone torch, looking for a pinpoint reflection, especially anything facing the bed, shower or toilet.",
-        "If you find something abroad, photograph it, leave the room, tell reception and ask for the local police. Contact your travel insurer and, if you need help, the UK embassy or consulate."
+        "## How likely is it?",
+        "Nobody has solid figures. Surveys give very different answers: in one of 1,000 Americans by the security company Vivint, 1 in 20 said they'd found a hidden camera in a holiday rental. Surveys like that rely on memory, and come from firms that sell security. What's certain is that cases turn up in every kind of place. In South Korea in 2019, police said about 1,600 guests had been filmed in 30 hotels. So it's worth ten minutes, not a ruined holiday.",
+        "## Where cameras have been found",
+        "In the South Korean case they were in TV boxes, wall sockets and hair dryer holders, with lenses about 1mm wide. Elsewhere, guests have found them in smoke alarms, air fresheners, clocks and bathroom vents. The thing they share is a clear view of the bed, shower or toilet. Start there, and see our full [10-minute hotel room check](/news/check-hotel-room-for-hidden-cameras-with-your-phone-10-minutes/).",
+        "## Check without using your data",
+        "You don't need a signal to look by hand, use a torch or scan the room through your phone's camera for a night-vision glow. Download any app you want before you fly. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It needs no account to use, and its room check takes you through the places to look and checks the hotel Wi-Fi you've joined for devices that look like cameras. Hotel Wi-Fi often hides devices from each other, so an empty list doesn't mean much. No app can find a camera that isn't connected to anything.",
+        "## Sockets and adaptors that look odd",
+        "Unfamiliar plugs make this harder abroad. A normal socket has no glass or dark plastic dot in it. Be wary of a USB adaptor that was already plugged in, a socket that isn't level with the others, or a second one right beside the bed with no use. Use your own charger and unplug anything loose that isn't needed.",
+        "## Kit worth taking",
+        "If you travel for work or stay in a lot of rentals, a lens finder and a small thermal camera are worth the space in your bag. They help with cameras that aren't on any Wi-Fi, which a phone can't pick up. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links.",
+        "## If you find one",
+        "Photograph it where it is and get out of its view. Don't take it down, as local police will want it in place. Call the local emergency number if you feel in danger. It's 112 across the EU, and the GOV.UK travel advice page for each country lists the right one. Report it to the local police and ask for a written report, which your insurer may want too. Then tell the hotel or booking site.",
+        "## Getting help from the UK",
+        "The nearest British embassy or consulate can help you find a lawyer or an interpreter. You can ring the Foreign Office at any hour on +44 20 7008 5000. If you're already home, you can still report it to UK police, who can pass it on but can't investigate a crime in another country. The Revenge Porn Helpline (0345 6000 459, weekdays 10am to 4pm) supports adults in the UK who've been filmed without consent."
       ],
       "takeaways": [
-        "Check TV set-top boxes, hair dryer holders, sockets, smoke alarms, clocks and chargers.",
-        "On Android, run ValeScan's Wi-Fi check on the hotel network. Use the magnetic search and guided room check on any phone.",
-        "Lights off, torch sweep, looking for a tiny reflection.",
-        "Found something? Photograph it, leave, report it to reception and local police, and contact your insurer or the UK consulate if needed.",
-        "The £2.99 ValeScan week pass covers a single trip with full access and never renews.",
+        "It's rare, but check on arrival: TV box, sockets, hair dryer holder, vents, smoke alarm and clock.",
+        "Download any app before you fly. Looking, a torch and your phone's camera need no signal at all.",
+        "Unplug adaptors you don't need, and use your own charger.",
+        "Found one? Leave it in place, photograph it, and report it to the local police before you leave the country.",
+        "Foreign Office help, day or night: +44 20 7008 5000.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
+        {
+          "name": "GOV.UK: Reporting a crime abroad and getting help",
+          "url": "https://www.gov.uk/guidance/victim-of-crime-abroad"
+        },
         {
           "name": "CBS News: Hundreds of hotel guests were secretly filmed and livestreamed, South Korea police say",
           "url": "https://www.cbsnews.com/news/south-korea-spycam-hotel-video-four-arrested-for-secret-livestream-in-hotel-rooms/"
         },
         {
-          "name": "Airbnb Newsroom: An update on our policy on security cameras",
-          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
+          "name": "ConsumerAffairs: Study on hidden cameras in vacation rentals (Vivint survey)",
+          "url": "https://www.consumeraffairs.com/news/new-study-finds-1-in-12-vacation-rentals-have-hidden-cameras-100224.html"
+        },
+        {
+          "name": "Revenge Porn Helpline: Voyeurism and upskirting",
+          "url": "https://revengepornhelpline.org.uk/information-and-advice/need-help-and-advice/voyeurism-and-upskirting/"
+        },
+        {
+          "name": "Fing: How to find hidden cameras in an Airbnb or hotel",
+          "url": "https://www.fing.com/news/how-to-find-hidden-cameras-in-your-airbnb/"
         }
       ],
       "relatedGuides": [
-        "check-hotel-room-for-hidden-cameras",
-        "hidden-camera-detector"
+        "check-hotel-room-for-hidden-cameras-with-your-phone-10-minutes",
+        "solo-female-travel-safety-checklist-hidden-cameras-trackers",
+        "found-a-hidden-camera-what-to-do-uk"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1784295070532-13b4ec3fcda0",
@@ -3293,38 +3427,62 @@
     {
       "slug": "can-my-landlord-put-cameras-in-my-home-uk",
       "date": "2026-12-11",
+      "updated": "2026-12-31",
       "title": "Can my landlord put cameras in my home? UK rules",
-      "description": "Doorbell cameras, 'security' cameras in shared areas, and the ones that cross the line. What's acceptable, what's a crime, and how to check your room.",
+      "description": "Not inside a home you rent without your agreement. What's different in shared houses, hallways and lodgings, what to say to your landlord, and who can make them stop.",
       "kicker": "Hidden cameras",
-      "h1": "Landlords and cameras: what's allowed, what isn't, and how to check",
-      "intro": "Renters often ask whether a landlord can install cameras. There's a big difference between a disclosed doorbell camera on a block of flats and a hidden camera in a bedroom. This is general information, not legal advice.",
+      "h1": "Can my landlord put cameras in my home?",
+      "intro": "Not inside a home you rent, unless you've agreed to it. Your landlord can't usually even come in without your permission, and you have a right to live there undisturbed. Cameras in shared hallways or outside can be allowed, but you should be told about them and there should be a good reason. A camera in a bedroom or bathroom is never acceptable and may be a crime. This is general information, not legal advice.",
       "paragraphs": [
-        "Shared and outside areas. In blocks of flats and HMOs, landlords and managing agents sometimes run CCTV in entrances, car parks or bin stores. When an organisation runs CCTV, data protection law applies: it should be signposted, have a clear purpose and not capture more than it needs. Domestic cameras that film beyond someone's own property are also covered by data protection rules, according to the ICO.",
-        "Inside your home. When you rent a flat or house, it's your home. A landlord putting a camera inside it without your agreement is a serious invasion of privacy, and filming you in a bedroom or bathroom for sexual purposes is voyeurism, a criminal offence. In one Peterborough case, a landlord hid a camera in a clock in a 17-year-old lodger's bedroom; she took it and his tablet to the police and he was put on the Sex Offenders Register for 10 years.",
-        "Lodgers and live-in landlords. If you rent a room in someone's home, they can have cameras in their own spaces, but not in your room or the bathroom. If cameras in shared spaces worry you, ask about them in writing.",
-        "How to check. Look at the gadgets that were there when you moved in: clocks, smoke alarms, USB chargers, plug adapters, air fresheners and anything facing the bed or shower. On Android, ValeScan's Wi-Fi check lists devices on the home network and flags camera-like ones, and checks nearby hotspots. On any phone, the magnetic search and guided room check help you go over the room properly. Finish with a torch sweep in the dark.",
-        "If you find a camera in a private space, photograph it, keep it safe if you can, and report it to the police. Tell your letting agent or council's private housing team too. Shelter and Citizens Advice can help with your tenancy."
+        "## If you rent the whole place",
+        "Inside your front door, it's your home. Shelter says a landlord can't usually come in unless you agree, and that you have a right to \"quiet enjoyment\", even without a written agreement. A camera watching your living room breaks that in the plainest way. A doorbell camera or one over a shared drive is different: it can be fine if you know about it and it covers no more than it has to.",
+        "## If you share a house",
+        "Your own room is private, and so are bathrooms and toilets. Hallways, stairs and kitchens are less clear. A landlord may argue that a camera at the front door is for security. A camera over the kitchen table or sofa is much harder to justify, since it watches people going about their lives. Solicitor Tessa Shepperson has written on the Landlord Law Blog that putting up cameras to spy on tenants in a shared house is likely to be harassment. That was a comment on one case, so get advice on yours.",
+        "## If you're a lodger",
+        "Living in your landlord's home gives you fewer rights, and they can have cameras in their own rooms. They still can't film you in your bedroom or a bathroom, and they should tell you about any others. Ask before you move in, and get the answer in writing.",
+        "## What the data protection rules say",
+        "When a home camera films shared spaces or anything beyond the owner's own property, data protection law applies. The government's guidance says to put up a sign or tell people, keep footage secure, delete it when it's no longer needed, and think about whether sound needs recording at all. You can also ask for a copy of footage of you. If they ignore you, complain to the Information Commissioner's Office on 0303 123 1113.",
+        "## What to do about a camera you know about",
+        "Write to your landlord or agent. Ask what it's for, what it films, whether it records sound, who can see it and how long footage is kept. Ask for it to be moved or taken out if it covers your living space. Keep copies. If that doesn't work, contact your council's private renting team, Shelter or Citizens Advice. Don't pull it down yourself, because you could be asked to pay for damage.",
+        "## If you think there's a hidden one",
+        "Look at things that came with the room and face the bed or shower: smoke alarms, clocks, chargers, sockets and air fresheners. Sweep a torch over them in the dark and look for a sharp glint. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It can check the home's Wi-Fi for devices that look like cameras, if you've been given the password, and guide you round the room. It can't find a camera that isn't connected to anything. For that, a lens finder and a thermal camera are worth having. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links.",
+        "## If you find one",
+        "Leave it where it is, photograph it and call the police on 101, or 999 if you're in danger. Tell them you rent the room and who has keys. Then contact your council and Shelter about your tenancy, as you shouldn't lose your home for reporting it. Here's [what to do in full](/news/found-a-hidden-camera-what-to-do-uk/)."
       ],
       "takeaways": [
-        "Disclosed CCTV in shared or outside areas can be legitimate. Data protection rules apply.",
-        "A hidden camera inside your home, and especially in a bedroom or bathroom, is not acceptable and may be a crime.",
-        "Check clocks, smoke alarms, chargers and adapters, and run ValeScan's Wi-Fi check on Android.",
-        "Found one? Photograph it, keep it, report it to the police and your letting agent or council.",
+        "Inside a home you rent, a landlord needs your agreement. Bedrooms and bathrooms are always off limits.",
+        "Cameras in shared or outside areas need a good reason, and you should be told about them.",
+        "Ask in writing what it films, whether it records sound and who can see it.",
+        "Not getting anywhere? Try your council, Shelter, Citizens Advice or the ICO (0303 123 1113).",
+        "Hidden camera in a private space? Photograph it, leave it and call 101, or 999 if you're in danger.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
+        {
+          "name": "Shelter England: Unwanted visits by a landlord",
+          "url": "https://england.shelter.org.uk/housing_advice/eviction/harassment_by_a_private_landlord/unwanted_visits"
+        },
+        {
+          "name": "GOV.UK: Domestic CCTV, using CCTV systems on your property",
+          "url": "https://www.gov.uk/government/publications/domestic-cctv-using-cctv-systems-on-your-property/domestic-cctv-using-cctv-systems-on-your-property"
+        },
+        {
+          "name": "Landlord Law Blog: Cameras in a shared house",
+          "url": "https://www.landlordlawblog.co.uk/?p=5012"
+        },
         {
           "name": "ICO: Domestic CCTV systems",
           "url": "https://ico.org.uk/for-the-public/domestic-cctv-systems/"
         },
         {
-          "name": "Landlord Today: Voyeur landlord put on sex offenders register for 10 years",
-          "url": "https://landlordtoday.co.uk/breaking-news/2021/2/voyeur-landlord-put-on-sex-offenders-register-for-10-years"
+          "name": "Revenge Porn Helpline: Voyeurism and upskirting",
+          "url": "https://revengepornhelpline.org.uk/information-and-advice/need-help-and-advice/voyeurism-and-upskirting/"
         }
       ],
       "relatedGuides": [
         "hidden-camera-detector",
-        "bug-sweep"
+        "student-accommodation-hidden-camera-check-halls-shared-house",
+        "found-a-hidden-camera-what-to-do-uk"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1741156386380-0236c72eb6f9",
@@ -3966,26 +4124,41 @@
     {
       "slug": "hostel-dorm-hidden-camera-airtag-check",
       "date": "2026-12-14",
-      "title": "Cameras in hostels: what's normal and how to check",
-      "description": "Shared dorms, shared bathrooms and dozens of strangers. A practical hostel safety routine for cameras and trackers, using your phone and two minutes of your time.",
+      "updated": "2026-12-31",
+      "title": "Are there cameras in hostels? What's normal, how to check",
+      "description": "CCTV at reception and in corridors is normal. In a dorm, shower or toilet it isn't. How to ask before you book, a two-minute shower check, and how to look after your bag.",
       "kicker": "Personal safety",
-      "h1": "Hostel safety: cameras, trackers and your phone",
-      "intro": "Hostels are full of good people and shared spaces. That's the appeal, and it's also why a couple of simple habits are worth building: a quick look at the bathroom and your bunk, and a check that nobody has dropped a tracker in your bag.",
+      "h1": "Do hostels have cameras in the rooms?",
+      "intro": "Most hostels have CCTV at the entrance, reception and corridors, and that's normal. There shouldn't be any in showers, toilets or changing areas, and a camera in a dorm is something you should be told about before you book. If you're not sure, ask the hostel. Then take two minutes to check the shower before you use it, because in a hostel the person who hides a camera may be another guest.",
       "paragraphs": [
-        "Cameras. Common areas in hostels often have disclosed CCTV, which is normal. Cameras in dorms, showers or toilets are not. Check shower cubicles and toilets for anything odd: a gadget on a shelf, a hole in a vent, an air freshener aimed at the shower, a phone propped behind toiletries. In UK cases, cameras have been found behind ceiling tiles, inside air-con units and on bathroom shelves.",
-        "Hostel Wi-Fi is usually shared by everyone, so on Android a ValeScan Wi-Fi check will show a long list. Look for devices it flags as camera-like, and for nearby hotspots with camera-style names. On any phone, a torch sweep of the bathroom with the lights off takes a minute.",
-        "Trackers. In a dorm, your bag sits among strangers' bags for hours. A tag slipped inside can follow you to your next stop. Keep unknown tracker alerts switched on: iPhones warn about AirTags and, from iOS 17.5, compatible tags; Android 6.0 and later has alerts and a manual Scan now under Safety & emergency.",
-        "Alerts can take hours and you'll be surrounded by other travellers' tags, so ValeScan's Tracker Watch is useful here. It takes short Bluetooth snapshots while you move and flags a device that keeps turning up in different places, rather than every tag you pass. Run it when you check out and travel on.",
-        "If you find something, tell reception, photograph it, and report it to local police. For a camera in a private area, leave the room first."
+        "## What's normal and what isn't",
+        "Normal: a visible dome camera and a sign in the lobby, corridor, bar, bike store or luggage room. Ask about: a camera inside a dorm. Some hostels say it's to stop theft, but it means you're filmed asleep and getting dressed, so ask to move or cancel if you weren't told. Never normal: anything in a shower room, toilet or changing area, even if it's switched off.",
+        "## Ask before you book",
+        "Send one message: \"Do you have any cameras in the dorms or bathrooms?\" A good hostel will answer plainly. Then search the reviews for \"camera\", \"CCTV\" and \"privacy\". If you'd rather not think about it, a private room with its own bathroom, or a dorm with curtains round the bunks, gives you more privacy.",
+        "## The two-minute shower check",
+        "Do this before you undress. Look at what's been left on the sink, shelf or window ledge. In Bondi Beach in 2019, a woman staying at a hostel found a camera in a deodorant stick on the sink of a shared bathroom, and another guest was charged. Turn loose items to face the wall or move them out of the cubicle. Then look at vents, hooks, gaps above the partition and any hole at waist or head height. Shine your phone's torch at anything dark and look for a sharp glint.",
+        "## Your bunk",
+        "Look at the sockets, lamps and shelves that face your bunk, and use your own charger. Hang a towel or sarong as a curtain if there isn't one. Someone filming openly with a phone is more likely than a hidden camera, so tell staff if you see it.",
+        "## Can an app help here?",
+        "A bit. Hostel Wi-Fi is full of other people's phones and laptops, so a network scan gives you a long list, and often the Wi-Fi hides devices from each other. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Its room check can look at the Wi-Fi you've joined and guide you through the places to check by hand. It can't find a camera that isn't connected to anything, like one in a deodorant stick that records to a memory card. In a shared bathroom, your eyes do most of the work.",
+        "## Your bag",
+        "In a dorm your bag sits next to strangers' bags for hours. Lock it, and check the pockets when you leave. Keep your phone's unknown tracker alerts switched on: iPhones warn you about AirTags and other compatible tags, and Android has a Scan now button under Safety & emergency. If a tag turns up that isn't yours, don't bin it straight away. Here's [what to do with it](/news/airtag-found-moving-with-you-what-to-do/).",
+        "## If you find a camera",
+        "Leave the room, take a photo of it from the door if you can, and don't touch it. Get staff to lock the bathroom, and call the local police yourself. If another guest might own it, don't confront them. In the UK call 101, or 999 if you're in danger. If you're travelling, our guide to [finding a camera abroad](/news/hidden-cameras-hotels-abroad-travel-check/) covers who can help."
       ],
       "takeaways": [
-        "Disclosed CCTV in common areas is normal. Cameras in dorms, showers or toilets are not.",
-        "Check bathrooms for gadgets on shelves, vents and air fresheners aimed at the shower, then do a torch sweep.",
-        "Keep tracker alerts on and run ValeScan Tracker Watch when you travel on.",
-        "The £2.99 week pass covers a single trip with full access and never renews.",
+        "CCTV in lobbies and corridors is normal. In showers and toilets it never is.",
+        "Ask about dorm cameras before you book, and search the reviews for \"camera\".",
+        "Before you shower, move or turn round anything left on the sink or shelf, then check vents and hooks.",
+        "Lock your bag and check its pockets when you leave. Keep tracker alerts on.",
+        "Found a camera? Leave it, get staff to lock the room and call the police yourself.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
+        {
+          "name": "The Star: Tourist charged after hidden camera found in Bondi Beach hostel bathroom",
+          "url": "https://www.thestar.com.my/news/regional/2019/03/27/hong-kong-tourist-charged-in-australia-after-french-woman-finds-hidden-camera-in-bondi-beach-bathroo/"
+        },
         {
           "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
           "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
@@ -3995,12 +4168,17 @@
           "url": "https://support.google.com/android/answer/13658562?hl=en"
         },
         {
-          "name": "Hits Radio Kent: Tonbridge gym cleaner hid phone to spy on women's showers",
-          "url": "https://www.hellorayo.co.uk/hits-radio/kent/news/tonbridge-gym-cleaner-hid-phone-to-spy-on-women-showers"
+          "name": "Fing: How to find hidden cameras in an Airbnb or hotel",
+          "url": "https://www.fing.com/news/how-to-find-hidden-cameras-in-your-airbnb/"
+        },
+        {
+          "name": "Norton: How to find hidden cameras",
+          "url": "https://ie.norton.com/blog/how-to/how-to-find-hidden-cameras"
         }
       ],
       "relatedGuides": [
         "check-hotel-room-for-hidden-cameras",
+        "solo-female-travel-safety-checklist-hidden-cameras-trackers",
         "airtag-tracker-detection"
       ],
       "image": {
@@ -5910,25 +6088,37 @@
     {
       "slug": "how-to-tell-if-a-mirror-is-two-way",
       "date": "2026-12-21",
+      "updated": "2026-12-31",
       "title": "How to tell if a mirror is two-way: tests that work",
-      "description": "The fingernail test isn't reliable. A two-way mirror only works with a dark room behind it, so the light, torch and knock tests tell you far more. Here's how to check in a few minutes.",
+      "description": "The fingernail test can mislead you. A two-way mirror needs a darker space behind it, so the torch, light and knock tests tell you more. How to do each in two minutes.",
       "kicker": "Hidden cameras",
       "h1": "How do you tell if a mirror is two-way?",
-      "intro": "Don't rely on the fingernail test alone. A two-way mirror only works when the room behind it is much darker than yours, so the better checks are about light: turn your lights off, cup your hands to the glass, shine a torch into it, and knock to hear whether it sounds hollow.",
+      "intro": "Turn off the lights, press your face to the glass, cup your hands round your eyes and shine a torch in. If you can see a space behind it, it's two-way. Then look at how it's fitted: a mirror hanging on a hook or stuck to a solid wall has nowhere for anyone to look from. Don't rely on the fingernail test, because it gets some ordinary mirrors wrong and misses some two-way ones.",
       "paragraphs": [
-        "How a two-way mirror works. It's glass with a very thin reflective coating that bounces back only part of the light and lets the rest through. On the bright side you see your reflection; from a dark room behind, someone can see through. The trick depends entirely on lighting. Glass.com puts the reflective side at about 10 times brighter than the viewing side, and if both sides are equally lit, people on each side can see the other. That's why the light tests below work, and why a two-way mirror has to be fitted into a wall with a space behind it rather than simply hung on one.",
-        "Why the fingernail test isn't enough. The idea is that on a normal mirror there's a small gap between your nail and its reflection, because the silvering sits behind the glass, while on a two-way mirror the nail touches its reflection. Fact-checkers at Africa Check and Lead Stories found it often works but can mislead both ways. Some ordinary mirrors are \"first surface\" mirrors with the coating on the front, so they show no gap, and polished metal shows no gap either. Some two-way mirrors are mounted behind another sheet of glass, so they do show a gap. Use it as one clue, never as the answer.",
-        "The checks that tell you more. First, look at how the mirror is fitted: one set into the wall is worth a closer look, one hanging on a hook or fixed onto the surface is much less likely to have a viewing space behind it. Knock on it: a hollow sound can mean a space behind, a solid one suggests it's mounted on the wall. Turn the room lights off, press your face to the glass and cup your hands round your eyes to block the light; if there's a lit space behind, you may see into it. Shine a phone torch at the glass and see whether light passes through. Finally, compare it with another mirror you trust: a two-way mirror usually looks a little dimmer.",
-        "What a phone can and can't help with. A two-way mirror isn't the only way a room can be watched: small cameras can be hidden in everyday objects, so check the room as well as the mirror. ValeScan, the tracker and camera check built by a counter-surveillance professional, helps you do that, and it's honest about its limits, with no ads, no account and no weekly subscription trap. A phone can't see through a mirror, and it can't find a camera that only records to a memory card and has no lens on your side, a wired device, or anything switched off. Looking for lens reflections helps, but a reflection isn't proof of a camera.",
-        "Doing the room check in ValeScan. Open Room check and work through the guided steps; your progress is saved as you go. Before you scan, Prepare your phone reminds you to remove magnetic cases and keep a steady grip. The Bluetooth step (Start Bluetooth scan) looks for unfamiliar devices in range, and the Magnetic check shows a live 0 to 100 response as you move slowly round accessible areas. Look for lens reflections opens Lens search, so you can inspect one object at a time with the camera from different angles; use it on the frame and edges around a mirror too. The final physical check lists smoke alarms and detectors, sockets and chargers, clocks and lamps, ceiling and wall pinholes and the undersides of furniture, each with Checked or Flag for review, and the last screen lets you review flagged observations, notes and photos. On Android, the Wi-Fi check also lists nearby networks and flags unfamiliar device names."
+        "## Test 1: torch and cupped hands",
+        "This is the best one. Make your side dark, put your face against the glass and block out the light with your hands. Then hold a torch flat against the mirror. A normal mirror just shines back at you. With a two-way mirror, some light goes through and you may make out a space, a wall or a camera behind it.",
+        "## Test 2: look at how it's fitted",
+        "Can you see or feel the edges? A mirror on a hook, on clips or on a cupboard door is very unlikely to be two-way in any useful sense, because there's no room behind it. One set flush into the wall like a window is worth a closer look, especially if the other side of that wall is a cupboard, a corridor or another room.",
+        "## Test 3: knock on it",
+        "Tap with a knuckle, then tap the wall beside it. A dull, solid sound suggests it's fixed to the wall. A hollow, open sound can mean there's a gap behind. Bathroom cabinets sound hollow too, so open the door and look.",
+        "## Test 4: check the light",
+        "A two-way mirror only works when your side is much brighter. The side behind it has to be kept dark, or you'd see straight through. So be curious about a mirror that looks slightly dark or tinted compared with others, in a room with very bright lights that you can't turn down.",
+        "## Does the fingernail test work?",
+        "Only sometimes. The idea is that a normal mirror leaves a gap between your nail and its reflection, and a two-way one doesn't. Fact-checkers at Africa Check and Lead Stories found it can go wrong both ways. Some ordinary mirrors have the coating on the front, so there's no gap. Some two-way mirrors sit behind another sheet of glass, so there is. Treat it as a hint.",
+        "## Could there be a camera behind a normal mirror?",
+        "A small camera needs only a pinhole, so a scratch or a clear spot in the mirror's backing would be enough, and smart mirrors have electronics in them anyway. Run the torch slowly over the glass and round the frame and look for a small, sharp point of light. Cameras are far more often found in clocks, chargers, smoke alarms and air fresheners, so check [those](/news/hidden-camera-disguises-smoke-alarm-clock-charger-air-freshener/) as well.",
+        "## Checking the rest of the room",
+        "A phone can't see through a mirror, and no app can tell you if one is two-way. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It can guide you round the rest of the room, and check the Wi-Fi you've joined for devices that look like cameras. It can't find a camera that isn't connected to anything. For those, a lens finder and a thermal camera are worth having. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links.",
+        "## If you think it is two-way",
+        "Get dressed somewhere else or cover the mirror with a towel. Ask staff what's behind it. Some shops and offices use one-way glass for security, but it has no place in a bedroom, bathroom or changing room. If you find a camera or a viewing space, photograph it, don't touch it, and call the police on 101, or 999 if you're in danger."
       ],
       "takeaways": [
-        "Don't trust the fingernail test on its own: some normal mirrors fail it and some two-way mirrors pass it.",
-        "Check how the mirror is fitted, knock for a hollow sound, then turn the lights off and cup your hands to the glass to look for a lit space behind it.",
-        "Shine a phone torch into the glass and compare its brightness with a mirror you trust.",
-        "Check the rest of the room too, especially smoke alarms, clocks, chargers and small holes.",
-        "If you find something, don't touch it. Photograph it in place, leave and get somewhere safe, then report it to the police on 101, or call 999 if you're in danger. Tell the host, hotel or venue as well.",
-        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download."
+        "Lights off, hands cupped to the glass, torch on: a two-way mirror lets some light through.",
+        "A mirror hanging on a hook or stuck to a solid wall has no space behind it to watch from.",
+        "Knock on it and on the wall next to it, and compare the sound.",
+        "Don't trust the fingernail test on its own.",
+        "Not happy? Cover it with a towel, ask staff, and check the rest of the room too.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
@@ -5946,7 +6136,8 @@
       ],
       "relatedGuides": [
         "check-hotel-room-for-hidden-cameras",
-        "hidden-camera-detector"
+        "hidden-camera-gym-changing-room-how-to-check",
+        "hidden-camera-disguises-smoke-alarm-clock-charger-air-freshener"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1613849925352-96348d26bc51",
