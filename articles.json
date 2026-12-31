@@ -2012,39 +2012,65 @@
     {
       "slug": "how-to-find-hidden-cameras-with-android-phone",
       "date": "2026-12-11",
-      "title": "How to find hidden cameras with an Android phone: a step-by-step guide",
-      "description": "Android lets apps see the other devices on your Wi-Fi network, which is the best way a phone can spot a hidden camera. Step-by-step, plus the checks to do by hand.",
+      "updated": "2026-12-31",
+      "title": "How to find hidden cameras with an Android phone",
+      "description": "Check the Wi-Fi and nearby hotspots, scan the dark room with your camera and torch, then look by hand. What an Android phone can spot, what it misses, and the kit that helps.",
       "kicker": "Hidden cameras",
-      "h1": "How to find hidden cameras with your Android phone",
-      "intro": "If you have an Android phone, you have a better hidden camera detector in your pocket than most people realise. Most cheap spy cameras stream over Wi-Fi, and Android allows apps to see what else is on the network. Here's the routine we recommend for a hotel, rental or changing room.",
+      "h1": "How do you find hidden cameras with an Android phone?",
+      "intro": "Join the room's Wi-Fi and scan it for devices that look like cameras, then check for odd hotspots nearby. Next, darken the room and use your phone's camera and torch to look for night-vision lights and the glint of a lens. Finish by looking closely at anything that faces the bed, shower or toilet. A phone can't find every camera, so if you really think there's one in the room, a lens finder and a small thermal camera do a better job.",
       "paragraphs": [
-        "Step one is the Wi-Fi network. Join the property's Wi-Fi, then run a network scan. ValeScan's Wi-Fi check lists every device on that network and flags the ones that look like cameras, explaining why in plain English, for example a maker that mainly sells cameras or ports that video streams use. A guest network often separates you from the host's devices, so if there's a second network, ask about it.",
-        "Step two is nearby hotspots. Some cameras don't join a network at all; they broadcast their own so the owner can connect to them nearby. ValeScan checks nearby Wi-Fi hotspots and highlights names and makers that look like cameras.",
-        "Step three is Bluetooth and magnetic. A Bluetooth scan shows devices announcing themselves nearby, including trackers. The magnetic search uses your phone's sensor to show when a smoke alarm, clock or vent has electronics or magnets inside, which helps you decide what to look at closely.",
-        "Step four is the physical check, which no app replaces. Turn the lights off and sweep the room slowly with a torch, looking for a tiny reflection from a lens. Check anything that faces the bed, shower or toilet: smoke alarms, clocks, USB chargers, plug adapters, air fresheners and picture frames. A camera that only records to a memory card won't show on any scan.",
-        "ValeScan's guided room check puts all four steps in order and keeps a record of what you checked. It was built by a counter-surveillance specialist with over 20 years in military and policing, and it follows the order professionals use: electronic checks first to narrow down where to look, then hands-on."
+        "Got an iPhone instead? Follow our guide to [finding hidden cameras with an iPhone](/news/how-to-check-for-hidden-cameras-with-iphone/), as the Wi-Fi step works differently.",
+        "## Step 1: scan the Wi-Fi you're on",
+        "Many hidden cameras send their pictures over Wi-Fi, so they can show up as a device on the network. Join the property's Wi-Fi, turn off any VPN and run a network scan. Look for names with \"cam\" or \"camera\" in them, brands that make cameras, and anything you can't match to something in the room. TVs, printers and speakers will be there too, so an unknown name is a clue and not proof. A guest network may hide the host's own devices from you. Only scan a network you're allowed to use.",
+        "## Step 2: look for a camera's own hotspot",
+        "Some cameras never join the property's Wi-Fi and make a small network of their own. Android lets you see these. Open your phone's Wi-Fi settings and read the list of networks nearby. Look for camera brands, \"cam\", or a string of random letters and numbers, then walk around and see whether the signal gets stronger in one part of the room. Don't try to join it. In a block of flats or a hotel, plenty of odd names will belong to the neighbours.",
+        "## Step 3: use your camera and torch in the dark",
+        "Turn off the lights and close the curtains. First, look for infrared, the invisible light some cameras use to see at night. Test your phone by pointing a TV remote at it and pressing a button: if a light shows on screen, that camera can see infrared. Try the front camera too, as it's often better at this. Scan the room slowly for a white or purple glow. Then switch on the torch, hold it at eye level and sweep again from two angles. A lens can throw back a small, sharp point of light.",
+        "## Step 4: look by hand",
+        "This is the step that no app replaces. Check clocks, smoke alarms, plug sockets, chargers, extension leads, air fresheners and picture frames, starting with whatever faces the bed, shower or toilet. Look for a tiny dark hole, odd wiring, or something plugged in for no clear reason. Our guide to [everyday objects that hide cameras](/news/hidden-camera-disguises-smoke-alarm-clock-charger-air-freshener/) shows what to look for. Don't take sockets or alarms apart.",
+        "## Worth buying: a lens finder and a thermal camera",
+        "Phone cameras and torches vary a lot, and two small tools fill the gaps. A lens finder uses red lights to make a lens glint back at you, and it's much better at it than a phone torch. A thermal camera plugs into your phone and shows heat. A running camera gets warm, so it can stand out even if it has no Wi-Fi and only records to a memory card. Look for a small warm spot on something that shouldn't have one. Chargers, clocks and routers are warm anyway, so they're harder to judge, and a camera that's switched off won't show. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links. The thermal camera there needs a phone with a USB-C port.",
+        "## Doing the check with ValeScan on Android",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Open Room & Premises and start the full check. At the Wi-Fi step, tap Start Wi-Fi scan. It looks at the networks nearby and the devices on the one you've joined, and marks anything that looks like a camera or needs a closer look. It then takes you through nearby Bluetooth devices, a magnetic check and a last look at places such as smoke alarms and sockets. A raised magnetic reading only means metal, magnets or electronics are close, so use it to decide what to look at again. Your first guided check is free.",
+        "## What an Android phone can't find",
+        "No phone scan will show a camera that only records to a memory card, one that's wired in, or one that's switched off, so finding nothing isn't an all-clear. Be wary of apps that promise more. In December 2026 the Electronic Frontier Foundation, a digital rights group, published tests of 20 camera detector apps, 10 of them for Android, and couldn't recommend any. ValeScan wasn't mentioned in the report. Treat any app, ours included, as a helper. Here's more on [cameras that don't use Wi-Fi](/news/can-you-detect-hidden-camera-without-wifi-memory-card/).",
+        "## If you find a camera",
+        "Don't touch it or take it apart. Photograph it where it is, then go somewhere safe and call the police on 101, or 999 if you're in danger. Tell the hotel or booking site afterwards. Airbnb bans cameras inside its rentals, even ones the host has told you about. If you think someone you live with put it there, get advice before you move it or say anything, because that could put you at more risk. Our guide covers [what to do next in the UK](/news/found-a-hidden-camera-what-to-do-uk/)."
       ],
       "takeaways": [
-        "Join the Wi-Fi and run a network scan first: it is the strongest check a phone can do.",
-        "Check nearby hotspots for cameras broadcasting their own network.",
-        "Use Bluetooth and magnetic checks to narrow down which objects to look at.",
-        "Finish with a torch sweep and a close look at anything facing the bed, shower or toilet.",
-        "If you find a camera, photograph it, don't touch it, leave if you feel unsafe and report it to the police and the booking site.",
+        "Join the Wi-Fi, turn off any VPN and scan for devices that look like cameras.",
+        "Check the list of nearby networks for a camera making its own hotspot.",
+        "In the dark, look for a white or purple glow with your camera, then a sharp glint with the torch.",
+        "Look by hand at anything that faces the bed, shower or toilet.",
+        "For a more thorough check, add a lens finder and a thermal camera. They can help with cameras that never use the Wi-Fi.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "Airbnb Newsroom: An update on our policy on security cameras",
-          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
+          "name": "Engadget: How to use your phone to find hidden cameras",
+          "url": "https://engadget.com/2300439/how-to-use-phone-find-hidden-cameras/"
         },
         {
-          "name": "Google Android Help: Find unknown trackers",
-          "url": "https://support.google.com/android/answer/13658562?hl=en"
+          "name": "Electronic Frontier Foundation: We tested 20 apps that claim to find hidden cameras",
+          "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable"
+        },
+        {
+          "name": "University of Tennessee: HeatDeCam, detecting hidden spy cameras with thermal imaging (PDF)",
+          "url": "https://mosis.eecs.utk.edu/publications/yu2022heatdecam.pdf"
+        },
+        {
+          "name": "Norton: How to find hidden cameras",
+          "url": "https://ie.norton.com/blog/how-to/how-to-find-hidden-cameras"
+        },
+        {
+          "name": "Airbnb Newsroom: An update on our policy on security cameras",
+          "url": "https://news.airbnb.com/an-update-on-our-policy-on-security-cameras/"
         }
       ],
       "relatedGuides": [
         "hidden-camera-detector",
-        "check-hotel-room-for-hidden-cameras"
+        "check-hotel-room-for-hidden-cameras",
+        "found-a-hidden-camera-what-to-do-uk"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1598965402089-897ce52e8355",
@@ -2063,6 +2089,7 @@
       "h1": "How do you find hidden cameras with an iPhone?",
       "intro": "Start with your eyes: look closely at anything that faces the bed, shower or toilet. Then use your iPhone three ways: the torch to catch the glint of a lens, the camera to look for night-vision lights in the dark, and an app to see what's on the Wi-Fi. There's no built-in hidden camera detector on an iPhone, and no single check finds every camera, so do them all. If you really think there's a camera in the room, a lens finder and a small thermal camera do a better job than a phone.",
       "paragraphs": [
+        "Got an Android phone instead? Follow our guide to [finding hidden cameras with an Android phone](/news/how-to-find-hidden-cameras-with-android-phone/), as its Wi-Fi check can see more.",
         "## Step 1: look at what faces the bed and shower",
         "A camera has to see you to be any use, so stand where you'd undress, sleep or wash and look back at the room. Check clocks, smoke alarms, plug sockets, chargers, extension leads, air fresheners and speakers. You're looking for a tiny dark hole, odd wiring, or something plugged in that has no reason to be there. Compare pairs: if there are two smoke alarms, they should usually match. Our guide to [everyday objects that hide cameras](/news/hidden-camera-disguises-smoke-alarm-clock-charger-air-freshener/) shows what to look for. Don't take sockets or alarms apart.",
         "## Step 2: use the torch to catch a lens",
@@ -2076,7 +2103,7 @@
         "## Can you trust hidden camera detector apps for iPhone?",
         "Be careful. In December 2026 the Electronic Frontier Foundation, a digital rights group, published tests of 20 of these apps, 10 of them for iPhone, against two real hidden cameras. It couldn't recommend any of them. Most listed lots of devices without saying which was a camera, and the apps that used the phone's magnetic sensor couldn't tell a camera from other electronics. ValeScan wasn't mentioned in the report. Treat any app, ours included, as a helper for the checks above and not a replacement for them.",
         "## Doing the check with ValeScan on iPhone",
-        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Open Room & Premises and tap Start Full Check. It takes about 8 to 15 minutes and leads you through the room in order, including the devices on the Wi-Fi you're connected to, nearby Bluetooth devices, a magnetic check and a final look at places such as smoke alarms, sockets and clocks. You can flag anything odd and review it at the end. A raised magnetic reading only means metal, magnets or electronics are close, so use it to decide what to look at again. Your first guided check is free. The Android app can also list nearby Wi-Fi networks, so it's worth using if someone with you has one: see [how to check with an Android phone](/news/how-to-find-hidden-cameras-with-android-phone/).",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Open Room & Premises and tap Start Full Check. It takes about 8 to 15 minutes and leads you through the room in order, including the devices on the Wi-Fi you're connected to, nearby Bluetooth devices, a magnetic check and a final look at places such as smoke alarms, sockets and clocks. You can flag anything odd and review it at the end. A raised magnetic reading only means metal, magnets or electronics are close, so use it to decide what to look at again. Your first guided check is free. The Android app can also list nearby Wi-Fi networks, so it's worth using if someone with you has one.",
         "## What an iPhone can't find",
         "No phone scan will show a camera that only records to a memory card, one that's wired in, or one that's switched off. That's why looking by hand matters most, and why a lens finder and a thermal camera are worth having. A scan that finds nothing isn't an all-clear. Here's more on [cameras that don't use Wi-Fi](/news/can-you-detect-hidden-camera-without-wifi-memory-card/).",
         "## If you find a camera",
