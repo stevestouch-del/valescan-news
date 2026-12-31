@@ -2177,7 +2177,7 @@
     {
       "slug": "christmas-gift-hidden-tracker-airtag-how-to-check",
       "date": "2026-12-11",
-      "title": "Could a Christmas present hide a tracker? How to check gifts, bags and soft toys",
+      "title": "Hidden tracker in a Christmas present? How to check",
       "description": "Bluetooth trackers are smaller than a coin and easy to sew into a toy or slip into a bag lining. How to check a gift you weren't expecting, on iPhone or Android.",
       "kicker": "Bluetooth trackers",
       "h1": "How to check a Christmas gift for a hidden tracker",
@@ -2185,13 +2185,13 @@
       "paragraphs": [
         "Bluetooth trackers such as AirTags, Samsung SmartTags and Tiles are about the size of a large coin. They report their location through nearby phones, so anything you carry around becomes a way to follow you. Police and charities have warned for several years that they are being misused, and we've covered UK cases where tags were hidden in coat linings and under cars.",
         "Your phone helps first. An iPhone on iOS 14.5 or later warns you about an unknown AirTag travelling with you, and iOS 17.5 or later also covers compatible tags from other makers. Android 6.0 and later has unknown tracker alerts built in, and you can open Settings, then Safety & emergency, then Unknown tracker alerts and tap Scan now. Apple also says an AirTag that has been away from its owner for a while plays a sound when it's moved.",
-        "The catch with a gift is timing. If the tracker's owner lives with you, or the gift hasn't travelled with you yet, those alerts may not fire. A manual scan helps here. ValeScan's Bluetooth scan shows trackers and other Bluetooth devices nearby so you can bring the gift close and see if a new one appears. Tracker Watch then takes short Bluetooth snapshots while you're out and flags a device that keeps turning up in different places.",
+        "The catch with a gift is timing. If the tracker's owner lives with you, or the gift hasn't travelled with you yet, those alerts may not fire. A manual scan helps here. ValeScan's Bluetooth scan shows trackers and other Bluetooth devices nearby so you can bring the gift close and see if a new one appears. Tracker Watch then looks out for a tag that keeps turning up while you're out. On iPhone, it covers SmartTags, Tiles and other makes, and leaves AirTags to Apple's own alerts, so keep those switched on.",
         "Then check by hand. Squeeze soft toys and cushions for a hard coin-shaped lump, look for re-stitched seams, check bag linings, phone cases, keyrings, coat pockets and the base of anything with a removable panel. With an iPhone or an NFC-capable Android phone, holding the phone against a found AirTag shows its serial number and part of the owner's phone number or email. Screenshot that before you do anything else.",
         "If you find a tracker, don't confront the person who gave it to you. Photograph it where it is, keep the screenshot, and speak to the police or a domestic abuse service. Disabling it tells the owner something has changed, so if you're worried about your safety, get advice first."
       ],
       "takeaways": [
         "Make sure unknown tracker alerts are switched on: iPhone (Find My) and Android (Safety & emergency, Unknown tracker alerts).",
-        "Bring an unexpected gift close to your phone and run a Bluetooth scan. Use Tracker Watch over the next few days to see if a device keeps following you.",
+        "Bring an unexpected gift close to your phone and run a Bluetooth scan. Then keep your phone's own tracker alerts switched on.",
         "Squeeze soft toys and cushions, check seams, linings, keyrings and phone cases for a coin-sized lump.",
         "Found one? Tap it with your phone to see the serial number, screenshot it, and get advice before you disable it. Police: 999 in an emergency, 101 otherwise. National Stalking Helpline: 0808 802 0300.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
@@ -2539,7 +2539,7 @@
     {
       "slug": "uk-city-break-airbnb-hidden-camera-check-christmas-new-year",
       "date": "2026-12-11",
-      "title": "Booked a city-break Airbnb for Christmas or New Year? A 10-minute hidden camera check",
+      "title": "City-break Airbnb: a 10-minute hidden camera check",
       "description": "London, Edinburgh for Hogmanay, Manchester or Glasgow: short lets fill up over the holidays. Real UK cases, Airbnb's camera rules and a quick check when you arrive.",
       "kicker": "Hidden cameras",
       "h1": "Holiday short lets: check for hidden cameras when you arrive",
@@ -2547,13 +2547,13 @@
       "paragraphs": [
         "In Glasgow, a doctor who rented out part of his flat on Airbnb was jailed in 2025 for secretly filming 30 people. He was caught because a guest noticed that two air fresheners in the bathroom were aimed at the toilet and the shower. In Oxford, a woman travelling down from Edinburgh for work found a camera in the vent behind her hotel shower, pointing at the floor. The hotel said it was for maintenance; she reported it to police and was moved and refunded.",
         "Airbnb has banned indoor security cameras in all listings worldwide since April 2024, whatever their purpose. Doorbell and outdoor cameras are allowed only if they're disclosed before you book, and they must not look inside or into private outdoor areas. So any camera you find indoors breaks the rules.",
-        "A quick electronic check narrows down where to look. Join the property's Wi-Fi and run ValeScan's Wi-Fi check: it lists the devices on the network and flags camera-like ones, and on Android it also checks nearby hotspots for cameras broadcasting their own network. On both Android and iPhone, the Bluetooth scan and magnetic search help you pick out objects with electronics inside, and the guided room check takes you through the bedroom and bathroom in order.",
+        "A quick electronic check narrows down where to look. Join the property's Wi-Fi and run ValeScan's Wi-Fi check: it lists the devices on the network and flags camera-like ones, and on Android it also checks nearby hotspots for cameras broadcasting their own network. The guided room check takes you through the bedroom and bathroom in order. A camera that saves to a memory card won't show up on any of these. If there really is a camera, you need a lens finder and a thermal camera. The ones we suggest are on our [recommended kit page](/kit/), where the shop links are paid links.",
         "Then the physical check. Lights off and a slow torch sweep, looking for a pinpoint reflection. Look hard at anything aimed at the bed, shower or toilet, especially air fresheners, clocks, smoke alarms, USB chargers and vents. Duplicates are a clue: two smoke alarms in a small room, or a charger with nothing to charge.",
         "If you find something, don't confront the host. Photograph it, leave if you feel unsafe, and report it to the platform and the police."
       ],
       "takeaways": [
         "Indoor cameras are banned on Airbnb. Outdoor ones must be disclosed and must not look inside.",
-        "A Wi-Fi scan with ValeScan is the fastest way to spot connected cameras. On both phones, use Bluetooth, magnetic and the guided room check.",
+        "The Wi-Fi check looks for connected cameras. It can't see one that saves to a memory card, so look by hand too.",
         "Torch sweep, then check anything aimed at the bed, shower or toilet: air fresheners, clocks, smoke alarms, chargers and vents.",
         "Found one? Photograph it, leave if you need to, and report it to the platform and the police.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
@@ -3777,13 +3777,13 @@
         "In the Tennessee case, the aquarium said its security footage showed no one had contact with the child, and police were still investigating when the story was reported. It shows how easily a small tag can end up in a pocket or bag in a crowd. In the UK, trackers in children's belongings come up most often in separations, where one parent tracks the other through the child's things.",
         "The alerts. Children often don't have their own phone, or have one without tracker alerts switched on. Make sure any phone your child carries is up to date: iPhones warn about unknown AirTags and, from iOS 17.5, compatible tags; Android 6.0 and later has unknown tracker alerts. If your child has no phone, the alerts may land on yours instead when you're together, or not at all.",
         "The hand check. Go through school bags, PE kits, coat pockets and hoods, lunch boxes, soft toys and tablet cases. Feel for a coin-sized lump, look for re-stitched seams and check inside zipped linings.",
-        "The phone check. ValeScan's Bluetooth scan shows trackers nearby, so you can hold your phone near the bag and coat and see if a tag appears. Tracker Watch, run on your phone during a day out together, flags a device that keeps turning up in different places.",
+        "The phone check. ValeScan's Bluetooth scan shows trackers nearby, so you can hold your phone near the bag and coat and see if a tag appears. If one does, take the bag into another room and look again to see if it goes with it.",
         "If you find a tag, don't let your child throw it away. Hold your phone against it to see the serial number, photograph it, and report it to the police. If it's linked to a custody dispute, tell your solicitor too."
       ],
       "takeaways": [
         "Check school bags, coats, PE kits, lunch boxes, soft toys and tablet cases for a coin-sized lump.",
         "Make sure tracker alerts are on any phone your child carries.",
-        "Use ValeScan's Bluetooth scan near their things and Tracker Watch on days out.",
+        "Use ValeScan's free Quick Sweep near their things, away from your own tags.",
         "Found one? Keep it, screenshot its serial number and report it to the police.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
@@ -4667,7 +4667,7 @@
     {
       "slug": "christmas-domestic-abuse-tech-tracking-warning-signs",
       "date": "2026-12-13",
-      "title": "Christmas, domestic abuse and tracking: the warning signs and where to get help",
+      "title": "Domestic abuse and tracking: warning signs and where to go",
       "description": "Police in Northern Ireland took 1,407 domestic abuse calls over last Christmas and New Year. How trackers and hidden devices feature, and quiet ways to check.",
       "kicker": "Personal safety",
       "h1": "Tracking and control over the festive period",
@@ -4676,13 +4676,13 @@
         "The Police Service of Northern Ireland received 1,407 domestic abuse calls between 20 December 2025 and 2 January 2026, up from 1,290 a year earlier. Its busiest days were New Year's Day, Christmas Day and 27 December. Charities across the UK report the same pattern.",
         "Refuge has warned that tech abuse is rising fast: referrals to its specialist team rose 62% in the first nine months of 2025, and hidden cameras and microphones now feature in most of its cases. Trackers on cars and in bags, shared location settings and smart home devices are all used to monitor where someone goes and what they say.",
         "Warning signs include a partner or ex who always knows where you've been, repeats things you said in private, or turns up where you didn't tell them you'd be. Gifts of gadgets, phones or bags can also be a way to get a tracker into your life.",
-        "Quiet checks: on iPhone, Safety Check shows who can see your location. Unknown tracker alerts on iPhone and Android warn about AirTags and compatible tags. ValeScan's Bluetooth scan can check a bag or car on demand, and Tracker Watch builds a log of any device that keeps following you, with a PDF you can give police. Think about where the person might see your phone before you install anything, and keep your phone locked.",
+        "Quiet checks: on iPhone, Safety Check shows who can see your location. Unknown tracker alerts on iPhone and Android warn about AirTags and compatible tags. ValeScan's Bluetooth scan can check a bag or car on demand, and Tracker Watch looks out for a tag that keeps turning up. On iPhone, Tracker Watch covers SmartTags, Tiles and other makes, and leaves AirTags to Apple's own alerts, so keep those switched on. Think about where the person might see your phone before you install anything, and keep your phone locked.",
         "You don't have to wait until after Christmas to get help. The National Domestic Abuse Helpline (0808 2000 247) is free and open 24 hours. In an emergency call 999; if you can't speak, press 55 when prompted on a mobile."
       ],
       "takeaways": [
         "Domestic abuse calls rise over Christmas and New Year, and tech is increasingly part of the abuse.",
         "Warning signs: someone always knows where you've been or what you said in private.",
-        "Quiet checks: iPhone Safety Check, tracker alerts, a ValeScan Bluetooth scan and Tracker Watch log.",
+        "Quiet checks: iPhone Safety Check, tracker alerts, and a ValeScan Bluetooth scan.",
         "Help: National Domestic Abuse Helpline 0808 2000 247 (24 hours). Emergency: 999, then 55 if you can't speak.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
@@ -6116,7 +6116,7 @@
     {
       "slug": "stalking-protection-orders-new-court-powers-uk-explained",
       "date": "2026-12-21",
-      "title": "Stalking protection orders: what the new court powers mean for victims",
+      "title": "Stalking protection orders: the new court powers explained",
       "description": "Since 26 November 2026, courts in England and Wales can impose stalking protection orders directly, even without a conviction. What changed, and what it means if you have been tracked.",
       "kicker": "Law",
       "h1": "New stalking protection order powers, explained",
@@ -6165,7 +6165,7 @@
     {
       "slug": "ucl-study-spy-device-detectors-miss-most-hidden-devices",
       "date": "2026-12-22",
-      "title": "UCL study: consumer spy device detectors missed most hidden devices",
+      "title": "Do bug detectors work? UCL study found most devices missed",
       "description": "Researchers at UCL tested 19 consumer bug and camera detectors. People using them still missed 58.8% of hidden devices. What the study found, and how to check properly.",
       "kicker": "Research",
       "h1": "Do bug detectors work? What a 2026 UCL study found",
@@ -6834,33 +6834,39 @@
     {
       "slug": "what-does-a-gps-tracker-look-like",
       "date": "2026-12-20",
-      "title": "What does a GPS tracker look like? Shapes, sizes and hiding spots",
-      "description": "Most car trackers are a small black box with a magnet, a plug-in unit in the diagnostic port, a wired module behind the dash, or a coin-sized tag like an AirTag. Here's how to spot each one.",
+      "updated": "2026-12-31",
+      "title": "What does a GPS tracker look like? How to spot one",
+      "description": "A small black box with a magnet, a plug under the dashboard, a wired-in module, or a coin-sized tag. What each one looks like and where it goes on a car.",
       "kicker": "Car trackers",
       "h1": "What does a GPS tracker look like?",
-      "intro": "Most trackers found on cars fall into four types: a small black box stuck on with a magnet, a plug-in unit in the car's diagnostic (OBD) port, a module wired into the car's power, or a coin-sized Bluetooth tag such as an AirTag. None of them looks dramatic. Usually it's a plain plastic shape that simply doesn't belong there.",
+      "intro": "Most of the ones found on cars are one of four things: a plain black box held on by a magnet, a plug in the socket under the dashboard, a small box wired into the car, or a coin-sized tag such as an AirTag. None of them looks like anything much. You're looking for a bit of plastic that doesn't belong.",
       "paragraphs": [
-        "The magnetic box. This is the type most people picture. Motoring guides describe it as a small box roughly 8 to 10 cm long, about 5 cm wide and about 2.5 cm thick, with one magnetic side so it sticks to bare metal. It runs on its own battery, so there are no wires, and some have a small light or antenna. Expect it to be dirty if it's been under a car for a while. In one Kent case, a box held on by magnets under a car was found flashing and beeping when a garage opened it. Common spots are wheel arches (often behind the plastic liners), inside bumpers where there's room, the underside, and the boot and spare-wheel well.",
-        "Plug-in and wired trackers. An OBD tracker is a small plastic block plugged into the diagnostic port under the driver's side of the dashboard; it's powered by the car, so it never needs charging, but it's one of the easier ones to see because the port is in the open. Hardwired trackers are small modules tapped into the car's wiring, usually somewhere under the dash. Tell-tale signs are wiring that looks newer or neater than the rest, loose or scuffed trim panels, and a battery that drains faster than it used to. None of those signs proves a tracker on its own; they just tell you where to look harder.",
-        "Tags like AirTags, SmartTags and Tiles. These aren't true GPS trackers, but they're cheap and widely misused to follow cars. Apple's current AirTag is a disc about 32 mm across and 8 mm thick, weighing under 12 g, so it hides easily. The RAC has reported car criminals using tags \"as small as a coin\", and advises checking wheel arches, fuel caps and roof linings. They work by being picked up by nearby phones, which is why your own phone can often detect them too.",
-        "What a phone can and can't spot. A Bluetooth scan can pick up tags like AirTags while they're switched on and nearby. Your phone's magnetic sensor can help point to a magnet-mounted box at very close range. But a GPS tracker that only uses mobile data, a wired module, or anything switched off won't show up in a phone scan, so the physical search still matters. ValeScan, the tracker and camera check built by a counter-surveillance professional, is honest about those limits, with no ads, no account and no weekly subscription trap.",
-        "Doing the check in ValeScan. Open Check my vehicle and choose Guided Search (10 to 20 minutes) or the shorter Quick Search (3 to 5 minutes). The guided check starts outside with a walk-around, then the External physical search step takes you through six areas: wheel arches, front and rear bumpers, accessible underside edges, engine bay boundaries, the boot exterior and spare-wheel area, and recently disturbed exterior trim. Each area lists what to look for (extra wiring, non-standard sensors or modules, fresh marks or tool damage, unusual fittings or brackets), has a torch button and example images, and lets you mark it Checked or Flag for review. Then run the Bluetooth Scan: it lists nearby devices as known or unknown, can tag something like an unidentified Apple Find My accessory as a tracker indicator, and Start Active Hunt uses live signal strength to help you close in on it. Park safely first and never look underneath a car that isn't secure or is near traffic."
+        "## The black box with a magnet",
+        "The one most people picture. Motoring site YourMechanic describes it as about 3 to 4 inches long, 2 inches wide and an inch thick, with a magnetic side, and sometimes a light or an aerial. There are smaller ones too. If it's been under a car for a while it'll be filthy, so feel for it as well. Try the wheel arches, behind the bumpers, along the sills and in the spare-wheel well.",
+        "## The plug under the dashboard",
+        "A small block in the diagnostic socket, usually below the steering wheel on the driver's side. It runs off the car, so it never needs charging. It could be from your insurer or your employer, so check before you worry. More on [trackers in the diagnostic port](/news/obd-port-gps-tracker-what-it-looks-like-how-to-check/).",
+        "## The one that's wired in",
+        "A small box spliced into the car's wiring, normally under or behind the dashboard. Look for wires that are newer than the rest, fresh tape or cable ties, and trim that's scuffed or doesn't sit flush. Don't pull anything out. Here's [how to check for a wired tracker](/news/how-to-tell-if-your-car-has-a-hardwired-tracker/).",
+        "## The coin-sized tag",
+        "AirTags, SmartTags and Tiles. An AirTag is a white and silver disc about 32 mm across and 8 mm thick. They're not really GPS trackers, because they rely on other people's phones to say where they are, but they're cheap and easy to hide. They may be in a magnetic case, a bit of tape or a small bag.",
+        "## Things that aren't trackers",
+        "Parking sensors, tyre pressure sensors, dashcam and alarm boxes, and the car's own modules. If it's bolted on neatly, has a part number and matches the other side of the car, it's probably meant to be there. Not sure? Photograph it and ask a garage.",
+        "## What your phone can find",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is free and looks for the coin-sized tags, and the guided car check takes you round each place in order. SIM trackers are trickier. The magnet check can help, but look by hand too.",
+        "## If you find one",
+        "Photograph it and leave it where it is. If you feel in danger, go somewhere public and call 999. Otherwise it's 101, or the National Stalking Helpline on 0808 802 0300."
       ],
       "takeaways": [
-        "Look for a plain box with a magnet in the wheel arches, bumpers, underside and spare-wheel well, and check the OBD port under the driver's side of the dashboard for anything plugged in.",
-        "Under the dash, look for wiring that looks newer than the rest and loose or scuffed panels.",
-        "Run a Bluetooth scan for AirTag-style tags, but remember a phone can't see mobile-data-only GPS trackers, wired units or anything switched off.",
-        "If you find something, photograph it in place and don't remove it. Get somewhere safe and report it to the police on 101, or call 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
-        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download."
+        "Look for a plain box with a magnet: wheel arches, bumpers, sills and spare-wheel well.",
+        "Check the socket under the dashboard, and look for wiring that's newer than the rest.",
+        "Coin-sized tags can be anywhere. Your phone can help you find those.",
+        "Found one? Photograph it, leave it in place, and call 101, or 999 in danger.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
           "name": "YourMechanic: How to find a GPS tracker in your vehicle",
           "url": "https://www.yourmechanic.com/article/how-to-find-a-tracker-hidden-in-your-car"
-        },
-        {
-          "name": "Jalopnik: How to find a hidden tracking device on your car",
-          "url": "https://jalopnik.com/2164721/how-to-find-hidden-tracking-device-car/"
         },
         {
           "name": "Apple Support: AirTag (2nd generation) technical specifications",
@@ -6869,16 +6875,12 @@
         {
           "name": "RAC: Car criminals using cheap tracking devices to target drivers",
           "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
-        },
-        {
-          "name": "Kent Online: Woman finds tracker device placed on her car",
-          "url": "https://www.kentonline.co.uk/medway/news/woman-finds-tracker-device-placed-on-prized-audi-268002/"
         }
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection",
-        "gps-tracker-detector-app"
+        "how-to-find-a-tracker-on-your-car-step-by-step",
+        "obd-port-gps-tracker-what-it-looks-like-how-to-check"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1730461747788-ced66cb36434",
@@ -6951,7 +6953,7 @@
     {
       "slug": "how-cheap-are-bluetooth-trackers-now-under-2-pounds",
       "date": "2026-12-21",
-      "title": "Bluetooth trackers now cost under £2. Here's what that means for you",
+      "title": "Bluetooth trackers now cost under £2: what that means",
       "description": "Find My tracker tags now sell for under £2 each online and about £2.50 each in Amazon four-packs. What that means for vans, cars, caravans and personal safety, and how to check.",
       "kicker": "Bluetooth trackers",
       "h1": "How cheap are Bluetooth trackers now?",
@@ -7007,43 +7009,49 @@
     {
       "slug": "how-to-find-a-hidden-airtag-car-bag-coat",
       "date": "2026-12-22",
+      "updated": "2026-12-31",
       "title": "How to find a hidden AirTag in your car, bag or coat",
-      "description": "Make it play a sound if your phone lets you, follow the Bluetooth signal, then search by hand. Here's where a hidden AirTag tends to be in a car, bag or coat, and what to do if you find one.",
+      "description": "Make it play a sound if you can, follow its Bluetooth signal, then search by hand. Where AirTags get hidden in cars, bags and coats, and what to do next.",
       "kicker": "AirTags",
       "h1": "How do you find a hidden AirTag?",
-      "intro": "Use your phone to get close, then your hands to finish the job. If your phone has shown a tracker alert, open it and tap Play Sound. If there's no alert or no sound, run a Bluetooth scan, move towards the strongest signal, then check pockets, linings, seats, wheel arches and bumpers one at a time.",
+      "intro": "Use your phone to get close, then your hands to finish the job. If your phone has shown an alert, open it and tap Play Sound. If there's no alert or no sound, follow the Bluetooth signal to where it's strongest, then feel through pockets, linings, seats, wheel arches and bumpers one at a time.",
       "paragraphs": [
-        "Start with what your phone can already do. On an iPhone, open the \"AirTag Found Moving With You\" alert, tap Continue, then Play Sound. If your iPhone supports Find Nearby, it shows the distance and direction to the tag. You can look back at past alerts in the Find My app under Items, then Items Detected With You. On Android 6.0 or later, go to Settings, Safety & emergency, Unknown tracker alerts, then Scan now; it takes about 10 seconds. If a tracker shows up, Play sound makes it chime, and Google says the owner isn't told. If the sound option is missing, Apple says the tag may have left, may be near its owner, or may have changed its identifier overnight. No alert doesn't prove there's no tag: alerts only come once a tag away from its owner has been moving with you for a while.",
-        "Where to look in a bag or coat. An AirTag is a smooth disc about 32 mm across and 8 mm thick, roughly the size of a large coin but thicker. Empty the bag completely, then feel it rather than just looking. Go through every pocket and compartment, including the ones you never use, and press along the lining and base for a hard, round lump. Look for a small slit or stitching that doesn't match. With a coat, check inside pockets, the hood and collar, then run the lining and hem between your fingers. Check anything you've borrowed or been given recently too.",
-        "Where to look in a car. Start inside: under and behind the seats, the gaps between cushions, under the floor mats, the glovebox, door pockets, the boot floor and the spare-wheel well. Then go outside with a torch: wheel arches, behind the bumpers and the fuel flap. The RAC also mentions roof linings. A tag might be taped or wrapped in something, so look for fresh tape, glue or a small bundle as well as a white disc. Park somewhere safe and well lit, and never reach under a car that isn't secure or is near traffic.",
-        "Doing the check in ValeScan. ValeScan, the tracker and camera check built by a counter-surveillance professional, can help you narrow it down. Move your own tags and earbuds away first, then open Bluetooth Scan. Nearby devices appear in a list marked known or unknown, and a possible tag can show as \"Apple Find My accessory\" with the label Tracker indicator. Tap it to see its signal strength, then choose Start Active Hunt. Move slowly: the dial rises as the signal gets stronger, and when you're very close it tells you to sweep the phone slowly over surfaces. For a car, open Check my vehicle and pick Guided Search (10 to 20 minutes) or Quick Search (3 to 5 minutes). The guided check takes you through areas inside and out, and you can mark each one as checked or flag it for review. Signal strength is a guide, not a distance, because metal and bodies get in the way.",
-        "What a phone scan can miss. It can only pick up a tag that's switched on, in range and sending a signal. A tag that's still near its owner may not be flagged as a tracker, a flat battery means no signal, and a tag with its speaker removed won't chime. A GPS tracker that only uses mobile data won't show up in a Bluetooth scan at all, which is why the hand search matters. An unknown Apple device in the list isn't proof of anything either, as it could be a neighbour's keys or a passer-by's earbuds. Try again somewhere quieter and see if the same one is still with you. ValeScan is honest about those limits, with no ads, no account and no weekly subscription trap.",
-        "What to do if you find one. Stop and photograph it exactly where it is, and don't remove it. If you can reach it safely, hold the top of an iPhone, or any phone with NFC, near its white side and tap the notification. You'll see the serial number and the last four digits of the owner's phone number, so take a screenshot. It may be innocent, such as a family member's tag in a shared car. If it isn't, get somewhere safe and public before you do anything else. Disabling the tag stops the owner getting updates, which may also tell them you've found it, so get advice first if you're worried about someone you know. Report it to the police on 101; they can work with Apple using the serial number. The National Stalking Helpline is on 0808 802 0300. If you're in danger, call 999."
+        "## Start with what your phone can do",
+        "On iPhone, open the alert, tap Continue, then Play Sound. If it offers Find Nearby, that shows distance and direction. To see an old alert again, open Find My, tap Items and look for the items detected with you.",
+        "On Android 6 or later, go to Settings, Safety & emergency, Unknown tracker alerts, and tap Scan now. It takes about ten seconds. Google says the owner isn't told when you make a tag play a sound.",
+        "No alert doesn't prove there's no AirTag. Alerts only come once it's been moving with you, away from its owner.",
+        "## Follow the signal",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Put your own tags and earbuds in another room first. Quick Sweep is free and looks for AirTags, SmartTags and Tiles near you, and Active Hunt gets warmer as you move closer to one. Take a step, wait a few seconds and compare, because metal and bodies get in the way. Here's [how to do it properly](/news/how-to-find-a-tracker-using-bluetooth-signal-strength/).",
+        "## In a bag or coat",
+        "An AirTag is a smooth disc about 32 mm across and 8 mm thick, so feel for it, don't just look. Empty everything out. Go through every pocket, including the ones you never use, then press along the lining and base. On a coat, do the hood, collar and hem. Look for a slit, or stitching that doesn't match.",
+        "## In a car",
+        "Inside: under and behind the seats, the gaps between cushions, under the mats, the glovebox, door pockets, boot floor and spare-wheel well. Outside, with a torch: wheel arches, behind the bumpers, round the number plates and the fuel flap. The RAC reported one hidden in a roof lining. Look for fresh tape, glue or a small wrapped bundle as well as a white disc.",
+        "Park somewhere well lit and away from traffic, and never get under a car on a jack.",
+        "## If you find nothing",
+        "Go somewhere quieter and look again. If the signal's gone, it was probably a neighbour or somebody walking past. If it's still there, it's with you. And remember that a phone can't pick up an AirTag with a flat battery, or a tracker that uses a SIM card. For those, do the [full car check](/news/how-to-find-a-tracker-on-your-car-step-by-step/).",
+        "## If you find one",
+        "Photograph it where it is. Hold the top of your phone near the white side and tap what pops up, then screenshot the serial number and the last four digits of the owner's number. It may be innocent, such as a family member's tag in a shared car.",
+        "If it isn't, leave it in place and don't go straight home. Switching it off tells the owner you've found it, so get advice first. Call the police on 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300."
       ],
       "takeaways": [
-        "Try the alert first: Play Sound or Find Nearby on iPhone, or Scan now under Unknown tracker alerts on Android.",
-        "No sound? Use a Bluetooth scan and move slowly towards the strongest signal, with your own tags and earbuds out of the way.",
-        "In a bag or coat, empty it and feel the pockets, lining, base, hood and hem for a hard disc about 32 mm across.",
-        "In a car, check seats, mats, glovebox, boot and spare-wheel well, then wheel arches, bumpers and fuel flap.",
-        "If you find one, photograph it in place, don't remove it, get somewhere safe and call 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
-        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download."
+        "Try Play Sound or Find Nearby on iPhone, or Scan now on Android.",
+        "No sound? Follow the Bluetooth signal, with your own tags and earbuds out of the way.",
+        "Then feel for a hard disc about 32 mm across: linings, hoods, seats, spare-wheel well, wheel arches, bumpers.",
+        "Found one? Photograph it, leave it in place, and call 101, or 999 in danger.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "Apple Support: What to do if you get an alert that an AirTag is with you",
-          "url": "https://support.apple.com/en-us/119874"
+          "name": "Apple Support: What to do if you get an alert that an AirTag or tracker is with you",
+          "url": "https://support.apple.com/en-gb/119874"
         },
         {
-          "name": "Google: Find unknown trackers on Android",
+          "name": "Google Android Help: Find unknown trackers",
           "url": "https://support.google.com/android/answer/13658562?hl=en"
         },
         {
           "name": "Apple Support: AirTag technical specifications",
           "url": "https://support.apple.com/en-gb/126203"
-        },
-        {
-          "name": "Fast Company: How to know if you're being stalked with an AirTag",
-          "url": "https://www.fastcompany.com/90789854/how-to-know-if-youre-being-stalked-with-an-airtag"
         },
         {
           "name": "RAC: Car criminals using cheap tracking devices to target drivers",
@@ -7052,7 +7060,8 @@
       ],
       "relatedGuides": [
         "airtag-tracker-detection",
-        "check-car-for-gps-tracker"
+        "how-to-find-a-tracker-using-bluetooth-signal-strength",
+        "how-to-find-out-who-owns-an-airtag"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1575032617751-6ddec2089882",
@@ -7064,7 +7073,7 @@
     {
       "slug": "how-to-tell-if-your-car-has-a-hardwired-tracker",
       "date": "2026-12-23",
-      "title": "How to tell if your car has a hardwired tracker: signs and checks",
+      "title": "How to tell if your car has a hardwired tracker",
       "description": "Look for wiring that doesn't match the rest, an extra box under the dash or near the fuse box, and a battery that keeps going flat. A phone scan usually can't see a wired tracker.",
       "kicker": "Car trackers",
       "h1": "How can you tell if your car has a hardwired tracker?",
@@ -7122,24 +7131,33 @@
     {
       "slug": "how-to-find-out-who-owns-an-airtag",
       "date": "2026-12-24",
-      "title": "How to find out who owns an AirTag you've found: what you can see",
-      "description": "Hold a phone against the AirTag's white side to see its serial number and the last four digits of the owner's phone number. The full details are only for the police to request.",
+      "updated": "2026-12-31",
+      "title": "How to find out who owns an AirTag you've found",
+      "description": "Hold your phone to the white side to see its serial number and the last four digits of the owner's number. What that tells you, and what only the police can get.",
       "kicker": "AirTags",
       "h1": "How do you find out who owns an AirTag?",
-      "intro": "Hold the top of an iPhone, or any phone with NFC, against the white side of the AirTag and tap the notification that appears. You'll see its serial number and the last four digits of the phone number it's registered to, plus a contact message if the owner has marked it as lost. You won't see a name. Apple can give the account details to the police, but it needs a valid legal request.",
+      "intro": "Hold the top of your phone against the white side and tap the notification that appears. You'll see its serial number and the last four digits of the owner's phone number, plus a message if they've marked it as lost. You won't see a name. Only the police can ask Apple for that.",
       "paragraphs": [
-        "How to read an AirTag, step by step. You need the tag itself, not just an alert about it. If it's hidden somewhere, such as under a car, photograph it exactly where it is before you touch it. Then hold the top of your phone close to the white side until a notification appears, and tap it. It opens a web page showing the serial number and the last four digits of the owner's phone number. Some may show a partly hidden email address instead. You don't need an iPhone or an app for this, just a phone with NFC, the same technology used for contactless payments. If nothing happens on Android, check that NFC is switched on in your settings. Take a screenshot of the page straight away.",
-        "What those details can tell you. Four digits won't identify a stranger, but they can be enough to recognise someone you know. Compare them with your contacts, including old numbers for family, an ex, a housemate or a colleague. If they match, it could still be innocent: a tag on borrowed keys, in a shared car or left in a second-hand bag. Apple says borrowed keys are one of the harmless reasons people get alerts. If they don't match anyone, that doesn't prove much either, because people change numbers and have more than one. If the page has a lost message, the owner is asking for it back, and you can use the contact details they've left.",
-        "What the serial number can and can't do. Apple says every AirTag has its own serial number, and that a paired one is linked to an Apple account. It also says it can provide those account details in response to a subpoena or a valid request from law enforcement. That makes the serial number useful to the police, but it won't get you a name yourself. Be wary of any website or service that says it can look up the owner for a fee. The number is also printed inside, under the battery, but if you think the tag was hidden on purpose, leave it closed and use the phone method. That means less handling of something that could be evidence.",
-        "Doing the check in ValeScan. If your phone has warned you about a tag but you can't find it, you'll need to track it down before you can read it. ValeScan, the tracker and camera check built by a counter-surveillance professional, can help you narrow down the spot. Move your own tags and earbuds away, then open Bluetooth Scan. Nearby devices are listed as known or unknown, and a possible tag can show as \"Apple Find My accessory\" with the label Tracker indicator. Tap it to see its signal strength, then choose Start Active Hunt and move slowly. The dial climbs as the signal gets stronger, and when you're very close it tells you to sweep the phone slowly over surfaces. If you can't find it this time, Add to watchlist can alert you if that device is seen again. ValeScan can't tell you who owns a tag. It also can't pick up a tag with a flat battery, a wired device or a GPS tracker that only uses mobile data. It's honest about those limits, with no ads, no account and no weekly subscription trap.",
-        "What to do if you don't recognise the owner. Get somewhere safe and public first if you're worried. Keep your photos, the screenshot of the owner page and a screenshot of any alert with its map, and note the date, time and place. Don't remove or disable the tag before you've thought about it. Disabling stops the owner getting location updates, which may tell them you've found it, and Google warns that some trackers are reset when they're turned off, so police can't find out who owns them. Don't confront anyone you suspect. Report it to the police on 101 and give them the serial number. The National Stalking Helpline is on 0808 802 0300 and can talk it through with you. If you're in danger, call 999."
+        "## How to read it",
+        "If it's hidden somewhere, photograph it before you touch it. Then hold the top of your phone close to the white side. It works with an iPhone or any phone with NFC, the thing you use for contactless payments, and you don't need an app. Nothing happening on Android? Check NFC is switched on. Screenshot the page straight away.",
+        "You need the AirTag in your hand for this. An alert on its own won't show you the owner. If you haven't found it yet, start with [how to find a hidden AirTag](/news/how-to-find-a-hidden-airtag-car-bag-coat/).",
+        "## Four digits can be enough",
+        "They won't identify a stranger, but they may match somebody you know. Search your contacts for them, including old numbers for family, an ex, a housemate or a colleague. A match can still be innocent, such as borrowed keys or a shared car. And no match doesn't prove it's a stranger, because people change numbers.",
+        "## What the serial number is for",
+        "Apple says every AirTag has its own, linked to an Apple account once it's set up, and that it can give the account details to the police when they make a valid request. It won't get you a name yourself. Don't pay any website that says it can look one up.",
+        "The number is also printed inside, under the battery. If you think it was hidden on purpose, leave it closed and use your phone.",
+        "## If the owner's lost it",
+        "The page will have a message and a way to contact them. If there's nothing there and it was in a café or on a bus, hand it in like any other lost property.",
+        "## If you don't recognise the owner",
+        "Leave it where it is and don't switch it off until you've had advice, because the owner can tell. Don't have it out with anybody you suspect. If you feel in danger, go somewhere public and call 999. Otherwise it's 101, or the National Stalking Helpline on 0808 802 0300. Give them the serial number and your screenshots.",
+        "Then check there isn't another. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is free and looks for AirTags, SmartTags and Tiles near you, and Active Hunt gets warmer as you move closer to one. It can't tell you who owns one."
       ],
       "takeaways": [
-        "Hold the top of an iPhone or NFC phone against the AirTag's white side, tap the notification and screenshot the page.",
-        "Compare the last four digits with your contacts, including old numbers. Think about shared cars, borrowed keys and second-hand bags too.",
-        "Don't pay anyone who says they can look up an owner from the serial number. Give the number to the police, who can ask Apple.",
-        "If you think it was hidden on purpose, photograph it in place, don't remove it, get somewhere safe and call 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
-        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download."
+        "Hold your phone to the white side, tap what pops up, and screenshot the page.",
+        "Search your contacts for the last four digits, including old numbers.",
+        "Only the police can get a name from Apple. Don't pay a lookup website.",
+        "Don't recognise it? Leave it in place and call 101, or 999 in danger.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
@@ -7165,7 +7183,8 @@
       ],
       "relatedGuides": [
         "airtag-tracker-detection",
-        "check-car-for-gps-tracker"
+        "how-to-find-a-hidden-airtag-car-bag-coat",
+        "how-to-disable-an-airtag-tracking-you"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1621850855048-bd71d9326223",
@@ -7508,7 +7527,7 @@
     {
       "slug": "how-to-test-a-tracker-or-hidden-camera-detector-app-before-you-pay",
       "date": "2026-12-27",
-      "title": "How to test a tracker or hidden camera detector app before you pay",
+      "title": "How to test a detector app before you pay for it",
       "description": "Three fair tests you can do at home in ten minutes, one common test that gives the wrong answer, and what to check before you start a free trial.",
       "kicker": "App checks",
       "h1": "How to test a detector app before you pay for it",
@@ -7516,7 +7535,7 @@
       "paragraphs": [
         "Test one: something with Bluetooth. Ask a friend or someone at home to lend you a gadget that is switched on and not connected to a phone, such as a fitness band or wireless headphones in pairing mode. Run the app's Bluetooth scan and see if it appears. Then have them hide it in another room. A good app shows the signal getting stronger as you get closer. Expect it to jump about a bit, because walls and bodies get in the way.",
         "Test two: a tag, such as an AirTag. Borrow one if you can, and leave its owner's phone out of the way. Look for it in a manual scan and don't wait for an automatic alert. Those alerts are designed for a tag that is away from its owner and moving with you over time, so silence after five minutes on the sofa doesn't mean the app has failed.",
-        "Test three: a Wi-Fi camera you own. A Wi-Fi baby monitor, video doorbell or indoor camera on your home Wi-Fi will do. Connect your phone to the same network and see if the app lists it as something worth a look. Do this on Android if you can. Apple limits what iPhone apps can see on a Wi-Fi network, so be wary of an iPhone app that promises to find every camera.",
+        "Test three: a Wi-Fi camera you own. A Wi-Fi baby monitor, video doorbell or indoor camera on your home Wi-Fi will do. Connect your phone to the same network and see if the app lists it as something worth a look. On iPhone, say yes when the app asks to find devices on your local network, or it won't see anything. Be wary of any app that promises to find every camera.",
         "The test that catches people out. Many people open the camera on a tablet or a second phone and expect the detector to spot it. It usually won't, and that isn't a fair test. The tablet isn't sending its picture anywhere, so there is no camera signal to find. The same limit applies to a real hidden camera that only saves to a memory card. No phone app can pick that up by radio, so you still need to look with your own eyes and a torch.",
         "Signs you should walk away. The app finds something alarming in every room, or gives a danger score with no explanation. It won't show you a single result until you pay. It never tells you what it can't find. In a 2026 study by University College London, people using detectors on sale to the public still missed 58.8% of the hidden devices. Tracker detection apps did better, missing 27.6%.",
         "Before you start a free trial. Check the price after the trial and whether it is weekly, monthly or yearly. A small weekly price adds up quickly over a year. On an Apple device, cancel at least 24 hours before the trial ends or you may be charged. On Android, deleting the app doesn't cancel the subscription. You need to cancel it in Google Play.",
@@ -7562,26 +7581,34 @@
     {
       "slug": "why-is-an-airtag-beeping-near-me",
       "date": "2026-12-25",
-      "title": "Why is an AirTag beeping near me? What the sound means, what to do",
-      "description": "An AirTag usually beeps because it's been away from its owner for a while and has just been moved. If it isn't yours, find it, check it and work out why it's there.",
+      "updated": "2026-12-31",
+      "title": "Why is an AirTag beeping near me? What it means",
+      "description": "It's usually been away from its owner for a while and has just been moved. How to find it, whether it's yours or a stranger's, and what to do next.",
       "kicker": "AirTags",
       "h1": "Why is an AirTag beeping near me?",
-      "intro": "Most often, it's because the AirTag has been away from its owner for a while and someone has just moved it. Apple built that sound in to warn people nearby. If it's your own tag, there's usually an ordinary reason. If you don't recognise it, find it, see what it can tell you, then decide whether it's lost property or something to report.",
+      "intro": "Usually because it's been away from its owner for a while and somebody has just moved it. Apple built that in to warn people nearby. If it's your own, there's normally a dull reason. If it isn't, find it, see what it tells you, and then decide whether it's lost property or something to report.",
       "paragraphs": [
-        "What the beeping can mean. Apple says an AirTag that's been separated from its owner for a period of time makes a sound when it's moved. It doesn't give an exact time on its support pages. When it changed the setting in 2021, MacRumors reported a random point between eight and 24 hours, down from three days. The owner can also make a tag play a sound while looking for something they've lost. So can you, from an alert on your phone about an unknown tag. AirTags also chime when they're being set up and when a new battery goes in.",
-        "If it's your own AirTag. This often happens with a tag on something you left at home, or on keys you've lent to someone, because it's been away from your iPhone and then been moved. Check it's still listed under Items in the Find My app and that Bluetooth is on. Look at the battery too. Apple says your iPhone shows a notification when it's low, and Low Battery appears under the tag's name in Find My. Some tech guides say a weak battery can cause random beeps as well. It takes a CR2032 coin battery, and Apple warns that some with a bitter coating might not work. Keep coin batteries well away from small children.",
-        "If it isn't yours. First, think about whose it could be. A tag on borrowed keys, in a shared car or in a second-hand bag can beep for perfectly harmless reasons. Then search where the sound came from: bag pockets and linings, coat pockets, under car seats, the boot, the wheel arches and behind the bumpers. The sound can be short, so moving the bag or coat again may help. If your iPhone shows an alert, tap it, then Continue and Play Sound. On Android, open Settings, then Safety & emergency, then Unknown tracker alerts, and run a manual scan. Google says it takes about 10 seconds. Once you have the tag, hold the top of an iPhone or any phone with NFC near its white side. A web page shows its serial number, the last four digits of the owner's phone number and a message if it's been marked as lost.",
-        "Doing the check in ValeScan. If the beeping has stopped and you still can't find it, ValeScan, the tracker and camera check built by a counter-surveillance professional, can help you narrow down the spot on Android or iPhone. Move your own tags and earbuds away, then open Bluetooth Scan. Nearby devices are listed as known or unknown, and a possible tag can show as \"Apple Find My accessory\" with the label Tracker indicator. Tap it, choose Start Active Hunt and move slowly. The dial climbs as the signal gets stronger, and when you're very close it tells you to sweep the phone slowly over surfaces. If you lose it, Add to watchlist can alert you if that device is seen again.",
-        "What a phone scan can't tell you. It can't say who owns a tag or why it's there, and in a busy place the tag it shows may belong to someone walking past. It also won't pick up a tag with a flat battery, a wired device or a GPS tracker that only uses mobile data. Silence isn't proof either, as some tags have had their speaker disabled. ValeScan is honest about those limits, with no ads, no account and no weekly subscription trap.",
-        "What to do if you think it was hidden on purpose. Get somewhere safe and public first. Photograph the tag exactly where it is, don't remove it, and take screenshots of any alert, map and owner page. Note the date, time and place. Disabling a tag stops the owner getting location updates, which may tell them you've found it. Don't confront anyone you suspect. Report it to the police on 101 and give them the serial number, because Apple can work with them on it. The National Stalking Helpline is on 0808 802 0300. If you're in danger, call 999."
+        "## What sets it off",
+        "Being moved after a spell away from its owner. Apple doesn't say how long. When it changed the setting in 2021, MacRumors reported a random point between eight and 24 hours. The owner can also make it play a sound when they've lost something, and so can you, from an alert on your phone. It chimes when somebody sets it up or changes the battery too.",
+        "## If it's your own",
+        "It's often on keys you've lent somebody, or a bag you left at home that's just been picked up. Check it's still listed under Items in Find My and that your Bluetooth is on. If it says Low Battery under its name, put in a new CR2032. Apple warns that some with a bitter coating may not work. Keep coin batteries well away from small children.",
+        "Does it go off every time your partner borrows the car? [Share it with them](/news/got-airtags-for-christmas-how-to-use-them-without-tracking-alerts/).",
+        "## If it isn't yours",
+        "Think about whose it could be: borrowed keys, a shared car, a second-hand bag. Then look where the sound came from. The beep is short, so give the bag or coat a shake to set it off again. Check pockets and linings, under the car seats, the boot, the wheel arches and behind the bumpers.",
+        "If your phone has shown an alert, tap Continue and Play Sound. On Android, go to Settings, Safety & emergency, Unknown tracker alerts, and tap Scan now.",
+        "## If it's stopped and you can't find it",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is free and looks for AirTags, SmartTags and Tiles near you, and Active Hunt gets warmer as you move closer to one. Move your own tags and earbuds away first. In a busy place it may belong to somebody walking past, so look again when you're on your own.",
+        "## See whose it is",
+        "Hold the top of your phone near the white side and tap what pops up. You'll see the serial number and the last four digits of the owner's phone number, and a message if they've marked it as lost. If they have, they'd like it back.",
+        "## If you think it was hidden on purpose",
+        "Photograph it where it is and leave it there. Don't switch it off yet, because the owner can tell, and don't have it out with anybody you suspect. If you feel in danger, go somewhere public and call 999. Otherwise it's 101, or the National Stalking Helpline on 0808 802 0300."
       ],
       "takeaways": [
-        "A beep usually means the tag has been away from its owner for a while and has just been moved. It isn't proof that someone is tracking you.",
-        "Your own tag? Check it's listed under Items in Find My, that Bluetooth is on, and whether it says Low Battery.",
-        "Not yours? Search bags, coats and the car, and use Play Sound or a manual scan if your phone offers it.",
-        "Hold a phone with NFC near the white side to see the serial number and any lost message, then screenshot the page.",
-        "If you think it was hidden on purpose, photograph it in place, don't remove it, get somewhere safe and call 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
-        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download."
+        "It's normally been away from its owner and has just been moved. It doesn't prove somebody's tracking you.",
+        "Yours? Check Find My, Bluetooth and the battery, or share it with whoever's borrowing it.",
+        "Not yours? Search near the sound, then hold your phone to it to see the owner's details.",
+        "Hidden on purpose? Photograph it, leave it in place, and call 101, or 999 in danger.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
@@ -7607,7 +7634,8 @@
       ],
       "relatedGuides": [
         "airtag-tracker-detection",
-        "check-car-for-gps-tracker"
+        "how-to-find-out-who-owns-an-airtag",
+        "unknown-tracker-alert-innocent-reasons-how-to-tell"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1645163315215-5a0e6725161e",
@@ -7619,24 +7647,34 @@
     {
       "slug": "how-to-disable-an-airtag-tracking-you",
       "date": "2026-12-26",
-      "title": "How to disable an AirTag that's tracking you, and when to wait",
-      "description": "Press down on the AirTag's metal cover, turn it anticlockwise and take out the battery. The owner then stops getting its location, but they may realise you've found it.",
+      "updated": "2026-12-31",
+      "title": "How to disable an AirTag that's tracking you",
+      "description": "Push down on the metal cover, turn it anticlockwise and take out the battery. But the owner can tell, so read this first if somebody hid it on purpose.",
       "kicker": "AirTags",
       "h1": "How do you disable an AirTag that's tracking you?",
-      "intro": "Press down on the shiny metal cover, turn it anticlockwise until it stops, lift it off and take out the battery. The owner then stops getting location updates from it. If you think someone hid it on purpose, wait before you do that. Photograph it where it is, get somewhere safe and speak to the police first, because switching it off can tell the owner you've found it.",
+      "intro": "Push down on the shiny metal cover, turn it anticlockwise until it stops, lift it off and take out the battery. The owner then stops getting its location. If you think somebody hid it on purpose, wait. Photograph it, go somewhere safe and speak to the police first, because the owner can tell it's been switched off.",
       "paragraphs": [
-        "What to do before you touch the battery. Photograph the tag exactly where you found it, if it's safe to, and note the date, time and place. If your phone has shown an alert, screenshot that and any map with it. Then hold the top of an iPhone, or any phone with NFC, near the white side of the AirTag and tap the notification. The page shows its serial number and the last four digits of the owner's phone number, so screenshot that too. Apple also says to save the item and owner information before you disable a tag. Police can use the serial number to ask Apple about the account it's linked to.",
-        "When it's better to leave it on. Advice published by Hampshire's Police and Crime Commissioner says the owner will know if an AirTag has been disabled, and that leaving it alone may be better if you still live with someone who is abusing you. Google gives similar advice about trackers in general: keep it on if turning it off could be unsafe. A working tag does carry on sharing its location, though. The Hampshire guidance says not to take it home, or to anywhere important to you that the person may not know about. If you're worried, go to a public place, such as a police station, and ask for advice there. If the tag has a harmless explanation, such as borrowed keys or a family car, talking to the owner may be all you need to do.",
-        "What switching it off does, and what it doesn't. Taking out the battery stops new location updates. It doesn't wipe what the owner has already seen, and Google says they may still see the tracker's last recorded location. Turning off Bluetooth or Location Services on your own phone, or using Airplane Mode, won't stop the tag. That only affects your phone, and it can stop you getting warnings. Taking the battery out doesn't make the AirTag yours either, as it has to be removed from the previous owner's Apple Account before anyone else can use it. Other brands open differently. If your phone's alert offers instructions to disable the tracker, follow those. Google warns that some trackers are reset when they're turned off, and police may then be unable to find out who owned them.",
-        "If you've had an alert but can't find the tag. On an iPhone, tap the alert, then Continue, then Play Sound. On Android, go to Settings, then Safety & emergency, then Unknown tracker alerts, and run a scan. If that doesn't lead you to it, ValeScan, the tracker and camera check built by a counter-surveillance professional, can help you narrow down the spot on Android or iPhone. Move your own tags and earbuds away, then open Bluetooth Scan. Nearby devices are listed as known or unknown, and a possible tag can show as \"Apple Find My accessory\" with the label Tracker indicator. Tap it, choose Start Active Hunt and move slowly. The dial climbs as the signal gets stronger, and when you're very close it tells you to sweep the phone slowly over surfaces. ValeScan can't switch off someone else's tag or tell you who owns it. It also can't pick up a tag with a flat battery, a wired device or a GPS tracker that only uses mobile data. It's honest about those limits, with no ads, no account and no weekly subscription trap.",
-        "What to do next if it was hidden on purpose. Get somewhere safe and public. Don't remove the tag, and don't contact the owner or confront anyone you suspect. Call the police on 101, give them the serial number and ask whether they want the tag left in place, brought in or switched off. If they tell you to take the battery out, keep the tag, cover and battery together, and well away from small children. Finding one tag doesn't rule out another, so check the rest of your bag, coat and car as well. The National Stalking Helpline is on 0808 802 0300 and can help you plan what to do. If you're in danger, call 999."
+        "## Before you touch the battery",
+        "Photograph it exactly where it is, and note the date, time and place. Screenshot the alert and the map. Then hold the top of your phone near the white side, tap what pops up, and screenshot the serial number and the last four digits of the owner's phone number. The police can use that serial number to ask Apple about the account.",
+        "## When it's better to leave it on",
+        "Hampshire's Police and Crime Commissioner says the owner will know if an AirTag has been disabled, and that leaving it alone may be better if you still live with somebody who's abusing you. Google says much the same: keep a tracker on if turning it off could put you at risk.",
+        "It does keep sharing its location, though. So don't take it home, or to anywhere that person may not know about. Go to a public place such as a police station and ask there.",
+        "## What switching it off doesn't do",
+        "It doesn't wipe where you've already been, and the owner may still see the last place it was. Turning off your own Bluetooth, location or Find My doesn't stop it either. That only stops your phone from warning you.",
+        "Other makes open differently, so follow the instructions in the alert. Google warns that some reset when they're turned off, and then the police may not be able to find out who owned them.",
+        "## Got an alert but can't find it?",
+        "Try Play Sound first. Then: ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is free and looks for AirTags, SmartTags and Tiles near you, and Active Hunt gets warmer as you move closer to one. It can't switch off somebody else's tag or tell you who owns it. Here's [what to do if you can't find it](/news/how-to-find-a-hidden-airtag-car-bag-coat/).",
+        "## If it was hidden on purpose",
+        "Don't contact the owner. Call the police on 101, or 999 if you're in danger. Give them the serial number and ask whether they want it left in place, brought in or switched off. If they tell you to take the battery out, keep all the bits together. Then check the rest of your bag, coat and car, because there may be more than one. The National Stalking Helpline is on 0808 802 0300.",
+        "## If it's innocent",
+        "It may be on borrowed keys or in a family car. You don't need to disable it. Ask the owner to share it with you in Find My, and the alerts stop."
       ],
       "takeaways": [
-        "Before anything else, photograph the tag in place and screenshot any alert, the serial number and the owner page.",
-        "If you think it was hidden on purpose, don't remove it or switch it off yet. Get somewhere safe and call 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
-        "To switch an AirTag off, press down on the metal cover, turn it anticlockwise, lift it off and take out the battery.",
-        "Turning off Bluetooth or Location Services on your own phone doesn't stop the tag sharing its location.",
-        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download."
+        "Photograph it and screenshot its details before you do anything else.",
+        "Hidden on purpose? Don't switch it off yet. Go somewhere safe and call 101, or 999 in danger.",
+        "To disable it: push down on the metal cover, turn anticlockwise, lift it off, take out the battery.",
+        "Turning off your own Bluetooth or Find My doesn't stop it.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
@@ -7662,7 +7700,8 @@
       ],
       "relatedGuides": [
         "airtag-tracker-detection",
-        "check-car-for-gps-tracker"
+        "how-to-find-out-who-owns-an-airtag",
+        "found-a-tracker-on-my-car-what-to-do-uk"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1640631826644-ff6a6337a7ff",
