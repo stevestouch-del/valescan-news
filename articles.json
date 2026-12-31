@@ -7452,6 +7452,494 @@
         "credit": "I'M ZION on Unsplash",
         "creditUrl": "https://unsplash.com/photos/gray-and-black-headphones-beside-smartphone-Ww66l0QjKdA"
       }
+    },
+    {
+      "slug": "unknown-device-on-my-wifi-what-is-it",
+      "date": "2027-01-05",
+      "title": "Unknown device on my Wi-Fi? How to work out what it is",
+      "description": "A strange name on your Wi-Fi is usually your own TV, plug or phone under its chip maker's name. How to identify it in ten minutes, and what to do if you can't.",
+      "kicker": "Wi-Fi devices",
+      "h1": "Unknown device on my Wi-Fi: what is it?",
+      "intro": "It's most likely something you own, listed under the name of the company that made its Wi-Fi chip instead of the brand on the box. Your phone can also show up as a stranger. To be sure, switch your things off one at a time and see which entry goes.",
+      "paragraphs": [
+        "## Why the name makes no sense",
+        "Every device on a network has an address, called a MAC address. The first part is registered to a company, and that's the name your router looks up. Often it belongs to whoever built the Wi-Fi part inside, not the brand you bought. So a TV can be listed under a factory you've never heard of, and a games console under a Taiwanese parts firm.",
+        "## The names people ask about most",
+        "[Espressif](/news/espressif-device-on-my-wifi-what-is-it/) and [Tuya](/news/tuya-device-on-my-wifi-what-is-it/) are usually smart home gadgets. [Hui Zhou Gaoshengda](/news/hui-zhou-gaoshengda-on-my-wifi-what-is-it/) may well be a smart TV. [AzureWave](/news/azurewave-device-on-my-wifi-what-is-it/) has turned out to be consoles, streaming sticks and laptops. [Hon Hai or Cloud Network Technology](/news/hon-hai-precision-on-my-wifi-what-is-it/) means Foxconn, which builds things for other brands. [Murata](/news/murata-device-on-my-wifi-what-is-it/) parts go into everything from printers to cars. If yours begins with Shenzhen, that's [a city, not a brand](/news/shenzhen-device-on-my-wifi-what-is-it/).",
+        "## No maker at all? It may be a phone",
+        "iPhones, iPads and Android phones from Android 10 onwards can use a made-up address on each network, to stop people following them around. A made-up address isn't registered to anyone, so the router may just say unknown. Asus warns that one phone can appear in the list several times this way.",
+        "On an iPhone, open Settings, then Wi-Fi, and tap the info button beside your network. The address shown there is the one your router sees. Compare it with the mystery entry.",
+        "## The ten-minute way to find it",
+        "Open your router's app or web page and find the list of connected devices. Write down the mystery entry's address, because names can repeat but the address is what counts.",
+        "Then turn off or unplug your gadgets one at a time, starting with the TV and anything smart. Refresh the list after each one, and give it a minute or two, because some routers are slow to notice. When the entry drops off, you've found it. Rename it in the router if you can, so you never have to do this again.",
+        "Still there with everything off? Ask who else has the password: children, visitors, a neighbour, the last lodger. Then think about the things nobody counts. Doorbells, thermostats, washing machines, solar panels, printers and burglar alarms all join Wi-Fi.",
+        "## If you can't match it to anything",
+        "Many routers let you pause or block one device. Do that and see what stops working, but don't pause anything that could be an alarm, a door lock or medical equipment.",
+        "If nobody complains, change the Wi-Fi password. That throws everything off, and only the things you reconnect can come back. Change the router's own admin password too. It's a nuisance, but it settles it.",
+        "## Could it be a hidden camera?",
+        "It could, but a maker's name on its own can't tell you. The same parts go into bulbs, plugs and cameras. Look for the entry you can't explain after ruling everything else out, then go and look round the room. Our guide to [finding hidden cameras on a Wi-Fi network](/news/how-to-spot-a-hidden-camera-on-wifi-network/) goes through the clues. In a hotel or rental, don't unplug the owner's equipment or try to log in to anything.",
+        "## Checking with ValeScan",
+        "ValeScan is our own app, for Android and iPhone. It looks for Bluetooth trackers and checks the Wi-Fi you've joined for devices that look like cameras, then guides you through a search by hand. It's no help for working out who is stealing your broadband. No app can find a camera that isn't connected to anything, and a guest network may hide other devices from you, so a quiet list isn't an all-clear."
+      ],
+      "takeaways": [
+        "Write down the device's address first. Names repeat, addresses identify.",
+        "Unplug things one at a time and refresh the list. The one that vanishes is your mystery device.",
+        "An entry with no maker is often a phone using a private address.",
+        "Can't explain it? Change the Wi-Fi password and reconnect only what you own.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "Apple Support: Use private Wi-Fi addresses on Apple devices",
+          "url": "https://support.apple.com/en-nz/102509"
+        },
+        {
+          "name": "ASUS: Phones that use a random MAC address",
+          "url": "https://www.asus.com/support/faq/1044277"
+        },
+        {
+          "name": "Android: How MAC randomisation behaves",
+          "url": "https://source.android.com/docs/core/connect/wifi-mac-randomization-behavior"
+        },
+        {
+          "name": "IEEE: How device addresses are registered to companies",
+          "url": "https://standards.ieee.org/faqs/regauth"
+        },
+        {
+          "name": "NCSC: Smart devices, using them safely in your home",
+          "url": "https://www.ncsc.gov.uk/guidance/smart-devices-in-the-home"
+        }
+      ],
+      "relatedGuides": [
+        "how-to-spot-a-hidden-camera-on-wifi-network",
+        "hidden-camera-detector",
+        "moved-into-new-home-check-for-previous-owners-cameras-smart-devices"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1681383064412-171e5bee5f6e",
+        "alt": "Two Wi-Fi routers on a table",
+        "credit": "TechieTech Tech on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-couple-of-routers-sitting-on-top-of-a-table-6ZXP-5-jJts"
+      }
+    },
+    {
+      "slug": "espressif-device-on-my-wifi-what-is-it",
+      "date": "2027-01-05",
+      "title": "Espressif device on my Wi-Fi: what is it?",
+      "description": "Espressif makes the Wi-Fi chip inside lots of smart plugs, lights and home gadgets. How to find which of yours it is, and whether it could be a camera.",
+      "kicker": "Wi-Fi devices",
+      "h1": "Espressif device on my Wi-Fi: what is it?",
+      "intro": "Espressif is a chip maker, and its Wi-Fi chips are inside a huge range of smart home gadgets. So the entry is probably something like a smart light, plug, set of scales or a homemade project. It can also be a camera, so it's worth finding out which.",
+      "paragraphs": [
+        "## What it usually turns out to be",
+        "People who have matched the address on their router to a real product give a good idea. On the Wyze forum, owners traced Espressif entries to Wyze light strips and a set of Wyze smart scales. Smart plugs, bulbs, heaters, air purifiers, garden sensors and pet feeders are all worth checking in your own home.",
+        "You may see it more than once. If you have six smart bulbs from one brand, you could have six Espressif entries.",
+        "## Does anyone in the house tinker?",
+        "Espressif's little boards are favourites with hobbyists. If you live with someone who builds gadgets, runs Home Assistant or has a weather station in the shed, ask them first. An entry named ESP with some letters and numbers after it is typical of a homemade or very basic device.",
+        "## Could it be a camera?",
+        "Yes, it's possible. Espressif sells a development board with a camera built in, and small cheap camera boards based on its chips are easy to buy. But the name alone doesn't point to a camera any more than to a light bulb. What matters is whether you can find the thing.",
+        "## How to find yours",
+        "Get the address from your router's device list. Then open the app for each smart gadget you own and look for device information. Many show the address there, and one of them may match.",
+        "If that doesn't work, go round the house switching smart things off at the wall, one at a time, and refresh the list after each. Don't forget the ones you never touch: outdoor lights, the heater in the spare room, last year's Christmas lights still plugged in.",
+        "## If nothing matches",
+        "Block it in the router and see what stops working, unless it might be an alarm or something medical. If nothing does, change the Wi-Fi password and only let back in what you recognise. There's more in [unknown device on my Wi-Fi](/news/unknown-device-on-my-wifi-what-is-it/).",
+        "In a holiday let or a rented room, you can't go round unplugging things. Look instead for plugs, clocks, chargers and alarms that face a bed or shower, and check them by torchlight. Here's [how to find hidden cameras on a Wi-Fi network](/news/how-to-spot-a-hidden-camera-on-wifi-network/).",
+        "ValeScan, our own app, can check the Wi-Fi you've joined for devices that look like cameras and then walk you round the room. It can't promise that an Espressif entry is or isn't a camera. Nothing on a phone can, which is why you still need to look."
+      ],
+      "takeaways": [
+        "Espressif is the chip inside, not the brand on the box.",
+        "Smart lights, plugs and scales are common answers. Check each gadget's app for a matching address.",
+        "It can be a camera, but the name alone doesn't tell you. Find the actual device.",
+        "Ask anyone at home who builds their own gadgets.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "Wyze Forum: Owners identify an Espressif Wi-Fi device",
+          "url": "https://forums.wyze.com/t/espressif-wifi-device/312694"
+        },
+        {
+          "name": "Espressif: Development boards, including one with a camera",
+          "url": "https://www.espressif.com/en/products/devkits"
+        },
+        {
+          "name": "Elektor: Setting up an ESP32-CAM board",
+          "url": "https://www.elektormagazine.com/articles/esp32-cam-unboxing-setting-up"
+        },
+        {
+          "name": "IEEE: How device addresses are registered to companies",
+          "url": "https://standards.ieee.org/faqs/regauth"
+        }
+      ],
+      "relatedGuides": [
+        "unknown-device-on-my-wifi-what-is-it",
+        "how-to-spot-a-hidden-camera-on-wifi-network",
+        "hidden-camera-detector"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1610056494249-5d7f111cf78f",
+        "alt": "A white USB plug in a wall socket",
+        "credit": "Kelly Sikkema on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/white-usb-cable-plugged-in-white-electric-socket-vT9zeLCOpps"
+      }
+    },
+    {
+      "slug": "tuya-device-on-my-wifi-what-is-it",
+      "date": "2027-01-05",
+      "title": "Tuya device on my Wi-Fi: what is it?",
+      "description": "Tuya runs the app and Wi-Fi side of smart gadgets sold under many brand names, including cameras. How to spot yours and match it in the Smart Life app.",
+      "kicker": "Wi-Fi devices",
+      "h1": "Tuya device on my Wi-Fi: what is it?",
+      "intro": "Tuya supplies the technology behind smart home products sold under lots of other names. If you've ever set up a budget smart plug, light or heater with an app called Smart Life or Tuya Smart, that's very likely it. Tuya's technology is also used in cameras, so do check.",
+      "paragraphs": [
+        "## Why you've never heard of it",
+        "Tuya works in the background. A lighting or appliance brand puts its own name on the box and Tuya looks after the app and the connection. Tuya says more than 410,000 products use its platform, covering lighting, sensors, security and home appliances. The European lighting brand Calex is one of the names it gives.",
+        "## Quick ways to tell if something is Tuya",
+        "Look for \"Powered by Tuya\" on the box or in the manual. Check whether the instructions mention the Tuya Smart or Smart Life app. Even if the brand has its own app, the privacy policy often gives it away by linking to a Tuya address.",
+        "## Match it in the app",
+        "This is the bit that makes Tuya easier than most. Open Tuya Smart or Smart Life, tap a device, tap the button in the top right corner and then Device Information. It shows that gadget's MAC address. Compare it with the one in your router's list.",
+        "Go by the MAC address, not the IP address. Tuya's own help page says the IP shown there is your home's public one, so it won't match the router.",
+        "## Could it be a camera?",
+        "It could. Tuya has a whole range for indoor, outdoor and battery cameras, and says nearly 200 camera makers use it. That still leaves far more things that aren't cameras. If you own a Tuya camera, it will be in the app with a live picture. If you don't, and there's a Tuya entry you can't match to a plug or light, track it down.",
+        "## If you're the one with the app and it isn't there",
+        "Someone else in the house may have set it up on their phone. So may a previous owner or tenant who left a smart switch or doorbell behind. We've written about [checking a new home for the last owner's devices](/news/moved-into-new-home-check-for-previous-owners-cameras-smart-devices/). Reset the gadget to factory settings and add it to your own account, and the old owner's link should go with it. If it still shows someone else as the owner, stop using it.",
+        "If you never find it, change the Wi-Fi password. The steps are in [unknown device on my Wi-Fi](/news/unknown-device-on-my-wifi-what-is-it/).",
+        "## In a hotel or rental",
+        "You won't have the owner's app, so the name can only tell you there's a smart gadget somewhere. ValeScan, our own app, checks the Wi-Fi you've joined for devices that look like cameras and guides you through a search by hand. It can't see a camera on a network you haven't joined, so look round the room as well."
+      ],
+      "takeaways": [
+        "Tuya is the technology inside other brands' smart gadgets.",
+        "In Smart Life or Tuya Smart, open Device Information and match the MAC address to your router's list.",
+        "Tuya technology is used in some cameras too. Track down any entry you can't match.",
+        "Moved in recently? Reset anything smart that was left behind.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "Tuya: What Powered by Tuya means",
+          "url": "https://www.tuya.com/partners/powered-by-tuya"
+        },
+        {
+          "name": "Tuya: Camera products for brands",
+          "url": "https://tuya.com/solution/hardware/IP-Camera"
+        },
+        {
+          "name": "Tuya Help: Find a device's MAC address",
+          "url": "https://support.tuya.com/en/help/_detail/K9d1qt73ht2rs"
+        },
+        {
+          "name": "Homey Community: How to recognise Tuya-based devices",
+          "url": "https://community.homey.app/t/howto-recognize-tuya-based-devices/147343"
+        },
+        {
+          "name": "NCSC: Smart devices, using them safely in your home",
+          "url": "https://www.ncsc.gov.uk/guidance/smart-devices-in-the-home"
+        }
+      ],
+      "relatedGuides": [
+        "unknown-device-on-my-wifi-what-is-it",
+        "moved-into-new-home-check-for-previous-owners-cameras-smart-devices",
+        "how-to-spot-a-hidden-camera-on-wifi-network"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1610056494071-9373f12bf769",
+        "alt": "A hand holding a white electric plug",
+        "credit": "Kelly Sikkema on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/person-holding-white-electric-plug-fZirmwarM0E"
+      }
+    },
+    {
+      "slug": "hui-zhou-gaoshengda-on-my-wifi-what-is-it",
+      "date": "2027-01-05",
+      "title": "Hui Zhou Gaoshengda on my Wi-Fi: what is it?",
+      "description": "It sounds alarming, but one owner who tracked it down found it was their two smart TVs. What Hui Zhou Gaoshengda is, how to check in two minutes, and when to look further.",
+      "kicker": "Wi-Fi devices",
+      "h1": "Hui Zhou Gaoshengda Technology on my Wi-Fi: what is it?",
+      "intro": "Check your telly first. Hui Zhou Gaoshengda Technology makes Wi-Fi parts that go inside other companies' products, and a smart TV is the best-documented match for the name.",
+      "paragraphs": [
+        "## What other owners found",
+        "On a network forum, one person had the name twice in their list. They unplugged their two smart TVs, both entries vanished, and that was that. On Roku's forum, another worried owner with a Hisense TV was told the same thing: it's probably the Wi-Fi part inside the set, so unplug it and see.",
+        "The name looks odd because it's the company's registered name in the maker list that routers use. Huizhou is a city in southern China. It isn't a sign that anyone in China is connected to your Wi-Fi.",
+        "## The two-minute check",
+        "Look at the list in your router's app and note how many Gaoshengda entries there are. Pull the TV's plug out of the wall. Standby isn't enough, because many sets stay on the network when they look off. Wait a couple of minutes and refresh the list.",
+        "If the entry goes, plug the TV back in and see if it returns. Then rename it \"living room TV\" so it never bothers you again.",
+        "You can also check without unplugging. Most smart TVs show their address in the settings, under Network, About or System information. Match it to the one on the router. Some TVs have one address for Wi-Fi and another for a network cable, so look at the right one.",
+        "## It isn't the TV. What next?",
+        "Try anything else with a screen or that streams: a TV stick or box, a soundbar, a projector, a TV in a bedroom or the garage. Then work through the rest of your smart gadgets one at a time. The full method is in [unknown device on my Wi-Fi](/news/unknown-device-on-my-wifi-what-is-it/).",
+        "If you don't own anything that fits and nobody else in the house does either, change the Wi-Fi password and see whether it comes back.",
+        "## Could it be a hidden camera?",
+        "We haven't found a case where this name led to one, but we can't rule it out, because a parts maker's name never tells you what the finished product is. In a hotel or holiday let, the TV on the wall is the obvious candidate. If there's one TV and one Gaoshengda entry, that probably explains it.",
+        "If something else in the room is bothering you, trust that and look properly. Our guide to [finding a hidden camera that isn't on Wi-Fi](/news/can-you-detect-hidden-camera-without-wifi-memory-card/) covers searching by hand, which matters because plenty of cameras never appear on a network at all.",
+        "ValeScan, our own app for Android and iPhone, checks the Wi-Fi you've joined for devices that look like cameras. It won't tell you which TV you own, so use the plug test for that."
+      ],
+      "takeaways": [
+        "Unplug your smart TV at the wall, wait, and refresh the router's list.",
+        "Two entries can simply mean two TVs.",
+        "The name belongs to a parts maker. It doesn't mean someone in China is on your Wi-Fi.",
+        "If nothing you own matches, change the Wi-Fi password.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "SNBForums: Hui Zhou Gaoshengda in my network",
+          "url": "https://www.snbforums.com/threads/hui-zhou-gaoshengda-technology-co-ltd-in-my-network.56915/"
+        },
+        {
+          "name": "Roku Community: An owner asks about the name and a Hisense TV",
+          "url": "https://community.roku.com/discussions/tv-and-players/can-someone-please-help-me/890626/replies/1000757"
+        },
+        {
+          "name": "IEEE: How device addresses are registered to companies",
+          "url": "https://standards.ieee.org/faqs/regauth"
+        }
+      ],
+      "relatedGuides": [
+        "unknown-device-on-my-wifi-what-is-it",
+        "how-to-spot-a-hidden-camera-on-wifi-network",
+        "hidden-camera-detector"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1779216032276-250b67929698",
+        "alt": "A modern holiday rental living and dining area with a sofa, armchair and table",
+        "credit": "Rads Vacation on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/modern-living-and-dining-area-with-sofa-armchair-and-table-4TLjuwu4lAE"
+      }
+    },
+    {
+      "slug": "azurewave-device-on-my-wifi-what-is-it",
+      "date": "2027-01-05",
+      "title": "AzureWave device on my Wi-Fi: what is it?",
+      "description": "AzureWave makes Wi-Fi parts for other brands. People have traced it to a PS4, a Chromecast and a Chromebook. How to check yours, and what if nothing matches.",
+      "kicker": "Wi-Fi devices",
+      "h1": "AzureWave device on my Wi-Fi: what is it?",
+      "intro": "AzureWave is a Taiwanese company that makes small Wi-Fi modules for other brands' products. People who have traced the name found a PlayStation 4, a Chromecast and a Chromebook, so start with games consoles, streaming sticks and laptops.",
+      "paragraphs": [
+        "## What people actually found",
+        "In one long thread on the GlassWire forum, users compared notes. One saw the name appear when they put their PS4 back on the Wi-Fi. Another found it was their Chromecast. A third noticed it after adding a Chromebook. GlassWire, which makes network monitoring software, says AzureWave parts also go into TVs, PCs, phones and cameras.",
+        "It has nothing to do with Microsoft Azure, in spite of the name.",
+        "## How to check yours",
+        "On a PS4, the address is under Settings, then System, then System Information. It lists one for the network cable and one for Wi-Fi, so compare both. On a Chromecast, look in the Google Home app under the device's settings. On a laptop, look at the Wi-Fi details in network settings.",
+        "If one matches the address on your router, you're done. Give it a sensible name in the router's app.",
+        "No match? Switch things off one at a time and refresh the list. A console in rest mode can stay on the network, so unplug it properly instead of trusting the light. Save any game first.",
+        "## Still a mystery",
+        "Think back to when it first appeared. A new entry from the week of a birthday or Christmas is often a present: a tablet, a console, a robot vacuum. Ask about visitors too, because some routers keep old devices in the list long after they've gone home.",
+        "After that, block it or change your Wi-Fi password. [Unknown device on my Wi-Fi](/news/unknown-device-on-my-wifi-what-is-it/) has the steps.",
+        "## Is it a camera?",
+        "AzureWave makes camera modules as well as Wi-Fi ones, and its Wi-Fi parts can be used in cameras. That's a reason to finish the job and find the device. It isn't a reason to panic, because the everyday answers are far more likely in a normal home.",
+        "Away from home, treat it as one small clue. If a scan in a rental shows an AzureWave entry and there's a smart TV, a streaming stick or a console in the room, that may be all it is. If there's nothing to explain it, look round carefully, and read [what to look for on the network](/news/how-to-spot-a-hidden-camera-on-wifi-network/).",
+        "ValeScan, our own app for Android and iPhone, checks the Wi-Fi you've joined for devices that look like cameras and guides you through a search by hand. It can't find a camera that isn't connected to anything."
+      ],
+      "takeaways": [
+        "Check consoles, streaming sticks and laptops first.",
+        "Compare addresses, not names. A console has one for cable and one for Wi-Fi.",
+        "Rest mode can keep a console on the network. Unplug it to test.",
+        "It isn't Microsoft Azure, and it isn't proof of a camera.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "GlassWire Forum: Unknown AzureWave device on my network",
+          "url": "https://forum.glasswire.com/t/unknown-device-on-my-network/9528"
+        },
+        {
+          "name": "GlassWire: What is AzureWave Technology?",
+          "url": "https://www.glasswire.com/blog/2022/08/09/what-is-azurewave-technology"
+        },
+        {
+          "name": "Infineon: About AzureWave",
+          "url": "https://www.infineon.com/cms/jp/partners/design-partners/azurewave/"
+        },
+        {
+          "name": "IEEE: How device addresses are registered to companies",
+          "url": "https://standards.ieee.org/faqs/regauth"
+        }
+      ],
+      "relatedGuides": [
+        "unknown-device-on-my-wifi-what-is-it",
+        "how-to-spot-a-hidden-camera-on-wifi-network",
+        "valescan-vs-fing-hidden-camera-detector"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1758521541103-d29cbd5fb2e5",
+        "alt": "Young woman working on a laptop in bed",
+        "credit": "Vitaly Gariev on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/young-woman-working-on-laptop-in-bed-NP6aeffzH2E"
+      }
+    },
+    {
+      "slug": "murata-device-on-my-wifi-what-is-it",
+      "date": "2027-01-05",
+      "title": "Murata device on my Wi-Fi: what is it?",
+      "description": "Murata makes Wi-Fi parts for printers, smart home gadgets, cameras and even cars. How to work out which of your things it is, and what to do if you can't.",
+      "kicker": "Wi-Fi devices",
+      "h1": "Murata Manufacturing on my Wi-Fi: what is it?",
+      "intro": "Murata is a big Japanese electronics firm that makes the Wi-Fi part inside other companies' products. Yours could be a printer, a smart home gadget, a watch or even the car on the drive, so this one takes a bit more detective work.",
+      "paragraphs": [
+        "## Why it's hard to pin down",
+        "With some names there's a likely answer. Murata isn't like that. The company says its wireless modules go into cameras, printers, smart home appliances, smart locks, wearables, medical monitors and factory equipment.",
+        "## Don't forget the car",
+        "This is the one that catches people out. Rivian owners comparing notes found that their cars join the home Wi-Fi and are listed as Murata. If your car downloads updates at home, look at its Wi-Fi menu for an address and compare it. A good clue is an entry that comes and goes with your commute.",
+        "## How to track it down",
+        "Start with timing. If your router shows when a device was last connected, see whether that fits someone's day. Something that's there all night and gone by nine could be a car or a phone. Something that never leaves is more likely to be plugged in.",
+        "Next, use the address. Printers often print it on a network settings page or show it on the screen. Smart gadgets usually list it in their app under device information. Watches and trackers show it in their settings under About.",
+        "Then do it the slow way: switch things off one by one and refresh the list. Leave door locks, alarms and anything medical until last, and check their settings instead of cutting their power.",
+        "## If nothing matches",
+        "Pause the entry from your router and wait for someone to complain. If nobody does, change the password and reconnect only what's yours. More on that in [unknown device on my Wi-Fi](/news/unknown-device-on-my-wifi-what-is-it/).",
+        "## Could it be a camera?",
+        "Cameras are on Murata's own list of uses, so it's possible. Many are ordinary doorbells and security cameras that people know they have. Count yours. If you have two cameras and two entries that match, there's no mystery left.",
+        "If you're in someone else's property and can't explain it, the name isn't enough to accuse anyone. Look for the camera itself. Our guide to [finding hidden cameras on Wi-Fi](/news/how-to-spot-a-hidden-camera-on-wifi-network/) explains which clues carry more weight, such as a camera maker's name or a live video port.",
+        "ValeScan, our own app for Android and iPhone, looks for those clues on the Wi-Fi you've joined, then guides you through a search by hand. A quiet result isn't a guarantee."
+      ],
+      "takeaways": [
+        "Murata parts go into a very wide range of things, so go by the address and the timing.",
+        "Some cars join your home Wi-Fi and show up as Murata.",
+        "Don't cut power to locks, alarms or medical equipment to test it.",
+        "Count your own doorbells and cameras before you worry about a hidden one.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "Murata: Where its wireless modules are used",
+          "url": "https://corporate.murata.com/technology/technology-applications/connectivitymodule"
+        },
+        {
+          "name": "Rivian Forums: Rivian on home Wi-Fi",
+          "url": "https://www.rivianforums.com/forum/threads/rivian-on-home-wifi.42794/"
+        },
+        {
+          "name": "IEEE: How device addresses are registered to companies",
+          "url": "https://standards.ieee.org/faqs/regauth"
+        }
+      ],
+      "relatedGuides": [
+        "unknown-device-on-my-wifi-what-is-it",
+        "how-to-spot-a-hidden-camera-on-wifi-network",
+        "hidden-camera-detector"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1758523670991-ee93bc48d81d",
+        "alt": "A couple carrying moving boxes into a new home",
+        "credit": "Vitaly Gariev on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/couple-carrying-moving-boxes-into-a-new-home-vV5iOAidkQE"
+      }
+    },
+    {
+      "slug": "hon-hai-precision-on-my-wifi-what-is-it",
+      "date": "2027-01-05",
+      "title": "Hon Hai Precision on my Wi-Fi: what is it?",
+      "description": "Hon Hai is Foxconn, which builds electronics for other brands. It has turned out to be a PS4, a laptop and more. How to find yours, plus Cloud Network Technology.",
+      "kicker": "Wi-Fi devices",
+      "h1": "Hon Hai Precision or Cloud Network Technology on my Wi-Fi: what is it?",
+      "intro": "Hon Hai Precision is the formal name of Foxconn, the company that builds electronics for many well-known brands. So it's probably a console, laptop or other gadget you already own. Cloud Network Technology Singapore is part of the same group.",
+      "paragraphs": [
+        "## What people traced it to",
+        "On the GlassWire forum, one user matched the address to their PS4 by looking in the console's own system information. Another found it was the Wi-Fi in their Lenovo laptop. A third had a plug-in USB Wi-Fi adapter show up the same way. A couple of people suspected their printer and never proved it.",
+        "That's how it goes with this name. Foxconn makes so much for other people that the name tells you almost nothing about what the thing is.",
+        "## Cloud Network Technology is the same family",
+        "If your list says Cloud Network Technology Singapore Pte Ltd, treat it the same way. Hon Hai's own stock market announcements describe it as a subsidiary. In spite of the name, it doesn't mean your files are going to a cloud service in Singapore.",
+        "## Find yours in three steps",
+        "First, check the things most likely to match: consoles, laptops, desktop PCs and any USB Wi-Fi adapters. On a Windows laptop, open Settings, then Network & internet, then the properties of your Wi-Fi connection, and look for the physical address. On a PS4 it's under Settings, System, System Information.",
+        "Second, compare that with the address on your router's list. Ignore the name and match the letters and numbers.",
+        "Third, if nothing matches, unplug the rest one at a time and refresh the list each time. Printers, TV boxes and smart speakers come next.",
+        "## Is Hon Hai spying on me?",
+        "There's nothing in the name to suggest it. The router is reading a registration, like the maker's plate on an engine. It says who registered the address for that part, and nothing about who is using the device or where any data goes.",
+        "The question worth asking is whether you can find the device. If you can, relax. If you can't, block it, change your Wi-Fi password and let your own things back on. The full list of steps is in [unknown device on my Wi-Fi](/news/unknown-device-on-my-wifi-what-is-it/).",
+        "## When you're away from home",
+        "A Hon Hai entry on a hotel or rental network is very weak evidence of anything. Look for stronger signs, such as a name containing \"cam\" or a known camera maker, and check the room itself. We explain how in [finding hidden cameras on a Wi-Fi network](/news/how-to-spot-a-hidden-camera-on-wifi-network/).",
+        "ValeScan, our own app for Android and iPhone, does that check on the Wi-Fi you've joined and then guides you round the room by hand. It can't see a camera that isn't connected to anything."
+      ],
+      "takeaways": [
+        "Hon Hai is Foxconn. It builds products for other brands.",
+        "Consoles, laptops and USB Wi-Fi adapters are confirmed examples. Check those first.",
+        "Cloud Network Technology Singapore is a Hon Hai company, not a cloud storage service.",
+        "Match the address, not the name.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "GlassWire Forum: Is Hon Hai Precision a threat?",
+          "url": "https://forum.glasswire.com/t/is-hon-hai-precision-ind-co-ltd-a-threat/6359"
+        },
+        {
+          "name": "London Stock Exchange notice: Hon Hai subsidiary Cloud Network Technology Singapore",
+          "url": "https://www.lse.co.uk/rns/subsidiary-cnt-singapore-obtaining-shares-eg318upsypvdwsu.html"
+        },
+        {
+          "name": "IEEE: How device addresses are registered to companies",
+          "url": "https://standards.ieee.org/faqs/regauth"
+        }
+      ],
+      "relatedGuides": [
+        "unknown-device-on-my-wifi-what-is-it",
+        "how-to-spot-a-hidden-camera-on-wifi-network",
+        "valescan-vs-fing-hidden-camera-detector"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1598965402089-897ce52e8355",
+        "alt": "A person holding an Android smartphone",
+        "credit": "Daniel Romero on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/person-holding-black-android-smartphone-aiUAxBNe3Xk"
+      }
+    },
+    {
+      "slug": "shenzhen-device-on-my-wifi-what-is-it",
+      "date": "2027-01-05",
+      "title": "Shenzhen device on my Wi-Fi: what is it?",
+      "description": "Shenzhen is a city where hundreds of electronics firms are registered, not a brand. How to read the rest of the name, find the device and rule out a camera.",
+      "kicker": "Wi-Fi devices",
+      "h1": "A \"Shenzhen\" device on my Wi-Fi: what is it?",
+      "intro": "Shenzhen is a city in China where a great many electronics firms are based. It isn't one company, so the word tells you nothing about what the device is. The useful part is the rest of the name, and your router may have cut that off.",
+      "paragraphs": [
+        "## Why there are so many",
+        "Routers look up each device in a public list of makers. Hundreds of the company names in that list begin with Shenzhen. They make routers, phones, cameras, plugs, printers, toys and parts for other people's products.",
+        "So \"Shenzhen\" is a bit like seeing \"London Ltd\". It's an address, not an accusation.",
+        "## Get the full name",
+        "Many router apps shorten long names. Tap the entry to see the details, or open the router's web page on a computer. If you still only get the first word, copy the first six characters of the address and search for them in a MAC address lookup. That gives you the full registered name.",
+        "Then search for that name with the word \"products\". Bear in mind that some of these firms make parts, so the brand on your gadget may be different.",
+        "## One example: Shenzhen Bilian",
+        "Shenzhen Bilian Electronic is a name people often ask about. It sells under the name LB-LINK, and says it makes network products and Wi-Fi modules that go into other things. So it could be a USB Wi-Fi adapter or booster, or it could be a part inside something with another brand on it.",
+        "## Work out which device it is",
+        "Think about what you've bought cheaply online: plugs, light strips, a robot vacuum, a baby monitor, a mini projector, a Wi-Fi booster. Unplug them one at a time and refresh the list after each. Check for a sticker too, because many gadgets have their address printed underneath.",
+        "If you can't find it, block it or change your Wi-Fi password. The steps are in [unknown device on my Wi-Fi](/news/unknown-device-on-my-wifi-what-is-it/).",
+        "## Could it be a camera?",
+        "Sometimes. Some camera makers are registered in Shenzhen, along with hundreds of firms that make nothing of the sort. The full name matters here. If it belongs to a company that mostly sells cameras, and you don't own one, take it seriously and search the room.",
+        "In a rental or hotel, take a screenshot of the entry, then look at anything that faces the bed or bathroom. Don't try to log in to it. Our guide to [finding hidden cameras on a Wi-Fi network](/news/how-to-spot-a-hidden-camera-on-wifi-network/) goes through what counts as a strong clue.",
+        "## Is a cheap smart gadget safe to keep?",
+        "That depends on the gadget, not the city. The National Cyber Security Centre's advice is to change any default password, turn on two-step verification and automatic updates, switch off remote access you don't use, and check how long the maker will support it. If it has no updates and no password you can change, put it on your guest network or get rid of it.",
+        "ValeScan, our own app for Android and iPhone, checks the Wi-Fi you've joined for devices that look like cameras and guides you through a search by hand. It can't find a camera that isn't connected to anything."
+      ],
+      "takeaways": [
+        "Shenzhen is a city. Hundreds of registered company names start with it.",
+        "Open the details or look up the address to get the full name.",
+        "Unplug cheap online buys one at a time to find the match.",
+        "If the full name is a camera maker and you don't own a camera, search properly.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
+      ],
+      "sources": [
+        {
+          "name": "IEEE: How device addresses are registered to companies",
+          "url": "https://standards.ieee.org/faqs/regauth"
+        },
+        {
+          "name": "LB-LINK: About the company",
+          "url": "https://www.lb-link.com/about/8.html"
+        },
+        {
+          "name": "NCSC: Smart devices, using them safely in your home",
+          "url": "https://www.ncsc.gov.uk/guidance/smart-devices-in-the-home"
+        }
+      ],
+      "relatedGuides": [
+        "unknown-device-on-my-wifi-what-is-it",
+        "how-to-spot-a-hidden-camera-on-wifi-network",
+        "hidden-camera-detector"
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1750712263185-edde9f359e33",
+        "alt": "A small wireless router with two antennas on a wooden desk",
+        "credit": "User_Pascal on Unsplash",
+        "creditUrl": "https://unsplash.com/photos/a-wireless-router-sits-on-a-wooden-table-mTm0YLorp1Y"
+      }
     }
   ]
 }
