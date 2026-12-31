@@ -2056,29 +2056,53 @@
     {
       "slug": "how-to-check-for-hidden-cameras-with-iphone",
       "date": "2026-12-11",
+      "updated": "2026-12-31",
       "title": "How to find hidden cameras with an iPhone: what works",
-      "description": "Apple limits what iPhone apps can see on Wi-Fi, so a camera check on iPhone works differently. The checks that do work, step by step, and what to do if you find one.",
+      "description": "Look by hand first, then use your iPhone's torch, its camera for night-vision lights and a Wi-Fi check. How to do each one, what it misses, and what to do if you find a camera.",
       "kicker": "Hidden cameras",
-      "h1": "Checking for hidden cameras with an iPhone",
-      "intro": "Search the App Store for a hidden camera detector and you'll find dozens of apps promising to find cameras in seconds. Be careful. Apple restricts what iPhone apps can see on a Wi-Fi network, so many of those promises don't hold up. Here's what an iPhone can genuinely help with.",
+      "h1": "How do you find hidden cameras with an iPhone?",
+      "intro": "Start with your eyes: look closely at anything that faces the bed, shower or toilet. Then use your iPhone three ways: the torch to catch the glint of a lens, the camera to look for night-vision lights in the dark, and an app to see what's on the Wi-Fi. There's no built-in hidden camera detector on an iPhone, and no single check finds every camera, so do them all. Allow about 15 minutes.",
       "paragraphs": [
-        "Your torch is the most reliable tool. Turn the room lights off and hold the torch at eye level, sweeping slowly across anything that faces the bed, shower or toilet. A camera lens reflects light back as a small, sharp point. Check smoke alarms, clocks, USB chargers, plug adapters, air fresheners, picture frames and TV units.",
-        "Bluetooth helps you find other devices. ValeScan on iPhone scans for Bluetooth devices nearby, including trackers, and Tracker Watch flags a device that keeps turning up wherever you go. Your iPhone's own Find My alerts cover AirTags and, on iOS 17.5 or later, compatible trackers from other makers.",
-        "The magnetic search uses your iPhone's built-in sensor. Move it slowly over a smoke alarm, clock or vent; a jump in the reading suggests magnets or electronics inside, which tells you where to look closely. Expect readings near anything metal, so compare similar objects, such as two smoke alarms, rather than trusting one number.",
-        "ValeScan's guided room check takes you through the places that matter in order and keeps a record of what you checked, so you don't miss the bathroom extractor fan or the clock on the bedside table. If you travel with an Android phone too, it can run ValeScan's Wi-Fi camera check, which is the strongest check a phone can do in a room with Wi-Fi.",
-        "Whatever the app, nothing finds a camera that records to a memory card and doesn't transmit. That's why the physical check matters, and why ValeScan always finishes with one."
+        "## Step 1: look at what faces the bed and shower",
+        "A camera has to see you to be any use, so stand where you'd undress, sleep or wash and look back at the room. Check clocks, smoke alarms, plug sockets, chargers, extension leads, air fresheners and speakers. You're looking for a tiny dark hole, odd wiring, or something plugged in that has no reason to be there. Compare pairs: if there are two smoke alarms, they should usually match. Our guide to [everyday objects that hide cameras](/news/hidden-camera-disguises-smoke-alarm-clock-charger-air-freshener/) shows what to look for. Don't take sockets or alarms apart.",
+        "## Step 2: use the torch to catch a lens",
+        "Turn off the lights and close the curtains. Open Control Centre and tap the torch button. Press and hold it if you want to change the brightness. Hold the phone near eye level and sweep slowly across each object, then do it again from a different angle. A lens can throw back a small, sharp point of light. Screws, glass and glossy plastic shine too, so go closer before you decide. No glint doesn't rule a camera out, because the lens may be angled away from you or sit behind dark plastic.",
+        "## Step 3: look for night-vision lights with your iPhone camera",
+        "Some hidden cameras light a dark room with infrared, which your eyes can't see but a phone camera sometimes can. Test your iPhone first: open the Camera app, point a TV remote at it and press a button. If a light flashes on screen, that camera can see infrared. Try the front camera as well as the back one, as the back often has a filter that blocks it. Then darken the room and scan it slowly, watching the screen for a white or purple glow. This only works if the camera has night vision and it's switched on at the time.",
+        "## Step 4: check the Wi-Fi",
+        "An iPhone app can look for devices on the Wi-Fi you've joined, but only if you let it. When it asks to find devices on your local network, tap Allow. If you said no before, open Settings, then Privacy & Security, then Local Network, and switch the app on. Apple doesn't let apps list all the other Wi-Fi networks nearby, so a camera on its own network, or on a private one the host uses, won't show up. TVs, printers and speakers will. An unknown name is a reason to look around the room, not proof of a camera. Only scan a network you're allowed to use.",
+        "## Can you trust hidden camera detector apps for iPhone?",
+        "Be careful. In December 2026 the Electronic Frontier Foundation, a digital rights group, published tests of 20 of these apps, 10 of them for iPhone, against two real hidden cameras. It couldn't recommend any of them. Most listed lots of devices without saying which was a camera, and the apps that used the phone's magnetic sensor couldn't tell a camera from other electronics. ValeScan wasn't mentioned in the report. Treat any app, ours included, as a helper for the checks above and not a replacement for them.",
+        "## Doing the check with ValeScan on iPhone",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Open Room & Premises and tap Start Full Check. It takes about 8 to 15 minutes and leads you through the room in order, including the devices on the Wi-Fi you're connected to, nearby Bluetooth devices, a magnetic check and a final look at places such as smoke alarms, sockets and clocks. You can flag anything odd and review it at the end. A raised magnetic reading only means metal, magnets or electronics are close, so use it to decide what to look at again. Your first guided check is free. The Android app can also list nearby Wi-Fi networks, so it's worth using if someone with you has one: see [how to check with an Android phone](/news/how-to-find-hidden-cameras-with-android-phone/).",
+        "## What an iPhone can't find",
+        "No phone scan will show a camera that only records to a memory card, one that's wired in, or one that's switched off. That's why the first two steps matter most. A scan that finds nothing isn't an all-clear. Here's more on [cameras that don't use Wi-Fi](/news/can-you-detect-hidden-camera-without-wifi-memory-card/).",
+        "## If you find a camera",
+        "Don't touch it or take it apart. Photograph it where it is, then go somewhere safe and call the police on 101, or 999 if you're in danger. Tell the hotel or booking site afterwards. Airbnb bans cameras inside its rentals, even ones the host has told you about; hotels listed there may have them in shared areas such as lobbies. If you think someone you live with put it there, get advice before you move it or say anything, because that could put you at more risk. Our guide covers [what to do next in the UK](/news/found-a-hidden-camera-what-to-do-uk/)."
       ],
       "takeaways": [
-        "Torch sweep with the lights off, looking for a pinpoint reflection from anything facing the bed or shower.",
-        "Use the magnetic search to compare similar objects and find ones with electronics inside.",
-        "Use the Bluetooth scan and Tracker Watch for trackers and nearby devices.",
-        "Be wary of apps promising instant camera detection on iPhone. Apple doesn't let apps scan the Wi-Fi network for other devices the way Android does.",
+        "Look first at anything that faces the bed, shower or toilet, especially if it's plugged in.",
+        "Lights off, torch on, sweep slowly from two angles and go closer to any sharp pinpoint of light.",
+        "Test your iPhone cameras with a TV remote, then scan the dark room for a white or purple glow.",
+        "For a Wi-Fi check, allow Local Network for the app. It only covers the network you've joined.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
-          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+          "name": "Electronic Frontier Foundation: We tested 20 apps that claim to find hidden cameras",
+          "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable"
+        },
+        {
+          "name": "Apple Support: If an app would like to connect to devices on your local network",
+          "url": "https://support.apple.com/en-ie/102229"
+        },
+        {
+          "name": "Apple Support: Turn the torch on or off on your iPhone or iPad Pro",
+          "url": "https://support.apple.com/en-au/105001"
+        },
+        {
+          "name": "Norton: How to find hidden cameras",
+          "url": "https://ie.norton.com/blog/how-to/how-to-find-hidden-cameras"
         },
         {
           "name": "Airbnb Newsroom: An update on our policy on security cameras",
@@ -2087,7 +2111,8 @@
       ],
       "relatedGuides": [
         "hidden-camera-detector",
-        "check-hotel-room-for-hidden-cameras"
+        "check-hotel-room-for-hidden-cameras",
+        "found-a-hidden-camera-what-to-do-uk"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1777517486402-bc05a6dfa931",
