@@ -439,24 +439,31 @@
     {
       "slug": "obd-port-gps-tracker-what-it-looks-like-how-to-check",
       "date": "2026-12-14",
+      "updated": "2026-12-31",
       "title": "OBD port GPS trackers: what they look like, how to check",
-      "description": "Plug-in GPS trackers hide in the diagnostic port under your dashboard. What an OBD tracker looks like, why phone scans often miss it, and a two-minute check.",
+      "description": "A plug-in tracker sits in the diagnostic port under your dashboard and runs off the car. Where to find the port, what belongs there and what to do about it.",
       "kicker": "GPS trackers",
-      "h1": "The tracker that plugs in under your dashboard",
-      "intro": "Most people picture a tracker as a magnetic box under the bumper. Plenty of real ones are smaller and simpler: a plug-in unit pushed into the car's diagnostic port, out of sight under the steering column, powered by the car itself.",
+      "h1": "What does an OBD tracker look like?",
+      "intro": "It's a small plastic block, about 5 cm square, plugged into the diagnostic socket under your dashboard. That socket is normally empty. If something is in it that you didn't put there, find out what it is before you do anything else.",
       "paragraphs": [
-        "Every car sold in the UK since the early 2000s has an OBD (on-board diagnostics) port. It's the socket a garage plugs into to read fault codes, and it's usually under the dashboard on the driver's side, near the steering column or above the pedals. Some cars hide it behind a small flap or in the centre console.",
-        "A whole category of GPS trackers is built to plug straight into that socket. They are sold for fleet management, insurance and anti-theft, and they're easy to buy. Industry guides describe a typical OBD tracker as roughly 5 cm by 5 cm by 2.5 cm and weighing 40 to 70 grams: a small plastic block with the same trapezoid plug a diagnostic tool uses. Some have a second socket on the back so a garage can still plug in, which makes them easy to overlook.",
-        "Because they draw power from the car, they never need charging, and they don't have to be hidden anywhere awkward. Fitting one takes seconds. The trade-off for whoever fits it is that the OBD port is one of the first places a garage technician looks, and US motoring site CarScoops noted in 2024 that the port is the easiest place to find one. Some are hidden further up the dash on an extension cable instead, so the visible socket looks normal.",
-        "Not every OBD device is sinister. Insurance black boxes, fleet trackers and finance-company trackers on cars bought on credit are common and usually disclosed in paperwork. The question is whether you know what it is and who put it there.",
-        "Most OBD trackers report location over the mobile network, not Bluetooth, so the unknown-tracker alerts on iPhone and Android won't flag them, and a Bluetooth scan often won't either. This is a job for your eyes and a torch."
+        "## Where the port is",
+        "Sit in the driver's seat and look under the dashboard with a torch, near the steering column or above the pedals. It's a wide socket with angled sides and two rows of holes. Some cars hide it behind a small flap or in the centre console. The handbook will show you.",
+        "## What you might see",
+        "Guides for the trade describe a typical plug-in tracker as roughly 5 cm by 5 cm by 2.5 cm, and 40 to 70 grams. Some have a light. Some have a second socket on the back, so a garage can still plug in and it looks like part of the car. Others are tucked further up on an extension lead, so follow any cable that leaves the port.",
+        "## It may be meant to be there",
+        "Insurers, fleets, car clubs and finance companies all use plug-in units, and so do some drivers who like to read their own fault codes. Check your insurance, finance or company car paperwork. If it's a used car, ask the seller. Don't pull out an insurance box before you've rung them, because it could affect your cover.",
+        "## Who could have put it there",
+        "Plugging one in takes seconds, but only from inside the car. So think about who has had the keys: a partner or ex, a garage, a valet, or whoever owned it before you. That's a shorter list than for a magnetic tracker on the outside, and it's worth writing down for the police.",
+        "## Will a phone scan find it?",
+        "Not reliably. Most of these report over the mobile network, so phone alerts for AirTags won't mention them. Some also use Bluetooth, and those can show up in a scan. Your eyes and a torch are the better tool here.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Its guided car check includes the diagnostic port, USB sockets and 12V sockets, so you don't forget them. If the port is empty and you're still worried, look for a [hardwired tracker](/news/how-to-tell-if-your-car-has-a-hardwired-tracker/) next, then do the rest of the [step-by-step car check](/news/how-to-find-a-tracker-on-your-car-step-by-step/)."
       ],
       "takeaways": [
-        "Find your OBD port: lie in the driver's footwell with a torch and look under the dashboard near the steering column. Your handbook shows its exact position.",
-        "Anything plugged into the port that you didn't fit, especially a small block with a light or a second socket on the back, deserves a closer look. Follow any cable from the port to see where it goes.",
-        "Check your paperwork first: finance agreements, insurance black-box policies and company-car policies often mention a fitted tracker.",
-        "ValeScan, the tracker and camera check built by a counter-surveillance professional, walks you through a guided vehicle check of the places trackers end up. It's honest about its limits, with no ads, no account and no weekly subscription trap. Its Bluetooth scan can't see a tracker that only uses mobile data, which is why the hands-on check matters.",
-        "If you find something you don't recognise, photograph it in place and don't unplug it yourself, as it may be evidence and some units send an alert when removed. Get somewhere safe and report it to the police on 101. If you're in danger, call 999."
+        "The port is usually under the dashboard by the steering column, and normally has nothing in it.",
+        "Look for a small block, a light, a second socket on the back, or a cable leading away.",
+        "Check insurance, finance and company car paperwork before assuming the worst.",
+        "Can't explain it? Photograph it where it is, leave it in place and get somewhere safe. Call 101, or 999 if you're in danger. The National Stalking Helpline is 0808 802 0300.",
+        "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
@@ -466,11 +473,16 @@
         {
           "name": "Navixy: OBD tracker fundamentals",
           "url": "https://navixy.com/docs/expert-center/vehicle-telematics-technology/can-and-obdii/obd-tracker-fundamentals"
+        },
+        {
+          "name": "YourMechanic: How to find a tracker hidden in your car",
+          "url": "https://www.yourmechanic.com/article/how-to-find-a-tracker-hidden-in-your-car"
         }
       ],
       "relatedGuides": [
+        "how-to-tell-if-your-car-has-a-hardwired-tracker",
         "check-car-for-gps-tracker",
-        "gps-tracker-detector-app"
+        "how-to-find-a-tracker-on-your-car-step-by-step"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1727893380169-4dda123e19f7?w=1600&h=1000&fit=crop&crop=focalpoint&fp-x=0.35&fp-y=0.35&fp-z=1.5",
@@ -1335,48 +1347,56 @@
     {
       "slug": "how-to-find-a-tracker-on-your-car-step-by-step",
       "date": "2026-12-11",
+      "updated": "2026-12-31",
       "title": "How to find a tracker on your car: step-by-step check",
-      "description": "Where trackers get hidden on cars and vans, how to check with a torch and your phone, how to tell an AirTag from a GPS unit, and what to do if you find one.",
+      "description": "Where to look for a tracker on your car, in what order, what your phone can and can't pick up, and what to do if you find one. Takes about 20 minutes.",
       "kicker": "GPS trackers",
-      "h1": "How to find a tracker on your car, step by step",
-      "intro": "Trackers on cars are no longer rare. When ITV News asked UK police forces in 2024, the 14 that answered recorded GPS trackers in 217 stalking and coercive control cases in 2023, up from 52 in 2018. Here is how a counter-surveillance specialist would check a car, and what your phone can and can't do to help.",
+      "h1": "How do you find a tracker on your car?",
+      "intro": "Start with a phone scan for Bluetooth tags, then search by hand with a torch: wheel arches, bumpers and sills outside, then seats, boot, glovebox and the diagnostic port inside. Most hidden trackers are small magnetic boxes or coin-sized tags, put somewhere a person can reach in seconds. Allow about 20 minutes.",
       "paragraphs": [
-        "First, know what you're looking for. There are two main types. Bluetooth tags such as AirTags, SmartTags and Tiles are small, cheap and run for months on a coin battery, and they report through other people's phones. GPS trackers are usually bigger, often in a black magnetic box, and send their location over the mobile network. Your phone can pick up the first type. The second type usually has to be found by looking.",
-        "Do the check somewhere safe and well lit, parked, with the engine off. Take a torch and your phone.",
-        "Outside, work your way around the car. Look and feel under the front and rear bumpers, inside all four wheel arches behind the liners, behind the number plates, around the front grille and under the sills. Magnetic GPS units are usually stuck to flat metal underneath. Look for anything that doesn't belong: a small box, black tape, cable ties or a wire that goes nowhere.",
-        "Inside, check under and between the seats, the seat pockets, the door pockets, the glovebox, under the boot floor and in the spare wheel well. Look at the OBD port under the dashboard, usually near the driver's knees. Plug-in trackers that sit there get power from the car and never need charging.",
-        "Then use your phone. On Android, open Settings, then Safety & emergency, then Unknown tracker alerts, and tap Scan now. iPhones warn you automatically if an unknown AirTag or compatible tag has been moving with you. A dedicated app can add more: ValeScan's guided vehicle check walks you through each area of the car in order, takes a Bluetooth reading with the ignition off and another with it on to compare, and uses your phone's magnetic sensor to help you find metal hidden where you can't see. Tracker Watch can then keep an eye out over the next few journeys for a tag that keeps turning up with you.",
-        "Be realistic about the result. A magnetometer reading tells you where to look, not what you've found, because ordinary metal and electronics cause readings too. And a GPS unit running on mobile data won't appear in a Bluetooth scan. If you're still worried after a careful check, a professional sweep is the next step."
+        "## Before you start",
+        "Park somewhere well lit and level, engine off, handbrake on. Never crawl under a car that's only held up by a jack. Bring a torch, your phone and an old glove. If you think the person who might have done this can see you, do the check somewhere else.",
+        "Think about who has had access to the car, and for how long. Someone passing in a car park has a few seconds, so look for something stuck on the outside within arm's reach. Someone who has had the keys could have put it inside, plugged it in or wired it. There's more on this in [who had access and where to look](/news/where-to-look-for-a-tracker-on-your-car-who-had-access/).",
+        "## Step 1: scan with your phone",
+        "On Android, open Settings, tap Safety & Emergency, then Unknown tracker alerts, then Scan now. It takes about 10 seconds and covers AirTags and Find Hub tags that are away from their owner. iPhones have no scan button for this. They warn you by themselves when an unknown AirTag or compatible tag has been moving with you, so keep Bluetooth, Location Services and tracking notifications switched on.",
+        "## Step 2: search the outside",
+        "Work round the car once, in one direction. Put your hand up inside each wheel arch, including behind the edge of the plastic liner. Then feel along the top and back of both bumpers, behind the number plates, round the grille and tow bar, inside the fuel flap and along the sills. A typical magnetic tracker is a plain dark box, roughly 3 to 4 inches long and an inch thick. See [what a GPS tracker looks like](/news/what-does-a-gps-tracker-look-like/) if you're not sure.",
+        "## Step 3: search the inside",
+        "Check under each seat and along the rails, the seat-back pockets, glovebox, door pockets and centre console. Lift the boot floor and look round the spare wheel. Then look under the dashboard on the driver's side for anything plugged into the [diagnostic (OBD) port](/news/obd-port-gps-tracker-what-it-looks-like-how-to-check/), and for wires or tape that look newer than everything around them.",
+        "## Step 4: use an app to fill the gaps",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep looks for Bluetooth tags and is free. Check my vehicle then takes you round the car area by area, compares Bluetooth with the ignition off and on, and uses the phone's magnetic sensor to point you at spots worth a closer look. The first full car check is free too. A car is full of metal, so a strong reading only tells you where to look.",
+        "## What a phone can't do",
+        "A GPS tracker with a SIM card reports over the mobile network, so a Bluetooth scan won't show it. SIM trackers are trickier. The magnet check can help, but look by hand too. A unit wired in behind the trim is harder still. If you have good reason to worry and find nothing, ask a garage to put the car on a ramp, or pay for a [professional sweep](/news/professional-bug-sweep-cost-uk-vs-app/)."
       ],
       "takeaways": [
-        "Outside: bumpers, wheel arches, number plates, front grille and sills. Inside: seats, pockets, glovebox, boot floor, spare wheel well and the OBD port.",
-        "Bluetooth tags (AirTag, SmartTag, Tile) can be picked up by your phone. GPS trackers on mobile data usually need a hands-on search.",
-        "ValeScan's guided vehicle check, magnetic search and Tracker Watch help you work through a car methodically and spot a tag that keeps following you.",
-        "If you find something, photograph it where it is and don't remove it yourself. Get somewhere safe and report it to the police on 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
+        "Think first about who had access: a stranger has seconds, someone with the keys has all the time they like.",
+        "Outside: wheel arches, bumpers, number plates, grille, tow bar, fuel flap and sills. Inside: seats, glovebox, boot floor, spare wheel and OBD port.",
+        "A phone scan can pick up Bluetooth tags. SIM trackers are trickier. The magnet check can help, but look by hand too.",
+        "If you find something, photograph it where it is, leave it in place and get somewhere safe. Call 101, or 999 if you're in danger. The National Stalking Helpline is 0808 802 0300.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "ITV News: AirTags becoming 'weapon of choice of stalkers and abusers' as GPS tracker cases rocket by 317%",
-          "url": "https://www.itv.com/news/2024-04-02/airtags-become-weapon-of-choice-of-stalkers-and-abusers-as-cases-rocket"
+          "name": "YourMechanic: How to find a tracker hidden in your car",
+          "url": "https://www.yourmechanic.com/article/how-to-find-a-tracker-hidden-in-your-car"
+        },
+        {
+          "name": "Jalopnik: How to find a hidden tracking device in your car",
+          "url": "https://www.jalopnik.com/2164721/how-to-find-hidden-tracking-device-car/"
         },
         {
           "name": "Google Android Help: Find unknown trackers",
           "url": "https://support.google.com/android/answer/13658562?hl=en"
         },
         {
-          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
-          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
-        },
-        {
-          "name": "SlashGear: How to find a GPS tracker or AirTag on your car",
-          "url": "https://www.slashgear.com/1772250/how-find-hidden-gps-tracker-airtag-car/"
+          "name": "Apple Support: What to do if you get an alert that an AirTag or tracker is with you",
+          "url": "https://support.apple.com/en-gb/119874"
         }
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection",
-        "gps-tracker-detector-app"
+        "found-a-tracker-on-my-car-what-to-do-uk",
+        "how-to-tell-if-your-car-has-a-hardwired-tracker"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1753183700294-a2dbeb81e168",
@@ -1687,48 +1707,54 @@
     {
       "slug": "bought-a-used-car-check-it-for-a-tracker",
       "date": "2026-12-11",
-      "title": "Bought a used car? Why it's worth checking it for a tracker",
-      "description": "A second-hand car can come with a forgotten AirTag, a finance or insurance tracker, or something worse. What to ask the seller, where to look and how your phone can help.",
-      "kicker": "Tracking devices",
-      "h1": "Just bought a used car? Give it a tracker check",
-      "intro": "When you buy a second-hand car you inherit everything the last owner left in it. Usually that's a parking ticket and some loose change. Sometimes it's a tracker. Most of the time there's an innocent reason, but it's worth knowing, and a check takes about twenty minutes.",
+      "updated": "2026-12-31",
+      "title": "Can a previous owner track my car? Used car checks (UK)",
+      "description": "Yes, if their phone app is still linked or a tracker was left fitted. How to cut off the last owner's access and check a second-hand car for trackers.",
+      "kicker": "Used cars",
+      "h1": "Can the previous owner still track my car?",
+      "intro": "Yes, it can happen. On many newer cars the last owner's phone app can stay linked after the sale and show where the car is, and some can even unlock it. A fitted theft tracker or a forgotten AirTag can do the same, so check all three when you pick the car up.",
       "paragraphs": [
-        "There are three common reasons a used car has a tracker. The first is a previous owner's own tag: lots of people drop an AirTag or Tile in the glovebox or boot as cheap theft protection and forget about it when they sell. The second is a fitted telematics or stolen-vehicle tracker from a finance company, insurer, fleet or dealer, which may still be active. The third is the one to take seriously: a tracker fitted by someone who wants to follow the car, which in theft cases has included tagging a car so it can be found again later.",
-        "Start by asking. Ask the seller or dealer whether the car has, or has ever had, a tracker or black box, and whether any subscription has been cancelled. A fitted tracker usually comes with paperwork. If it's still reporting to someone else, you want it removed or transferred properly.",
-        "Then check the car yourself, parked and with the engine off. Inside: the glovebox, door pockets, under and between the seats, under the boot floor and in the spare wheel well, and the OBD port under the dashboard, where plug-in trackers sit. Outside: under the bumpers, inside the wheel arches, behind the number plates and around the grille. Look for small boxes, black tape and wires that don't belong.",
-        "Use your phone too. Android's Scan now (Settings, Safety & emergency, Unknown tracker alerts) and the iPhone's automatic alerts can pick up an unknown AirTag or compatible tag that's travelling with you, but they may take a few journeys to warn you. ValeScan's guided vehicle check lets you check straight away: it walks you through each area of the car, compares Bluetooth readings with the ignition off and on, and uses your phone's magnetic sensor to help you find metal hidden out of sight. Tracker Watch can then watch the next few drives for a tag that keeps turning up.",
-        "Be clear about the limits. A GPS tracker that only reports over the mobile network won't show up in a Bluetooth scan, and anything switched off can't be detected. That's why the physical check matters most."
+        "## The one most people miss: the car's own app",
+        "The Austrian motoring club ÖAMTC tested this on four electric cars. With the old app still linked, a previous owner could in some cases find the car to within a few metres and lock or unlock it from any distance. The car may not show you that another phone is connected.",
+        "It's easy for a seller to forget. When Which? surveyed more than 14,000 people who had sold a car, about four in five hadn't properly removed their data. Deleting the app from their phone doesn't end their access.",
+        "## How to cut off the last owner",
+        "Look in the car's menu for connected services, remote services or paired devices, and remove any phone that isn't yours. Then set yourself up as the main user in the maker's own app, which on a BMW ends the old owner's access straight away. On a Tesla, open Controls, then Locks, and delete any key you don't recognise. Finish with a factory reset of the screen system if your car has one. On cars that run Google built in, check no one else's account is still signed in.",
+        "Ask the seller to put it in writing that their accounts and apps have been removed. It's much easier to sort out before you've paid.",
+        "## Is there a theft tracker fitted?",
+        "Ask whether the car has a tracker or black box, and who the subscription is with. A proper one can be moved into your name. ScorpionTrack, for example, asks new owners to register with proof of ownership. If the seller had finance, a company car or black box insurance, ask whether that unit was ever taken out.",
+        "## Check for anything left behind",
+        "Lots of people keep an AirTag in the car in case it's stolen. Look in the glovebox, under the seats, under the boot floor and round the spare wheel, then the wheel arches, bumpers and the OBD port. The full routine is in [how to find a tracker on your car](/news/how-to-find-a-tracker-on-your-car-step-by-step/).",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep looks for tags left in the car, the guided check walks you round it, and Tracker Watch can keep an eye out over your first few drives. On iPhone, Apple's own alerts cover AirTags and Tracker Watch covers other makes of tag. No phone app can tell you whether the last owner's account is still linked, so do that part from the car's own menu. SIM trackers are trickier. The magnet check can help, but look by hand too."
       ],
       "takeaways": [
-        "Ask the seller whether the car has, or had, a tracker or black box, and get any subscription cancelled or transferred.",
-        "Check the glovebox, seats, boot floor, spare wheel well, OBD port, bumpers, wheel arches and number plates.",
-        "Run a Bluetooth check and keep an eye on the next few journeys for a tag that keeps following you.",
-        "A forgotten AirTag from the last owner is common and harmless. Anything hidden, taped or wired in deserves a closer look.",
-        "If you find something, photograph it where it is and don't remove it yourself. Get somewhere safe and report it to the police on 101, or 999 if you're in danger. The National Stalking Helpline is on 0808 802 0300.",
+        "Remove the last owner's phone and account in the car's menu, then register yourself as the main user.",
+        "Get it in writing from the seller that their apps and accounts are disconnected.",
+        "Ask about any fitted tracker or black box and have it moved to you or taken out.",
+        "A forgotten AirTag is usually innocent. Something hidden, taped or magnetic isn't: photograph it, leave it in place and call 101, or 999 if you're in danger. National Stalking Helpline: 0808 802 0300.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
+          "name": "Notebookcheck: Used cars, the previous owner's app may still unlock your car",
+          "url": "https://www.notebookcheck.net/Used-cars-The-previous-owner-s-app-may-still-unlock-your-car.1421057.0.html"
+        },
+        {
+          "name": "Which?: High numbers of used cars sold could contain previous owners' personal data",
+          "url": "https://www.which.co.uk/news/article/high-numbers-of-used-cars-sold-could-contain-previous-owners-personal-data-a5tzD1u46JVn"
+        },
+        {
+          "name": "ScorpionTrack: New vehicle owner",
+          "url": "https://scorpiontrack.com/new-vehicle-owner"
+        },
+        {
           "name": "Google Android Help: Find unknown trackers",
           "url": "https://support.google.com/android/answer/13658562?hl=en"
-        },
-        {
-          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
-          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
-        },
-        {
-          "name": "SlashGear: How to find a GPS tracker or AirTag on your car",
-          "url": "https://www.slashgear.com/1772250/how-find-hidden-gps-tracker-airtag-car/"
-        },
-        {
-          "name": "ITV News: AirTags becoming 'weapon of choice of stalkers and abusers' as GPS tracker cases rocket by 317%",
-          "url": "https://www.itv.com/news/2024-04-02/airtags-become-weapon-of-choice-of-stalkers-and-abusers-as-cases-rocket"
         }
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection",
-        "gps-tracker-detector-app"
+        "does-my-car-have-a-built-in-tracker",
+        "how-to-tell-if-your-car-has-a-hardwired-tracker"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1565043666747-69f6646db940",
@@ -1976,23 +2002,31 @@
     {
       "slug": "range-rover-tracker-check-thieves-airtag",
       "date": "2026-12-11",
+      "updated": "2026-12-31",
       "title": "Range Rover tracker check: where thieves hide trackers",
-      "description": "Police and insurers warn that gangs hide cheap trackers on high-value cars to follow them home. Where they put them and how to check your car with your phone.",
-      "kicker": "GPS trackers",
-      "h1": "Range Rover owners: how to check your car for a thief's tracker",
-      "intro": "Range Rovers and other keyless prestige cars are among the most stolen vehicles in the UK. Part of the method, according to police and insurers, is a cheap tracker hidden on the car in a car park, so the gang can follow it to where it's kept overnight and steal it later.",
+      "description": "Thieves tag cars in car parks, follow them home and come back later. Where they hide trackers on Range Rovers and other prestige cars, and how to check yours.",
+      "kicker": "Car theft",
+      "h1": "Where do thieves hide trackers on a Range Rover?",
+      "intro": "Usually on the outside, somewhere quick to reach in a car park: the wheel arches, behind the fuel flap, round the tow bar and under the bumpers. The idea is to follow the car home and come back for it at night. A two-minute walk round after parking somewhere busy is a good habit.",
       "paragraphs": [
-        "In 2023 the RAC reported warnings that organised gangs were using small luggage-style trackers to follow drivers and steal cars, sometimes to order. A police report described a car shipped towards Africa with a tracker hidden in its roof lining; officers stopped the shipment at a Belgian port. DC Chris Piggott of the National Vehicle Crime Intelligence Service said these tags can be detected and disabled, and urged drivers to learn how.",
-        "Insurer NFU Mutual warned the same year that criminals were using AirTags and similar devices on high-value cars, and noted a Range Rover recovered with an AirTag still in it before it could be shipped abroad. Range Rovers were described as a common target in the South East and the Midlands.",
-        "The RAC listed the places these tags tend to go: wheel arches, behind the fuel cap, in roof linings and in storage areas. In our experience you should add the area under the front and rear bumpers, behind the number plate, under the seats, the spare wheel well and the OBD port under the dashboard.",
-        "Bluetooth tags give themselves away if you know how to look. Your phone's unknown tracker alert may warn you after a drive. ValeScan's Bluetooth scan shows tags near the car, so you can walk round it with your phone and see the signal get stronger. Tracker Watch flags a tag that keeps turning up wherever you go, with a map. For hard-wired GPS units that use mobile data, which don't appear in a Bluetooth scan, the magnetic search and guided vehicle check help you find metal boxes and magnets where they shouldn't be.",
-        "Trackers are only part of the risk with keyless cars. Insurers also recommend keeping keys in a signal-blocking pouch, using a steering wheel lock and parking in well-lit, overlooked places."
+        "## Why they do it",
+        "The RAC has reported warnings that organised gangs use small luggage-style tags to follow drivers and steal cars, sometimes to order. Insurer NFU Mutual gave the same warning about high-value cars, and mentioned a Range Rover recovered with an AirTag still inside it. The tag costs very little and saves following you home in person.",
+        "## Where to look",
+        "The RAC's list for these tags is wheel arches, behind the fuel cap, roof linings and storage areas. Police in Ontario, Canada found them next to fuel caps, behind tow hitches and under bumpers. On a tall 4x4 that means reaching right up into the arches and along the back of the rear bumper, because there's plenty of room up there.",
+        "## The two-minute walk round",
+        "Do it after a busy car park, a show, an airport or a valet. Open the fuel flap, feel behind the tow bar cover, run a hand along the back of each bumper and up inside each arch, and look at anything stored on the outside. If you want the full version, use our [step-by-step car check](/news/how-to-find-a-tracker-on-your-car-step-by-step/).",
+        "## What your phone can do",
+        "iPhones and Android phones warn you about an unknown AirTag that travels with you, but not straight away, and thieves only need one trip. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep lets you look for tags before you set off, and Active Hunt gets warmer as you close in on one. Tracker Watch can keep looking while you drive. On iPhone it covers other makes of tag and leaves AirTags to Apple's own alerts. SIM trackers are trickier. The magnet check can help, but look by hand too.",
+        "## If you think you've been followed home",
+        "Finding a tag on your drive means someone may already know where the car lives. Leave it in place, photograph it and ring the police, on 999 if anyone is there now. Ask them what to do with the car that night, and put it in a locked garage if you have one.",
+        "## Make the car harder to take",
+        "A tag only tells them where it is. Keep keys in a signal-blocking pouch well away from the door, use a proper steering wheel lock, and park behind a gate or in a garage if you can. A theft tracker of your own won't stop them, but it can help get the car back."
       ],
       "takeaways": [
-        "Thieves tag high-value cars in car parks and follow them home. A check after visits to busy car parks, shows or dealerships is worth doing.",
-        "Hiding spots: wheel arches, fuel cap, roof lining, boot storage, bumpers, number plate, under seats and the OBD port.",
-        "Use a Bluetooth scan to walk round the car and Tracker Watch to spot a tag that follows you. Use the magnetic search for hidden metal units.",
-        "Found one? Don't remove it. Photograph it where it is and call the police, as it may help them catch the gang.",
+        "Look where someone can reach in seconds: wheel arches, fuel flap, tow bar and under the bumpers.",
+        "Do a quick walk round after busy car parks, shows, airports and valets.",
+        "Run a Bluetooth sweep before you drive home, as phone alerts can come too late. SIM trackers are trickier. The magnet check can help, but look by hand too.",
+        "Found one? Photograph it, leave it in place and call 101, or 999 if someone is there now.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
@@ -2003,11 +2037,20 @@
         {
           "name": "Honest John: Warnings of thieves using AirTags to steal high-value cars",
           "url": "https://honestjohn.co.uk/news/owning/2023-04/warnings-of-thieves-using-airtags-to-steal-high-value-cars"
+        },
+        {
+          "name": "RAC: Warning as household tracking devices are revealed as latest car theft aid",
+          "url": "https://www.rac.co.uk/drive/news/driving-law/warning-as-household-tracking-devices-are-revealed-as-latest-car-theft-aid"
+        },
+        {
+          "name": "Start Rescue: Car theft in 2026, how to keep your vehicle safe",
+          "url": "https://www.startrescue.co.uk/breakdown-cover/motoring-advice/safety-and-security/car-theft-in-2026-how-to-keep-your-vehicle-safe"
         }
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "airtag-found-on-stolen-range-rover-car-thieves-trackers",
+        "motorbike-tracker-check-thieves-gps"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1767274592417-c986b7619c8c",
@@ -2019,39 +2062,49 @@
     {
       "slug": "hire-car-rental-car-tracker-check",
       "date": "2026-12-11",
-      "title": "Do hire cars have trackers? What's normal and what isn't",
-      "description": "Many rental fleets have built-in telematics. That's normal. A tag stuck under the bumper isn't. How to tell the difference and check a hire car in five minutes.",
-      "kicker": "GPS trackers",
-      "h1": "Hire car trackers: what's normal and what isn't",
-      "intro": "If you rent a car, it's quite likely the rental company can see where it is. That's usually in the small print, and it isn't what this guide is about. The worry is a tracker someone else has put on the car, or one placed on it while it's parked near your hotel or home.",
+      "updated": "2026-12-31",
+      "title": "Do hire cars have trackers? What rental firms can see",
+      "description": "Many hire cars can report where they are, and it's in the small print. What Europcar and Enterprise say they collect, and how to spot a tracker that isn't theirs.",
+      "kicker": "Hire cars",
+      "h1": "Do hire cars have trackers in them?",
+      "intro": "Often, yes. Many hire cars are connected cars that can send their location to the rental firm, and the firm's privacy policy will say so. That's normal. A loose tag or a magnetic box stuck to the outside is not, and it's worth a five-minute look before you drive off.",
       "paragraphs": [
-        "Rental and leasing firms commonly use telematics to protect their fleet, track mileage and recover stolen cars. These systems are usually wired into the car's electrics or built into its connected services by the manufacturer, and they're covered by the rental company's privacy policy. If you want to know what's collected, ask at the desk or read the policy before you sign.",
-        "The car itself can also give away more than you expect. Privacy International rented several connected cars and found every one held readable data from earlier drivers, including past locations, phone identifiers and destinations entered into the sat nav. Delete your paired phone and saved destinations before you hand the car back.",
-        "What isn't normal is a separate device you can see or reach: a coin-sized Bluetooth tag in a wheel arch, a small black box held on by a magnet under the bumper, or anything taped up under the dashboard. If you're travelling because you're getting away from someone, or a car has been parked in the same place for days, it's worth a quick check.",
-        "ValeScan's Bluetooth scan shows tags around the car so you can walk round it and see whether one gets stronger in a particular spot. The guided vehicle check takes you through the interior and exterior one place at a time, and the magnetic search helps you find magnets and metal where there shouldn't be any. Tracker Watch runs while you drive and flags a device that keeps turning up in different places.",
-        "If you find something, photograph it and call the rental company and the police. Don't assume it's the firm's: their telematics won't be stuck on with a magnet."
+        "## What the rental firms say they collect",
+        "Europcar's UK policy says that if you rent one of its connected vehicles, it collects the car's location along with mileage, fuel, tyre pressure, damage and how hard you accelerate and brake. It normally keeps that for 12 months.",
+        "Enterprise says its vehicles may have GPS and mobile connections, and that precise location is used for things like roadside help, finding stolen or abandoned cars and the return process. It also says cars may have cameras or driver-assistance sensors, inside or out, that record. If a camera pointing into the car bothers you, ask about it at the desk.",
+        "## Can they see where I've been?",
+        "Assume a connected hire car can report where it is at any time during the rental. If you want to know exactly what's switched on, ask before you sign, or read the vehicle or telematics part of the privacy policy. Don't unplug or cover anything that belongs to the car, as you could end up paying for it.",
+        "## What your own phone leaves behind",
+        "When you pair a phone, the car can store your data. Enterprise says to delete it before you hand the car back, and to remove the car from any maker's app you used. Privacy International found old drivers' phone names and past locations in the hire cars it checked. Clear paired phones, sat nav history and any accounts you signed in to.",
+        "## Checking for a tracker that isn't theirs",
+        "A rental firm's kit is built in or wired in. It isn't stuck on with a magnet. Feel inside the wheel arches and behind the bumpers, look under the seats and boot floor, and glance at the OBD port. If something is plugged in there, it may well be the firm's, so ring and ask.",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep takes a moment and looks for Bluetooth tags left in the car, which could just be a set of keys the last driver lost. It won't show you the rental firm's own tracking. SIM trackers are trickier. The magnet check can help, but look by hand too."
       ],
       "takeaways": [
-        "Built-in rental telematics are common and covered by the rental agreement. A loose tag or magnetic box is not.",
-        "Before you drive off, walk round the car with a Bluetooth scan and check wheel arches, bumpers, under the seats and the boot.",
-        "Before you return it, delete your phone from the infotainment system and clear saved destinations.",
-        "If you find something, photograph it and report it to the rental company and the police.",
+        "Built-in tracking on a hire car is common and should be in the privacy policy.",
+        "Before you hand it back, delete your phone, sat nav history and any accounts from the car.",
+        "A loose tag or a magnetic box isn't the rental firm's. Photograph it, leave it in place, and call the firm and the police: 101, or 999 if you're in danger.",
+        "If you think someone is following you, the National Stalking Helpline is 0808 802 0300.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "Privacy International: New report shows how car rental companies are failing to protect drivers' information",
-          "url": "https://privacyinternational.org/node/988"
+          "name": "Europcar UK: Privacy policy (PDF)",
+          "url": "https://www.Europcar.co.uk/files/live/sites/Europcar.co.uk/files/TandCs%20and%20legal%20docs/EuropcarUKPrivacyPolicy.pdf"
         },
         {
-          "name": "Geotab UK: How telematics protects leasing and rental fleet assets",
-          "url": "https://www.geotab.com/uk/blog/telematics-leasing-rental-fleet/"
+          "name": "Enterprise Mobility: Global consumer privacy policy",
+          "url": "https://www.enterprisemobility.com/en_gb/privacy/privacy-policies/global-consumer-privacy-policy.html"
+        },
+        {
+          "name": "Privacy International: New report shows how car rental companies are failing to protect drivers' information",
+          "url": "https://privacyinternational.org/node/988"
         }
       ],
       "relatedGuides": [
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection",
-        "gps-tracker-detector-app"
+        "does-my-car-have-a-built-in-tracker",
+        "airport-parking-christmas-check-car-for-tracker"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1653565217811-85b41bcd1edb",
@@ -2511,23 +2564,30 @@
     {
       "slug": "signs-your-car-is-being-tracked",
       "date": "2026-12-11",
-      "title": "Signs your car is being tracked, and how to check for sure",
-      "description": "Someone always knows where you've been. Your phone shows an unknown tracker alert. A new scratch under the bumper. The warning signs, and a step-by-step check.",
+      "updated": "2026-12-31",
+      "title": "How to tell if your car is being tracked: the real signs",
+      "description": "The strongest sign is someone knowing where you've been. Which other signs matter, which ones don't, and how to check your car properly.",
       "kicker": "GPS trackers",
-      "h1": "Is my car being tracked? The signs, and how to check",
-      "intro": "Most people who find a tracker on their car start with a feeling: someone turns up where they shouldn't, or knows things they shouldn't. That feeling is worth taking seriously, and it's easy to check.",
+      "h1": "How can you tell if your car is being tracked?",
+      "intro": "The strongest sign isn't on the car at all. It's someone knowing where you've been when you haven't told them. After that, look for an unknown tracker alert on your phone, a box or tag you don't recognise, or something new plugged in under the dashboard. A tracker often gives no sign, so if you're worried, check.",
       "paragraphs": [
-        "The strongest sign is someone knowing where you've parked or been without you telling them, especially an ex-partner or someone you've fallen out with. In case after case we've covered, the victim noticed that first. In the ITV case behind the 'Once Is Enough' campaign, the victim's iPhone warned her about an unknown tracker, and mechanics found it stuck under her bumper, linked to her ex's phone.",
-        "Other signs: an unknown tracker alert on your phone after driving; a small box, tag or wire you don't recognise; scuffs or clean patches under the bumpers or in the wheel arches where something has been stuck on; a new device plugged into the OBD port under the dashboard; or a car that's been to a garage, valeter or dealer you don't trust.",
-        "Thieves use trackers too. The RAC has reported gangs hiding cheap tags on high-value cars in car parks so they can follow them home, in wheel arches, behind the fuel cap, in roof linings and storage areas.",
-        "How to check: start with your phone. Let unknown tracker alerts do their job, and on Android tap Scan now under Safety & emergency. ValeScan's Bluetooth scan lets you walk round the car and watch for a tag getting stronger, and Tracker Watch flags a device that keeps following you over days. GPS trackers that use mobile data don't show up on Bluetooth, so use the magnetic search and the guided vehicle check to go round the bumpers, arches, number plate, seats, boot and OBD port by hand.",
-        "If you find one, don't remove it straight away. Photograph it in place, note the date and place, and report it to the police. Removing it tells whoever fitted it that you know."
+        "## Signs worth taking seriously",
+        "Someone mentions a place you've been, or keeps turning up where you are. Your phone says a tracker is moving with you. You find a clean patch, fresh tape or a new scuff under a bumper or in a wheel arch. A wire or plug under the dashboard wasn't there before. Any one of those is reason enough to do a proper check.",
+        "In a case ITV News reported in October 2026, a woman's iPhone warned her about an unknown tracker, and mechanics found it stuck under her bumper. It was linked to her ex's phone.",
+        "## Signs that usually mean something else",
+        "A flat battery is far more often an old battery. Radio crackle, a warning light or a slow sat nav nearly always have a dull explanation. A single tracker alert can be a passenger's keys or something left in the boot: here are the [innocent reasons for an alert](/news/unknown-tracker-alert-innocent-reasons-how-to-tell/).",
+        "## It might not be the car",
+        "If someone knows where you are even when you've walked or got the bus, the car isn't the answer. Look at location sharing on your phone, shared family accounts, and your bag or coat. If they only know when you've driven, check the car and [the car's own app](/news/does-my-car-have-a-built-in-tracker/), which an ex may still be signed in to.",
+        "## How to check",
+        "Think about who could have got to the car, then search where they could reach. Our [step-by-step car check](/news/how-to-find-a-tracker-on-your-car-step-by-step/) covers it in order. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep is a free first look for Bluetooth tags, and Tracker Watch can keep looking over the next few days. On iPhone, Apple's alerts cover AirTags and Tracker Watch covers other makes. SIM trackers are trickier. The magnet check can help, but look by hand too.",
+        "## Keep a note",
+        "Write down each time someone knew something they shouldn't, with the date and what was said. If it does turn out to be stalking, that record helps the police as much as the tracker itself. You can ring the National Stalking Helpline on 0808 802 0300 without having found anything."
       ],
       "takeaways": [
-        "Main warning sign: someone knows where you've been. Take it seriously.",
-        "Look for unknown tracker alerts, unfamiliar boxes or tags, scuffs under bumpers and anything in the OBD port.",
-        "Check with a Bluetooth scan, Tracker Watch over a few days, and a magnetic, hands-on search for GPS units.",
-        "Photograph it, don't remove it, report it. 999 if you're in danger. National Stalking Helpline: 0808 802 0300.",
+        "The main sign is someone knowing where you've been. Trust it and check.",
+        "A flat battery or radio crackle on its own rarely means a tracker.",
+        "If they know where you are on foot too, look at your phone, accounts and bag as well as the car.",
+        "If you find something, photograph it where it is, leave it in place and get somewhere safe. Call 101, or 999 if you're in danger. The National Stalking Helpline is 0808 802 0300.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
@@ -2536,18 +2596,22 @@
           "url": "https://www.itv.com/news/2026-10-12/domestic-abuse-survivor-demands-law-change-after-ex-tracks-her-car"
         },
         {
-          "name": "RAC: Car criminals using cheap tracking devices to target drivers",
-          "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
-        },
-        {
           "name": "Google Android Help: Find unknown trackers",
           "url": "https://support.google.com/android/answer/13658562?hl=en"
+        },
+        {
+          "name": "Apple Support: What to do if you get an alert that an AirTag or tracker is with you",
+          "url": "https://support.apple.com/en-gb/119874"
+        },
+        {
+          "name": "Metropolitan Police: Protection from online stalking and harassment",
+          "url": "https://www.met.police.uk/advice/advice-and-information/beta-stalking-and-harassment/protection-from-online-stalking-and-harassment/"
         }
       ],
       "relatedGuides": [
+        "how-to-find-a-tracker-on-your-car-step-by-step",
         "check-car-for-gps-tracker",
-        "airtag-tracker-detection",
-        "gps-tracker-detector-app"
+        "is-my-partner-tracking-me-phone-car-how-to-check"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1651933701093-00325458fbd4",
@@ -2901,33 +2965,50 @@
     {
       "slug": "found-a-tracker-on-my-car-what-to-do-uk",
       "date": "2026-12-11",
+      "updated": "2026-12-31",
       "title": "Found a tracker on your car? What to do next (UK)",
-      "description": "Don't rip it off and bin it. How to record it, find out who owns an AirTag, report it to police, and check the rest of the car for a second device.",
+      "description": "Leave it where it is, photograph it and call 101, or 999 if you're in danger. How to read an AirTag's serial number and who to ring in the UK.",
       "kicker": "GPS trackers",
-      "h1": "I've found a tracker on my car. What now?",
-      "intro": "Finding a tracker is frightening, and the instinct is to pull it off and throw it away. Don't, at least not yet. What you do in the next ten minutes can make the difference between a police report that goes nowhere and one that leads somewhere.",
+      "h1": "I've found a tracker on my car. What do I do?",
+      "intro": "Leave it where it is, take photos, get somewhere safe and ring the police on 101, or 999 if you're in danger. Don't pull it off or switch it off yet. That tells whoever put it there that you know, and it can spoil evidence.",
       "paragraphs": [
-        "First, make sure you're safe. If you think the person who fitted it is nearby or you're in danger, leave and call 999. Otherwise, photograph the tracker exactly where it is, with something to show the location on the car, and note the date, time and place.",
-        "If it's an AirTag or other Find My tag, hold an iPhone or an NFC-capable Android phone against it. Apple says this shows the serial number and part of the owner's phone number or email address. Screenshot it. Police can ask Apple for the account details behind a serial number. If it's a GPS unit with a SIM card, note any markings and don't open it.",
-        "Report it. Call 101, or 999 in an emergency. Tell them where it was, show them your photos and any phone alerts, and explain anything else that has happened, such as messages or someone turning up where you are. Stalking and harassment depend on a course of conduct, so other incidents matter, as ITV's 'Once Is Enough' case showed. The National Stalking Helpline (0808 802 0300) can help you through it.",
-        "Check for a second device. People who fit one tracker often fit another, sometimes a Bluetooth tag and a GPS unit together. Go round the bumpers, wheel arches, number plate, seats, boot and OBD port. ValeScan's Bluetooth scan helps you find more tags, the magnetic search helps you find magnetic GPS units, and the guided vehicle check makes sure you don't miss a spot.",
-        "Then keep watching. Turn on ValeScan's Tracker Watch so you'll know if a new device starts following you, and keep its PDF report for the police. Disabling or removing a tracker tells its owner you've found it, so get advice on timing if you're worried about how they'll react."
+        "## The first ten minutes",
+        "If you think the person is nearby, or you feel in danger, leave and call 999. If not, take one photo close up and one from further back that shows which part of the car it's on. Write down the date, time and place. If you have to touch it, wear gloves.",
+        "Remember the tracker is still reporting. Don't drive it to a friend's address or a refuge that you want kept private. If you're planning to leave someone, talk to the helpline below before you move the car, and use a phone that person has never had access to.",
+        "## If it's an AirTag or similar tag",
+        "Hold the top of an iPhone, or the back of an Android phone with NFC, against the white side. A notification opens a page with the serial number and the last four digits of the phone number it was registered with. Take a screenshot for the police. Our guide on [finding out who owns an AirTag](/news/how-to-find-out-who-owns-an-airtag/) explains what the police can do with it.",
+        "## If it's a black box or a plug-in unit",
+        "Photograph any label, number or SIM slot you can see without opening it. Before you assume the worst, check your paperwork. A finance agreement, black box insurance policy, company car policy or a previous owner's theft tracker can all explain a fitted unit. A magnetic box stuck under a bumper is not how those are normally fitted.",
+        "## Reporting it",
+        "Tell the police where it was and show them your photos. Mention anything else that has happened, such as messages, or someone turning up where you are, even if it seemed small at the time. The Met Police say to report a tracker if you think it's part of a pattern of stalking or harassment, or to tell the officer you already deal with. The National Stalking Helpline, 0808 802 0300, can talk you through it first if you'd rather. [Is it illegal to put a tracker on someone's car?](/news/is-it-illegal-to-put-a-tracker-on-someones-car-uk/) covers the law.",
+        "## Check for a second one",
+        "Finding one doesn't mean there's only one, so finish the search. Use our [step-by-step car check](/news/how-to-find-a-tracker-on-your-car-step-by-step/), and look through bags and coats as well. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Quick Sweep looks for Bluetooth tags, and the guided car check takes you round the places people miss. SIM trackers are trickier. The magnet check can help, but look by hand too.",
+        "## When can I remove it?",
+        "Ask the police first. Once they've recorded it, or if they tell you to go ahead, an AirTag can be switched off by taking out its battery, and your phone's alert shows you how. Switching off your own Bluetooth or location does nothing to stop it."
       ],
       "takeaways": [
-        "Stay safe, then photograph the tracker in place with the date, time and location.",
-        "Tap an AirTag with your phone to see its serial number and part of the owner's contact details. Screenshot it.",
-        "Report it on 101 or 999, with any other incidents. National Stalking Helpline: 0808 802 0300.",
-        "Check for a second device with a Bluetooth scan, magnetic search and the guided vehicle check, then run Tracker Watch.",
+        "Photograph it in place, note the date, time and location, and don't remove it straight away.",
+        "It's still reporting where the car is, so think about where you drive next.",
+        "Tap an AirTag with a phone to see its serial number and the last four digits of the owner's number.",
+        "Call 101, or 999 if you're in danger. National Stalking Helpline: 0808 802 0300.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "Apple Personal Safety User Guide: What to do if you get an alert that an AirTag or other Find My accessory is with you",
-          "url": "https://support.apple.com/guide/personal-safety/ips139b15fd9/web"
+          "name": "Apple Support: What to do if you get an alert that an AirTag or tracker is with you",
+          "url": "https://support.apple.com/en-gb/119874"
         },
         {
-          "name": "ITV News: Domestic abuse survivor demands law change after ex tracks her car",
-          "url": "https://www.itv.com/news/2026-10-12/domestic-abuse-survivor-demands-law-change-after-ex-tracks-her-car"
+          "name": "Metropolitan Police: Protection from online stalking and harassment",
+          "url": "https://www.met.police.uk/advice/advice-and-information/beta-stalking-and-harassment/protection-from-online-stalking-and-harassment/"
+        },
+        {
+          "name": "Jalopnik: How to find a hidden tracking device in your car",
+          "url": "https://www.jalopnik.com/2164721/how-to-find-hidden-tracking-device-car/"
+        },
+        {
+          "name": "Google Android Help: Find unknown trackers",
+          "url": "https://support.google.com/android/answer/13658562?hl=en"
         },
         {
           "name": "Crown Prosecution Service: Stalking or Harassment legal guidance",
@@ -2936,8 +3017,8 @@
       ],
       "relatedGuides": [
         "tracker-alert",
-        "check-car-for-gps-tracker",
-        "airtag-tracker-detection"
+        "how-to-find-a-tracker-on-your-car-step-by-step",
+        "how-to-disable-an-airtag-tracking-you"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1696276938988-174b1bbc764c",
@@ -3193,43 +3274,55 @@
     {
       "slug": "does-my-car-have-a-built-in-tracker",
       "date": "2026-12-11",
-      "title": "Does my car have a built-in tracker? How to tell",
-      "description": "Many modern cars report their location to the maker, and some insurers fit black boxes. How to tell factory telematics from a tracker someone has hidden on your car.",
+      "updated": "2026-12-31",
+      "title": "Does my car have a built-in tracker? How to check",
+      "description": "Many newer cars can report their location to the maker or an app. How to check yours, who can see it, whether eCall tracks you, and how to turn it off.",
       "kicker": "GPS trackers",
-      "h1": "Built-in car trackers vs hidden ones: how to tell the difference",
-      "intro": "If you're worried about being tracked, it's unsettling to learn your car may already report its location. Many newer cars do. That's different from someone secretly fitting a tracker, and it's worth knowing which is which.",
+      "h1": "Does my car have a built-in tracker?",
+      "intro": "If your car has its own phone app, live traffic or remote locking, it can probably report its location. The SOS button on its own doesn't mean you're being tracked. To check yours, look in the car's privacy or connected services menu and in the maker's app, and see whose account it's linked to.",
       "paragraphs": [
-        "Connected cars. Many modern cars have a built-in SIM for emergency calls, remote apps, sat nav traffic and stolen-vehicle tracking. The data usually goes to the manufacturer or an app linked to the owner's account. If you share a car or a car account with an ex, check who still has the app and remove them, because a car app can show the car's location.",
-        "Insurance and company boxes. Black-box insurance policies and company fleet telematics use a box fitted by a professional or a plug-in unit, and you should have agreed to it in your policy or employment terms. RAC Business has noted that many staff worry about 24-hour tracking, and some systems let drivers switch tracking off outside work.",
-        "Data left in the car. Privacy International found that rental cars held readable data from earlier drivers, including past locations and destinations. If you've sold or shared a car, wipe your phone and destinations from its system.",
-        "Hidden trackers. What's not normal is a separate device you didn't agree to: a Bluetooth tag in a wheel arch, a magnetic GPS box under the bumper, a gadget in the OBD port, or something taped under a seat. The RAC has reported thieves using cheap tags to follow cars home, and stalkers use the same kit.",
-        "To check for planted devices, ValeScan's Bluetooth scan helps you find tags, Tracker Watch flags one that keeps following you, and the magnetic search and guided vehicle check take you round the bumpers, arches, number plate, seats, boot and OBD port by hand."
+        "## How to check your own car",
+        "Look on the car's screen for menus called connected services, data sharing, location services or privacy. Then look in the maker's app, because the two don't always match. The handbook and the maker's privacy policy say what's collected. The Vehicle Privacy Report from Privacy4Cars is a free website that gives you a summary from the car's VIN, though it's a US service, so it may not know every UK car.",
+        "## Does the SOS button track me?",
+        "No. National Highways says eCall, fitted to most new cars and vans since April 2018, isn't a black box and doesn't follow your movements. It sends your location only when the airbags go off or someone presses the button.",
+        "## Who can see the location?",
+        "Usually the car maker, and anyone signed in to the car's app. That second one matters if you've shared a car or an account with an ex, or bought the car second-hand. Check who is listed as main user, remove anyone who shouldn't be there and change the password. We cover used cars in [can a previous owner still track my car?](/news/bought-a-used-car-check-it-for-a-tracker/).",
+        "If you're worried about how someone will react to losing access, speak to the National Stalking Helpline on 0808 802 0300 before you change anything, because they may notice straight away.",
+        "## Can I turn it off?",
+        "Often, at least in part. Some makers give you one switch and others have a list. You may lose things like remote start, live traffic or roadside help, and theft recovery if the car has it.",
+        "## Trackers someone else fitted",
+        "A finance company, insurer, fleet or earlier owner may have added a unit, and it should be in the paperwork. These are usually wired in or plugged in: see [how to tell if your car has a hardwired tracker](/news/how-to-tell-if-your-car-has-a-hardwired-tracker/).",
+        "A magnetic box or loose tag you know nothing about is a different matter. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. It looks for Bluetooth tags and walks you round the car by hand. It can't tell you what the car itself sends to the maker. SIM trackers are trickier. The magnet check can help, but look by hand too."
       ],
       "takeaways": [
-        "Factory connected services can share your car's location with whoever has the car app. Check who has access.",
-        "Insurance and fleet boxes should be in your agreement. Ask if you're not sure.",
-        "A loose tag, magnetic box or unfamiliar OBD plug-in is not normal. Check for those with a Bluetooth scan, magnetic search and the guided vehicle check.",
-        "Found something? Photograph it, leave it, and report it to the police.",
+        "If the car has a phone app, it can probably report its location. Check whose account it's linked to.",
+        "The eCall SOS system only sends your location in a crash or when the button is pressed.",
+        "You can often switch off some or all of the sharing in the car's menu and the maker's app.",
+        "Found a device you don't recognise? Photograph it, leave it in place and call 101, or 999 if you're in danger.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "Privacy International: New report shows how car rental companies are failing to protect drivers' information",
-          "url": "https://privacyinternational.org/node/988"
+          "name": "Engadget: Car location tracking and how to opt out",
+          "url": "https://engadget.com/2312168/car-location-tracking-how-to-opt-out"
+        },
+        {
+          "name": "National Highways: eCall",
+          "url": "https://nationalhighways.co.uk/road-safety/ecall/"
+        },
+        {
+          "name": "Notebookcheck: Used cars, the previous owner's app may still unlock your car",
+          "url": "https://www.notebookcheck.net/Used-cars-The-previous-owner-s-app-may-still-unlock-your-car.1421057.0.html"
         },
         {
           "name": "RAC Business: Tackling telematics and its privacy issues",
           "url": "https://rac.co.uk/business/news-advice/telematics-privacy"
-        },
-        {
-          "name": "RAC: Car criminals using cheap tracking devices to target drivers",
-          "url": "https://www.rac.co.uk/drive/news/motoring-news/car-criminals-using-cheap-tracking-devices-to-target-drivers"
         }
       ],
       "relatedGuides": [
-        "check-car-for-gps-tracker",
-        "airtag-tracker-detection",
-        "gps-tracker-detector-app"
+        "how-to-tell-if-your-car-has-a-hardwired-tracker",
+        "bought-a-used-car-check-it-for-a-tracker",
+        "check-car-for-gps-tracker"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1777175013707-a0f238d65325",
