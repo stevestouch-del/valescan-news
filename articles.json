@@ -6847,38 +6847,56 @@
     {
       "slug": "airpods-detected-moving-with-you-not-mine",
       "date": "2026-12-19",
-      "updated": "2026-12-27",
-      "title": "\"AirPods Detected\" moving with you, not yours? What to do",
-      "description": "\"AirPods Detected\" means someone else's AirPods, away from their owner, have been moving with you. Usually they were left behind or borrowed. How to find them, see whose they are and when to worry.",
+      "updated": "2027-01-01",
+      "title": "\"AirPods Detected\" moving with you: what it means",
+      "description": "It means AirPods linked to someone else's Apple Account have been moving with you. What to do if they're not yours, if they're your own, or if they belong to family.",
       "kicker": "Tracker alerts",
-      "h1": "\"AirPods Detected\" moving with you, but they're not yours: what does it mean?",
-      "intro": "It means your iPhone has noticed someone else's AirPods, separated from their owner, moving with you over time. Most often they've been borrowed, or left in your car or bag by a friend or relative. AirPods can show their owner a location, though, so take two minutes to play a sound, look for them and see whether the alert comes back.",
+      "h1": "\"AirPods Detected\" moving with you: what does it mean?",
+      "intro": "Your iPhone has noticed AirPods that aren't linked to your Apple Account, away from their owner, moving with you. Most often they've been borrowed or left in your car or bag, and sometimes they're your own pair still linked to someone else. AirPods can show their owner a location, though, so take two minutes to play a sound and find them.",
       "paragraphs": [
-        "Which AirPods set it off? Apple's alert covers the models that use its Find My network: AirPods 3, AirPods 4 with Active Noise Cancellation, AirPods Pro and AirPods Max. Apple's AirPods guide also lists AirPods 5 with the Wireless Charging Case as a Find My model. You may see \"AirPods Detected\", \"AirPods Pro Detected\" or \"AirPods Max Detected\". If it says \"Unknown Accessory Detected\" instead, it could still be AirPods: Apple uses that wording when Find My can't connect to the item or to its server. It doesn't use it for AirTags.",
-        "Can someone track you with AirPods? Yes, but not as well as with an AirTag. Apple says that with the Find My network switched on, the owner can see where their AirPods are for up to 24 hours after they last connected to one of the owner's devices. After that, the trail should go cold unless they connect again. So a pair forgotten in your car is a poor long-term tracker. If the pair belongs to someone you see or live with, it can reconnect often, so the 24 hours alone isn't a reason to ignore the alert.",
-        "The likely innocent reasons. A friend or relative left them in your car, coat or bag. You've borrowed them, or picked up the wrong case at work or the gym. You've been on a long train or coach journey near somebody's lost pair. Or they really are yours, but second-hand: AirPods can stay linked to the last owner's Apple Account. If setting them up says they're paired to another Apple Account, ask the seller to remove them in Find My or at icloud.com/find. If they can't, Apple says resetting the AirPods stops them sharing your location with the previous owner, though you still won't be able to link them to your own account.",
-        "How to find them on an iPhone. Tap the alert, tap Continue, then Play Sound, and listen somewhere quiet. Check coat pockets, the bottom of your bag, under and between the car seats, the door bins and the boot. If Find Nearby is offered, it can guide you closer. No Play Sound button? Apple says the AirPods may no longer be with you, or may be back near their owner. If they were with you overnight, their identifier may have changed. Dismissed the alert by accident? Open Find My, tap Items and scroll to the bottom to see unknown items detected with you.",
-        "On Android. Go to Settings, then Safety & emergency, then Unknown tracker alerts, and tap Scan now. It takes about 10 seconds. Google says the feature covers AirTags, plus tags and headphones that work with its own Find Hub network. It doesn't name AirPods, so a clean result there doesn't rule them out.",
-        "How to look for them with ValeScan. ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Run a Bluetooth scan and look down the results for Apple entries you don't recognise, such as \"Apple Find My accessory\" or \"Apple, Inc. BLE device\". The app may not be able to tell you it's a pair of AirPods, and your own Apple devices can appear too. Tap an entry and choose Active Hunt, then move slowly: the reading climbs as the signal gets stronger. It's a relative reading, not a distance. Then drive or walk somewhere else and scan again. Anything unfamiliar that's still strong is worth finding. A phone can't pick up AirPods that are flat or not transmitting, or a GPS tracker that only uses the mobile network.",
-        "When to take it seriously. The alert keeps returning in different places. You find the AirPods somewhere they couldn't have fallen by accident. Someone you're worried about knows where you've been. If any of those fit, screenshot the alert and photograph the AirPods where they are before you touch anything. The alert also offers Instructions to Disable, which stops the owner getting location updates. That can tip them off, so think about your safety first. Switching off Bluetooth or Find My on your own phone won't stop them seeing the location.",
-        "Who to call. If you're in danger, call 999. If you feel unsafe, go somewhere public and report it to the police on 101. For advice about stalking, the National Stalking Helpline is on 0808 802 0300, on weekdays. If you're simply holding someone's lost AirPods, open Find My, tap Items, scroll to the bottom and tap Identify Found Item, or hand them in."
+        "## If they're not yours: find them",
+        "Screenshot the alert, tap it, tap Continue, then Play Sound, and listen somewhere quiet. Check coat pockets, the bottom of your bag, under and between the car seats, the door bins and the boot. Look for a single earbud as well as the case.",
+        "Find Nearby, which points you to the item with distance and direction, only works for AirPods if it's an AirPods Pro 3 charging case and your iPhone has Ultra Wideband. With any other pair, go by the sound.",
+        "No Play Sound button? Apple says the AirPods may no longer be with you, may be near their owner, or may have changed their ID if they were with you overnight. To get back to an alert you've closed, open Find My, tap Items and scroll to the bottom.",
+        "## If they're your own AirPods",
+        "Plenty of people on Apple's forums report this. AirPods can only be linked to one Apple Account, so the likely reason is that yours are still linked to a partner's, a child's or a previous owner's.",
+        "Open Find My, tap Devices and see if they're listed as yours. If they're not, ask whoever had them first to choose Remove This Device in their own Find My, or at icloud.com/find. Then go to Settings on your iPhone, tap the AirPods' name, tap Forget This Device and pair them again.",
+        "Still getting the alert? Reset them. Put them in the case, shut the lid for 30 seconds, then open it. On AirPods 1 to 3 and AirPods Pro 1 and 2, hold the button on the back for about 15 seconds. On AirPods 4, AirPods 5 and AirPods Pro 3, double-tap the front of the case three times. The light should flash amber, then white. Apple doesn't promise this stops the alert, so if it carries on, contact Apple Support.",
+        "Bought them second-hand and can't reach the seller? You won't be able to link them to your account, but Apple says a reset stops the last owner seeing where they are.",
+        "## If they belong to family",
+        "If you've borrowed a Find My item from someone in your Family Sharing group, Apple says you can tap the alert and turn off alerts for it, for one day or indefinitely. Only do that if you're happy for that person to see where the AirPods are. If you're not, leave the alerts on.",
+        "## Can someone track you with AirPods?",
+        "Yes, but not as well as with an AirTag. With the Find My network switched on, the owner can see where the AirPods are for up to 24 hours after they last connected to one of the owner's devices. So the trail from a pair forgotten in your car should go cold after a day. A pair belonging to someone you live with or see often can keep reconnecting, so don't rely on the 24 hours.",
+        "The models that do this are AirPods 3, AirPods 4 with Active Noise Cancellation, AirPods 5 with the Wireless Charging Case, AirPods Pro and AirPods Max. If your alert says [\"Unknown Accessory Detected\"](/news/unknown-accessory-detected-near-you-iphone-meaning/) instead, it could still be AirPods that your iPhone couldn't identify.",
+        "## On an Android phone",
+        "Go to Settings, Safety & emergency, Unknown tracker alerts, then Scan now. It takes about 10 seconds. Google says it covers AirTags, plus tags and headphones on its own Find Hub network. It doesn't name AirPods, so a scan that shows nothing doesn't rule them out.",
+        "## Look again with ValeScan",
+        "ValeScan is the tracker and camera check built by a counter-surveillance professional, honest about its limits, with no ads, no account and no weekly subscription trap. Move away from other people, run the Bluetooth Scan and look for entries you don't know, such as \"Apple Find My accessory\" or \"Apple, Inc. BLE device\". It may not tell you they're AirPods, and your own Apple things can show up too. Tap one and start Active Hunt, then move slowly: the reading climbs as the signal gets stronger.",
+        "It can't pick up AirPods that are flat or not sending, or a [GPS tracker that only uses a SIM card](/news/gps-tracker-vs-airtag-which-can-your-phone-find/).",
+        "## When to take it seriously",
+        "Be more careful if the alert keeps coming back in different places, if the AirPods are somewhere they couldn't have fallen by accident, or if someone you're worried about knows where you've been. Screenshot each alert and photograph the AirPods where they are before you touch anything.",
+        "The alert also offers Instructions to Disable, which stops the owner getting location updates. That can tip them off, so think about your safety first. Switching off Bluetooth or Find My on your own phone won't stop them seeing it.",
+        "If you're in danger, call 999. If you feel unsafe, go somewhere public and call the police on 101. The National Stalking Helpline is on 0808 802 0300. If they're simply lost, open Find My, tap Items, scroll to the bottom and tap Identify Found Item to learn more about them, or hand them in."
       ],
       "takeaways": [
-        "\"AirPods Detected\" means someone else's AirPods, away from their owner, have been moving with you. Usually they've been left behind or borrowed.",
-        "Tap the alert, then Continue, then Play Sound. Check pockets, bags and under the car seats.",
-        "The owner can see AirPods on the Find My network for up to 24 hours after they last connected to one of their devices.",
-        "Move somewhere else and check again. Alerts that keep returning in different places are the warning sign: take screenshots and photos before you touch anything.",
-        "If you're in danger, call 999. Otherwise call 101, or the National Stalking Helpline on 0808 802 0300.",
+        "Not yours? Tap the alert, then Continue, then Play Sound. Check pockets, bags and under the car seats.",
+        "Your own pair? Check they're listed under Devices in your Find My. If not, have the other person remove them, then forget them and pair them again.",
+        "Borrowed from family? With Family Sharing, Apple lets you turn off alerts for a borrowed Find My item for a day or indefinitely.",
+        "Alerts that keep coming back in different places are the warning sign. Take screenshots and photos before you touch anything. Call 101, or 999 in danger. National Stalking Helpline: 0808 802 0300.",
         "Get ValeScan on Google Play or the App Store (search \"ValeScan\" or use the buttons on this page). It's free to download, the monthly and annual plans start with a 7-day free trial, and the £2.99 week pass gives full access for one trip and never renews."
       ],
       "sources": [
         {
-          "name": "Apple Support: What to do if you get an alert that an AirTag, set of AirPods or Find My network accessory is with you",
-          "url": "https://support.apple.com/en-in/HT212227"
+          "name": "Apple Support: What to do if you get an alert that an AirTag, AirPods or tracker is with you",
+          "url": "https://support.apple.com/en-gb/119874"
         },
         {
           "name": "Apple AirPods User Guide: Find your AirPods",
           "url": "https://support.apple.com/guide/airpods/dev8e8b93d71"
+        },
+        {
+          "name": "Apple AirPods User Guide: Restart, unpair or reset your AirPods",
+          "url": "https://support.apple.com/guide/airpods/iph561965261/web"
         },
         {
           "name": "Apple Support: If an item or device is connected to another Apple Account",
@@ -6887,15 +6905,12 @@
         {
           "name": "Google Android Help: Find unknown trackers",
           "url": "https://support.google.com/android/answer/13658562?hl=en"
-        },
-        {
-          "name": "South Tyneside Council: National Stalking Helpline",
-          "url": "https://www.southtyneside.gov.uk/article/10053/National-Stalking-Helpline"
         }
       ],
       "relatedGuides": [
-        "airtag-tracker-detection",
-        "bug-sweep"
+        "tracker-alert",
+        "unknown-accessory-detected-near-you-iphone-meaning",
+        "unknown-tracker-alert-innocent-reasons-how-to-tell"
       ],
       "image": {
         "url": "https://images.unsplash.com/photo-1605464315542-bda3e2f4e605",
